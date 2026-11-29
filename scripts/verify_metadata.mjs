@@ -35,8 +35,6 @@ const requiredAssets = [
   { path: "public/og-image.jpg", minSize: 10000, maxSize: 110 * 1024 }, // strictly <110 KB
   { path: "src/app/opengraph-image.png", minSize: 50000, maxSize: 5000000 },
   { path: "src/app/twitter-image.png", minSize: 50000, maxSize: 5000000 },
-  { path: "app/opengraph-image.png", minSize: 50000, maxSize: 5000000 },
-  { path: "app/twitter-image.png", minSize: 50000, maxSize: 5000000 },
   { path: "public/favicon.ico", minSize: 500, maxSize: 100000 },
   { path: "public/favicon.svg", minSize: 100, maxSize: 50000 },
   { path: "public/apple-touch-icon.png", minSize: 1000, maxSize: 100000 },
@@ -49,7 +47,6 @@ const requiredAssets = [
   { path: "public/safari-pinned-tab.svg", minSize: 50, maxSize: 10000 },
   { path: "public/site.webmanifest", minSize: 100, maxSize: 10000 },
   { path: "src/app/manifest.ts", minSize: 100, maxSize: 10000 },
-  { path: "app/manifest.ts", minSize: 100, maxSize: 10000 },
 ];
 
 for (const asset of requiredAssets) {
