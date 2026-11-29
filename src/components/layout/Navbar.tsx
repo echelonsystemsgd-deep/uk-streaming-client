@@ -51,16 +51,15 @@ export function Navbar({ onSubscribeClick }: NavbarProps) {
     }
   };
 
-  // Exact 7 links matching chitramtv.eu (+ Home and Channels)
+  // Streamlined navigation links: Home, About Us, Channels, Features, Download, Setup Guide, Buy Now, Contact Us
   const menuLinks = [
     { name: "HOME", href: "/" },
-    { name: "BUY NOW", href: "/buy-now", highlight: true },
+    { name: "ABOUT US", href: "/about" },
     { name: "CHANNELS", href: "/channels" },
     { name: "FEATURES", href: "/features" },
     { name: "DOWNLOAD", href: "/download" },
     { name: "SETUP GUIDE", href: "/setup-guide" },
-    { name: "ABOUT US", href: "/about" },
-    { name: "TERMS AND CONDITION", href: "/terms" },
+    { name: "BUY NOW", href: "/buy-now", highlight: true },
     { name: "CONTACT US", href: "/contact" },
   ];
 
