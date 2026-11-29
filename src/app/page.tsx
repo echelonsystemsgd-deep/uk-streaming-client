@@ -18,26 +18,26 @@ const homeJsonLd = [
     "@context": "https://schema.org",
     "@type": "WebSite",
     "name": "ChitramTV UK",
-    "url": "https://chitramtv.uk",
+    "url": "https://chitramtv.eu",
     "description": "Stream 500+ live Indian TV channels, live cricket in 4K UHD, and 10,000+ movies on Smart TV, Firestick, Mobile & PC across the UK with 14 Days Catch-Up TV.",
     "publisher": {
       "@type": "Organization",
       "name": "Shiva Technology Ltd",
-      "url": "https://chitramtv.uk",
-      "logo": "/Logo.png"
+      "url": "https://chitramtv.eu",
+      "logo": "https://chitramtv.eu/Logo.png"
     }
   },
   {
     "@context": "https://schema.org",
     "@type": "Organization",
     "name": "ChitramTV UK (Shiva Technology Ltd)",
-    "url": "https://chitramtv.uk",
-    "logo": "/Logo.png",
+    "url": "https://chitramtv.eu",
+    "logo": "https://chitramtv.eu/Logo.png",
     "description": "Dedicated UK Indian television streaming provider with 500+ live channels and 14-day catch-up TV.",
-    "telephone": "07979637777",
+    "telephone": "+447979637777",
     "contactPoint": {
       "@type": "ContactPoint",
-      "telephone": "07979637777",
+      "telephone": "+447979637777",
       "contactType": "customer service",
       "availableLanguage": ["English", "Hindi", "Punjabi"]
     }
