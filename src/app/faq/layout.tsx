@@ -1,18 +1,21 @@
 import type { Metadata } from "next";
+import { getSiteUrl } from "@/lib/site-url";
+
+const siteUrl = getSiteUrl();
 
 export const metadata: Metadata = {
-  title: "ChitramTV UK | Frequently Asked Questions & UK Support Desk · Help Center",
+  title: "ChitramTV UK | Frequently Asked Questions & Help Desk",
   description:
     "Get instant answers regarding ChitramTV UK device setup, renewals, BT/Virgin broadband router tips, and payments. Contact our 24/7 UK WhatsApp help desk today!",
   alternates: {
-    canonical: "https://chitramtv.eu/faq",
+    canonical: `${siteUrl}/faq`,
   },
   openGraph: {
     type: "website",
     locale: "en_GB",
-    url: "https://chitramtv.eu/faq",
+    url: `${siteUrl}/faq`,
     siteName: "ChitramTV UK",
-    title: "ChitramTV UK | Frequently Asked Questions & UK Support Desk · Help Center",
+    title: "ChitramTV UK | Frequently Asked Questions & Help Desk",
     description:
       "Get instant answers regarding ChitramTV UK device setup, renewals, BT/Virgin broadband router tips, and payments. Contact our 24/7 UK WhatsApp help desk today!",
     images: [
@@ -27,7 +30,7 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "ChitramTV UK | Frequently Asked Questions & UK Support Desk · Help Center",
+    title: "ChitramTV UK | Frequently Asked Questions & Help Desk",
     description:
       "Get instant answers regarding ChitramTV UK device setup, renewals, BT/Virgin broadband router tips, and payments. Contact our 24/7 UK WhatsApp help desk today!",
     images: ["/og-image.jpg"],

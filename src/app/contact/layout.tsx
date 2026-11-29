@@ -1,18 +1,21 @@
 import type { Metadata } from "next";
+import { getSiteUrl } from "@/lib/site-url";
+
+const siteUrl = getSiteUrl();
 
 export const metadata: Metadata = {
-  title: "ChitramTV UK | 24/7 Customer Support & Help Desk · London & UK Helpline",
+  title: "ChitramTV UK | 24/7 UK Customer Support & Help Desk",
   description:
     "Need assistance with ChitramTV UK? Call our helpline at 07979637777 or message our London technical support team 24/7 on WhatsApp for rapid help. Contact us now!",
   alternates: {
-    canonical: "https://chitramtv.eu/contact",
+    canonical: `${siteUrl}/contact`,
   },
   openGraph: {
     type: "website",
     locale: "en_GB",
-    url: "https://chitramtv.eu/contact",
+    url: `${siteUrl}/contact`,
     siteName: "ChitramTV UK",
-    title: "ChitramTV UK | 24/7 Customer Support & Help Desk · London & UK Helpline",
+    title: "ChitramTV UK | 24/7 UK Customer Support & Help Desk",
     description:
       "Need assistance with ChitramTV UK? Call our helpline at 07979637777 or message our London technical support team 24/7 on WhatsApp for rapid help. Contact us now!",
     images: [
@@ -27,7 +30,7 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "ChitramTV UK | 24/7 Customer Support & Help Desk · London & UK Helpline",
+    title: "ChitramTV UK | 24/7 UK Customer Support & Help Desk",
     description:
       "Need assistance with ChitramTV UK? Call our helpline at 07979637777 or message our London technical support team 24/7 on WhatsApp for rapid help. Contact us now!",
     images: ["/og-image.jpg"],

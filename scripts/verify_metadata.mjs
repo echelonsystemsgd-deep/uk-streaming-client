@@ -104,7 +104,7 @@ for (const r of routes) {
 
     // Verify canonical URL
     if (r.canonical) {
-      const hasCanonical = content.includes(r.canonical);
+      const hasCanonical = content.includes("canonical:") && (content.includes("siteUrl") || content.includes(r.canonical));
       assert(hasCanonical, `${r.route} points to canonical ${r.canonical}`);
     }
 
@@ -124,16 +124,22 @@ for (const r of routes) {
 // ---------------------------------------------------------------------------
 console.log("\nTEST 3: Domain Consistency across robots.ts, sitemap.ts, and .env");
 
+const siteUrlContent = fs.readFileSync(path.join(rootDir, "src/lib/site-url.ts"), "utf8");
+assert(
+  siteUrlContent.includes(CANONICAL_DOMAIN),
+  `src/lib/site-url.ts contains canonical production fallback ${CANONICAL_DOMAIN}`
+);
+
 const robotsContent = fs.readFileSync(path.join(rootDir, "src/app/robots.ts"), "utf8");
 assert(
-  robotsContent.includes(CANONICAL_DOMAIN),
-  `src/app/robots.ts uses canonical domain ${CANONICAL_DOMAIN}`
+  robotsContent.includes("getSiteUrl") || robotsContent.includes(CANONICAL_DOMAIN),
+  `src/app/robots.ts uses getSiteUrl / canonical domain`
 );
 
 const sitemapContent = fs.readFileSync(path.join(rootDir, "src/app/sitemap.ts"), "utf8");
 assert(
-  sitemapContent.includes(CANONICAL_DOMAIN),
-  `src/app/sitemap.ts uses canonical domain ${CANONICAL_DOMAIN}`
+  sitemapContent.includes("getSiteUrl") || sitemapContent.includes(CANONICAL_DOMAIN),
+  `src/app/sitemap.ts uses getSiteUrl / canonical domain`
 );
 
 const envExampleContent = fs.readFileSync(path.join(rootDir, ".env.example"), "utf8");

@@ -1,18 +1,21 @@
 import type { Metadata } from "next";
+import { getSiteUrl } from "@/lib/site-url";
+
+const siteUrl = getSiteUrl();
 
 export const metadata: Metadata = {
-  title: "ChitramTV UK | Terms & Conditions · Shiva Technology Ltd United Kingdom",
+  title: "ChitramTV UK | Terms & Conditions · Shiva Technology Ltd",
   description:
     "Read terms and conditions for ChitramTV UK services, subscriptions, and hardware sales operated by Shiva Technology Ltd under the laws of England and Wales.",
   alternates: {
-    canonical: "https://chitramtv.eu/terms",
+    canonical: `${siteUrl}/terms`,
   },
   openGraph: {
     type: "website",
     locale: "en_GB",
-    url: "https://chitramtv.eu/terms",
+    url: `${siteUrl}/terms`,
     siteName: "ChitramTV UK",
-    title: "ChitramTV UK | Terms & Conditions · Shiva Technology Ltd United Kingdom",
+    title: "ChitramTV UK | Terms & Conditions · Shiva Technology Ltd",
     description:
       "Read terms and conditions for ChitramTV UK services, subscriptions, and hardware sales operated by Shiva Technology Ltd under the laws of England and Wales.",
     images: [
@@ -27,7 +30,7 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "ChitramTV UK | Terms & Conditions · Shiva Technology Ltd United Kingdom",
+    title: "ChitramTV UK | Terms & Conditions · Shiva Technology Ltd",
     description:
       "Read terms and conditions for ChitramTV UK services, subscriptions, and hardware sales operated by Shiva Technology Ltd under the laws of England and Wales.",
     images: ["/og-image.jpg"],

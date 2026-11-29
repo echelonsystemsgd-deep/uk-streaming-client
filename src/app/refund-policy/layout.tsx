@@ -1,18 +1,21 @@
 import type { Metadata } from "next";
+import { getSiteUrl } from "@/lib/site-url";
+
+const siteUrl = getSiteUrl();
 
 export const metadata: Metadata = {
-  title: "ChitramTV UK | 7-Day Money-Back Guarantee & Hardware Returns · UK Consumer Rights",
+  title: "ChitramTV UK | 7-Day Guarantee & Hardware Return Policy",
   description:
     "Review our transparent 7-day money-back guarantee, 1-year hardware warranty, and PayPal buyer protection under UK consumer laws. Read full refund policies here!",
   alternates: {
-    canonical: "https://chitramtv.eu/refund-policy",
+    canonical: `${siteUrl}/refund-policy`,
   },
   openGraph: {
     type: "website",
     locale: "en_GB",
-    url: "https://chitramtv.eu/refund-policy",
+    url: `${siteUrl}/refund-policy`,
     siteName: "ChitramTV UK",
-    title: "ChitramTV UK | 7-Day Money-Back Guarantee & Hardware Returns · UK Consumer Rights",
+    title: "ChitramTV UK | 7-Day Guarantee & Hardware Return Policy",
     description:
       "Review our transparent 7-day money-back guarantee, 1-year hardware warranty, and PayPal buyer protection under UK consumer laws. Read full refund policies here!",
     images: [
@@ -27,7 +30,7 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "ChitramTV UK | 7-Day Money-Back Guarantee & Hardware Returns · UK Consumer Rights",
+    title: "ChitramTV UK | 7-Day Guarantee & Hardware Return Policy",
     description:
       "Review our transparent 7-day money-back guarantee, 1-year hardware warranty, and PayPal buyer protection under UK consumer laws. Read full refund policies here!",
     images: ["/og-image.jpg"],

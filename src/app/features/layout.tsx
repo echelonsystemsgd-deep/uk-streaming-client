@@ -1,18 +1,21 @@
 import type { Metadata } from "next";
+import { getSiteUrl } from "@/lib/site-url";
+
+const siteUrl = getSiteUrl();
 
 export const metadata: Metadata = {
-  title: "ChitramTV UK | 14-Day DVR Catch-Up & 4K Ultra HD Streaming · UK Nationwide",
+  title: "ChitramTV UK | 14-Day Catch-Up TV, 4K Sports & Movies",
   description:
     "Experience 14-day catch-up TV, 10,000+ Bollywood movies on demand, and live 4K cricket on 4 screens at once across the UK. Explore all streaming features today!",
   alternates: {
-    canonical: "https://chitramtv.eu/features",
+    canonical: `${siteUrl}/features`,
   },
   openGraph: {
     type: "website",
     locale: "en_GB",
-    url: "https://chitramtv.eu/features",
+    url: `${siteUrl}/features`,
     siteName: "ChitramTV UK",
-    title: "ChitramTV UK | 14-Day DVR Catch-Up & 4K Ultra HD Streaming · UK Nationwide",
+    title: "ChitramTV UK | 14-Day Catch-Up TV, 4K Sports & Movies",
     description:
       "Experience 14-day catch-up TV, 10,000+ Bollywood movies on demand, and live 4K cricket on 4 screens at once across the UK. Explore all streaming features today!",
     images: [
@@ -27,7 +30,7 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "ChitramTV UK | 14-Day DVR Catch-Up & 4K Ultra HD Streaming · UK Nationwide",
+    title: "ChitramTV UK | 14-Day Catch-Up TV, 4K Sports & Movies",
     description:
       "Experience 14-day catch-up TV, 10,000+ Bollywood movies on demand, and live 4K cricket on 4 screens at once across the UK. Explore all streaming features today!",
     images: ["/og-image.jpg"],

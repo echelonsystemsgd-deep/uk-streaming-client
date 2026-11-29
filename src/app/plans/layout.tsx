@@ -1,18 +1,21 @@
 import type { Metadata } from "next";
+import { getSiteUrl } from "@/lib/site-url";
+
+const siteUrl = getSiteUrl();
 
 export const metadata: Metadata = {
-  title: "ChitramTV UK | IPTV Pricing Plans & Transparent Tariffs · UK Nationwide",
+  title: "ChitramTV UK | IPTV Pricing Plans & Transparent Tariffs",
   description:
     "Compare ChitramTV UK subscription packages from £6.43/month. Zero contract lock-ins, 14-day catch-up, and multi-device streaming across the UK. Get started today!",
   alternates: {
-    canonical: "https://chitramtv.eu/plans",
+    canonical: `${siteUrl}/plans`,
   },
   openGraph: {
     type: "website",
     locale: "en_GB",
-    url: "https://chitramtv.eu/plans",
+    url: `${siteUrl}/plans`,
     siteName: "ChitramTV UK",
-    title: "ChitramTV UK | IPTV Pricing Plans & Transparent Tariffs · UK Nationwide",
+    title: "ChitramTV UK | IPTV Pricing Plans & Transparent Tariffs",
     description:
       "Compare ChitramTV UK subscription packages from £6.43/month. Zero contract lock-ins, 14-day catch-up, and multi-device streaming across the UK. Get started today!",
     images: [
@@ -27,7 +30,7 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "ChitramTV UK | IPTV Pricing Plans & Transparent Tariffs · UK Nationwide",
+    title: "ChitramTV UK | IPTV Pricing Plans & Transparent Tariffs",
     description:
       "Compare ChitramTV UK subscription packages from £6.43/month. Zero contract lock-ins, 14-day catch-up, and multi-device streaming across the UK. Get started today!",
     images: ["/og-image.jpg"],

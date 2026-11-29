@@ -1,11 +1,14 @@
 import type { Metadata } from "next";
+import { getSiteUrl } from "@/lib/site-url";
+
+const siteUrl = getSiteUrl();
 
 export const metadata: Metadata = {
-  title: "ChitramTV UK | Secure Checkout · PayPal Buyer Protection UK",
+  title: "ChitramTV UK | Secure Checkout · PayPal Protection",
   description:
     "Complete your ChitramTV UK order with PayPal Buyer Protection in British Pounds (£). Instant dispatch for subscriptions and Royal Mail delivery for TV boxes.",
   alternates: {
-    canonical: "https://chitramtv.eu/checkout",
+    canonical: `${siteUrl}/checkout`,
   },
   robots: {
     index: false,

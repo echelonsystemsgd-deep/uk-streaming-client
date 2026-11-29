@@ -1,18 +1,21 @@
 import type { Metadata } from "next";
+import { getSiteUrl } from "@/lib/site-url";
+
+const siteUrl = getSiteUrl();
 
 export const metadata: Metadata = {
-  title: "ChitramTV UK | Download TV Apps, APKs & PC Emulators · Instant UK Access",
+  title: "ChitramTV UK | Download TV Apps, APKs & PC Emulators",
   description:
     "Download official ChitramTV APKs for Android Smart TV, Amazon Firestick, mobile devices, and PC emulators. Get instant WhatsApp activation links and stream today!",
   alternates: {
-    canonical: "https://chitramtv.eu/download",
+    canonical: `${siteUrl}/download`,
   },
   openGraph: {
     type: "website",
     locale: "en_GB",
-    url: "https://chitramtv.eu/download",
+    url: `${siteUrl}/download`,
     siteName: "ChitramTV UK",
-    title: "ChitramTV UK | Download TV Apps, APKs & PC Emulators · Instant UK Access",
+    title: "ChitramTV UK | Download TV Apps, APKs & PC Emulators",
     description:
       "Download official ChitramTV APKs for Android Smart TV, Amazon Firestick, mobile devices, and PC emulators. Get instant WhatsApp activation links and stream today!",
     images: [
@@ -27,7 +30,7 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "ChitramTV UK | Download TV Apps, APKs & PC Emulators · Instant UK Access",
+    title: "ChitramTV UK | Download TV Apps, APKs & PC Emulators",
     description:
       "Download official ChitramTV APKs for Android Smart TV, Amazon Firestick, mobile devices, and PC emulators. Get instant WhatsApp activation links and stream today!",
     images: ["/og-image.jpg"],

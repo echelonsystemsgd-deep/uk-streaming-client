@@ -1,18 +1,21 @@
 import type { Metadata } from "next";
+import { getSiteUrl } from "@/lib/site-url";
+
+const siteUrl = getSiteUrl();
 
 export const metadata: Metadata = {
-  title: "ChitramTV UK | Privacy Policy & UK GDPR Compliance · Shiva Technology Ltd",
+  title: "ChitramTV UK | Privacy Policy & UK GDPR Compliance",
   description:
     "Read our comprehensive privacy policy and UK GDPR compliance disclosure. Shiva Technology Ltd protects your data with end-to-end 256-bit SSL encryption.",
   alternates: {
-    canonical: "https://chitramtv.eu/privacy",
+    canonical: `${siteUrl}/privacy`,
   },
   openGraph: {
     type: "website",
     locale: "en_GB",
-    url: "https://chitramtv.eu/privacy",
+    url: `${siteUrl}/privacy`,
     siteName: "ChitramTV UK",
-    title: "ChitramTV UK | Privacy Policy & UK GDPR Compliance · Shiva Technology Ltd",
+    title: "ChitramTV UK | Privacy Policy & UK GDPR Compliance",
     description:
       "Read our comprehensive privacy policy and UK GDPR compliance disclosure. Shiva Technology Ltd protects your data with end-to-end 256-bit SSL encryption.",
     images: [
@@ -27,7 +30,7 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "ChitramTV UK | Privacy Policy & UK GDPR Compliance · Shiva Technology Ltd",
+    title: "ChitramTV UK | Privacy Policy & UK GDPR Compliance",
     description:
       "Read our comprehensive privacy policy and UK GDPR compliance disclosure. Shiva Technology Ltd protects your data with end-to-end 256-bit SSL encryption.",
     images: ["/og-image.jpg"],

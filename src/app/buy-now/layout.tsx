@@ -1,18 +1,21 @@
 import type { Metadata } from "next";
+import { getSiteUrl } from "@/lib/site-url";
+
+const siteUrl = getSiteUrl();
 
 export const metadata: Metadata = {
-  title: "ChitramTV UK | Official IPTV Boxes & Subscription Passes · UK Fast Dispatch",
+  title: "ChitramTV UK | Official IPTV Boxes & Subscription Passes",
   description:
     "Order genuine ChitramTV C1 boxes and 1 to 14-month subscriptions with fast UK delivery. Full PayPal protection and instant activation. Choose your package now!",
   alternates: {
-    canonical: "https://chitramtv.eu/buy-now",
+    canonical: `${siteUrl}/buy-now`,
   },
   openGraph: {
     type: "website",
     locale: "en_GB",
-    url: "https://chitramtv.eu/buy-now",
+    url: `${siteUrl}/buy-now`,
     siteName: "ChitramTV UK",
-    title: "ChitramTV UK | Official IPTV Boxes & Subscription Passes · UK Fast Dispatch",
+    title: "ChitramTV UK | Official IPTV Boxes & Subscription Passes",
     description:
       "Order genuine ChitramTV C1 boxes and 1 to 14-month subscriptions with fast UK delivery. Full PayPal protection and instant activation. Choose your package now!",
     images: [
@@ -27,7 +30,7 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "ChitramTV UK | Official IPTV Boxes & Subscription Passes · UK Fast Dispatch",
+    title: "ChitramTV UK | Official IPTV Boxes & Subscription Passes",
     description:
       "Order genuine ChitramTV C1 boxes and 1 to 14-month subscriptions with fast UK delivery. Full PayPal protection and instant activation. Choose your package now!",
     images: ["/og-image.jpg"],

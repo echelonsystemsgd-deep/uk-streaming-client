@@ -1,18 +1,21 @@
 import type { Metadata } from "next";
+import { getSiteUrl } from "@/lib/site-url";
+
+const siteUrl = getSiteUrl();
 
 export const metadata: Metadata = {
-  title: "ChitramTV UK | 500+ Live Indian TV Channels Guide · London, Midlands & UK",
+  title: "ChitramTV UK | 500+ Live Indian TV Channels & EPG Guide",
   description:
     "Explore 500+ live Hindi, Punjabi, Tamil, Telugu, and Malayalam channels with 14-day catch-up and 4K sports across the UK. Browse the complete channel guide now!",
   alternates: {
-    canonical: "https://chitramtv.eu/channels",
+    canonical: `${siteUrl}/channels`,
   },
   openGraph: {
     type: "website",
     locale: "en_GB",
-    url: "https://chitramtv.eu/channels",
+    url: `${siteUrl}/channels`,
     siteName: "ChitramTV UK",
-    title: "ChitramTV UK | 500+ Live Indian TV Channels Guide · London, Midlands & UK",
+    title: "ChitramTV UK | 500+ Live Indian TV Channels & EPG Guide",
     description:
       "Explore 500+ live Hindi, Punjabi, Tamil, Telugu, and Malayalam channels with 14-day catch-up and 4K sports across the UK. Browse the complete channel guide now!",
     images: [
@@ -27,7 +30,7 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "ChitramTV UK | 500+ Live Indian TV Channels Guide · London, Midlands & UK",
+    title: "ChitramTV UK | 500+ Live Indian TV Channels & EPG Guide",
     description:
       "Explore 500+ live Hindi, Punjabi, Tamil, Telugu, and Malayalam channels with 14-day catch-up and 4K sports across the UK. Browse the complete channel guide now!",
     images: ["/og-image.jpg"],

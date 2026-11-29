@@ -1,18 +1,23 @@
 import type { Metadata } from "next";
 import "./globals.css";
 import { SiteShell } from "@/components/layout/SiteShell";
+import { getSiteUrl } from "@/lib/site-url";
+
+const siteUrl = getSiteUrl();
+const siteTitle = "ChitramTV UK | Live Indian TV & 14-Day Catch-Up Streaming";
+const siteDescription =
+  "Stream 500+ live Indian TV channels, live cricket in 4K UHD, and 10,000+ movies across the UK. Enjoy 14-day catch-up TV. Order your official subscription today!";
 
 export const metadata: Metadata = {
-  metadataBase: new URL("https://chitramtv.eu"),
+  metadataBase: new URL(siteUrl),
   title: {
-    default: "ChitramTV UK | Live Indian TV & 14-Day Catch-Up HD Streaming · London & UK",
+    default: siteTitle,
     template: "%s | ChitramTV UK",
   },
-  description:
-    "Stream 500+ live Indian TV channels, live cricket in 4K UHD, and 10,000+ movies across the UK. Enjoy 14-day catch-up TV. Order your official subscription today!",
+  description: siteDescription,
   applicationName: "ChitramTV UK",
   authors: [
-    { name: "ChitramTV UK", url: "https://chitramtv.eu" },
+    { name: "ChitramTV UK", url: siteUrl },
     { name: "Mercian Wealth Automation", url: "https://mercianwealth.com" },
   ],
   creator: "ChitramTV UK",
@@ -34,16 +39,15 @@ export const metadata: Metadata = {
     ],
   },
   alternates: {
-    canonical: "https://chitramtv.eu",
+    canonical: siteUrl,
   },
   openGraph: {
     type: "website",
     locale: "en_GB",
-    url: "https://chitramtv.eu",
+    url: siteUrl,
     siteName: "ChitramTV UK",
-    title: "ChitramTV UK | Live Indian TV & 14-Day Catch-Up HD Streaming · London & UK",
-    description:
-      "Stream 500+ live Indian TV channels, live cricket in 4K UHD, and 10,000+ movies across the UK. Enjoy 14-day catch-up TV. Order your official subscription today!",
+    title: siteTitle,
+    description: siteDescription,
     images: [
       {
         url: "/og-image.jpg",
@@ -63,9 +67,8 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "ChitramTV UK | Live Indian TV & 14-Day Catch-Up HD Streaming · London & UK",
-    description:
-      "Stream 500+ live Indian TV channels, live cricket in 4K UHD, and 10,000+ movies across the UK. Enjoy 14-day catch-up TV. Order your official subscription today!",
+    title: siteTitle,
+    description: siteDescription,
     images: ["/og-image.jpg"],
   },
   robots: {
@@ -86,8 +89,8 @@ const linkedSchemaGraph = {
   "@graph": [
     {
       "@type": "WebSite",
-      "@id": "https://chitramtv.eu/#website",
-      "url": "https://chitramtv.eu",
+      "@id": `${siteUrl}/#website`,
+      "url": siteUrl,
       "name": "ChitramTV UK",
       "alternateName": [
         "Chitram TV UK",
@@ -98,13 +101,13 @@ const linkedSchemaGraph = {
       "description":
         "Official ChitramTV UK Streaming Portal. Stream 500+ live Indian TV channels, live cricket in 4K UHD, and 10,000+ movies with 14-day catch-up across the UK.",
       "publisher": {
-        "@id": "https://chitramtv.eu/#organization",
+        "@id": `${siteUrl}/#organization`,
       },
       "potentialAction": {
         "@type": "SearchAction",
         "target": {
           "@type": "EntryPoint",
-          "urlTemplate": "https://chitramtv.eu/channels?q={search_term_string}",
+          "urlTemplate": `${siteUrl}/channels?q={search_term_string}`,
         },
         "query-input": "required name=search_term_string",
       },
@@ -112,18 +115,18 @@ const linkedSchemaGraph = {
     },
     {
       "@type": ["LocalBusiness", "OnlineBusiness", "Organization"],
-      "@id": "https://chitramtv.eu/#organization",
+      "@id": `${siteUrl}/#organization`,
       "name": "ChitramTV UK",
       "legalName": "Shiva Technology Ltd",
       "alternateName": "Chitram TV UK",
-      "url": "https://chitramtv.eu",
+      "url": siteUrl,
       "logo": {
         "@type": "ImageObject",
-        "url": "https://chitramtv.eu/Logo.png",
+        "url": `${siteUrl}/Logo.png`,
         "width": 1843,
         "height": 1209,
       },
-      "image": "https://chitramtv.eu/og-image.jpg",
+      "image": `${siteUrl}/og-image.jpg`,
       "description":
         "Authorized UK online distributor for ChitramTV, operated by Shiva Technology Ltd. Delivering 500+ live Indian TV channels, live cricket in 4K UHD, and 14-day catch-up TV for British Indian households.",
       "telephone": "+447979637777",
@@ -207,12 +210,12 @@ const linkedSchemaGraph = {
         "worstRating": "1",
       },
       "hasOfferCatalog": {
-        "@id": "https://chitramtv.eu/#catalog",
+        "@id": `${siteUrl}/#catalog`,
       },
     },
     {
       "@type": "OfferCatalog",
-      "@id": "https://chitramtv.eu/#catalog",
+      "@id": `${siteUrl}/#catalog`,
       "name": "ChitramTV UK Plans & Hardware Catalogue",
       "numberOfItems": 6,
       "itemListElement": [
@@ -228,7 +231,7 @@ const linkedSchemaGraph = {
           "price": "89.99",
           "priceCurrency": "GBP",
           "availability": "https://schema.org/InStock",
-          "url": "https://chitramtv.eu/buy-now",
+          "url": `${siteUrl}/buy-now`,
         },
         {
           "@type": "Offer",
@@ -242,7 +245,7 @@ const linkedSchemaGraph = {
           "price": "89.99",
           "priceCurrency": "GBP",
           "availability": "https://schema.org/InStock",
-          "url": "https://chitramtv.eu/buy-now",
+          "url": `${siteUrl}/buy-now`,
         },
         {
           "@type": "Offer",
@@ -256,7 +259,7 @@ const linkedSchemaGraph = {
           "price": "59.99",
           "priceCurrency": "GBP",
           "availability": "https://schema.org/InStock",
-          "url": "https://chitramtv.eu/buy-now",
+          "url": `${siteUrl}/buy-now`,
         },
         {
           "@type": "Offer",
@@ -270,7 +273,7 @@ const linkedSchemaGraph = {
           "price": "14.99",
           "priceCurrency": "GBP",
           "availability": "https://schema.org/InStock",
-          "url": "https://chitramtv.eu/buy-now",
+          "url": `${siteUrl}/buy-now`,
         },
         {
           "@type": "Offer",
@@ -284,7 +287,7 @@ const linkedSchemaGraph = {
           "price": "59.99",
           "priceCurrency": "GBP",
           "availability": "https://schema.org/InStock",
-          "url": "https://chitramtv.eu/buy-now",
+          "url": `${siteUrl}/buy-now`,
         },
         {
           "@type": "Offer",
@@ -298,7 +301,7 @@ const linkedSchemaGraph = {
           "price": "109.99",
           "priceCurrency": "GBP",
           "availability": "https://schema.org/InStock",
-          "url": "https://chitramtv.eu/buy-now",
+          "url": `${siteUrl}/buy-now`,
         },
       ],
     },
@@ -316,10 +319,11 @@ export default function RootLayout({
         <meta name="theme-color" content="#dd0e1c" />
         <meta name="msapplication-TileColor" content="#dd0e1c" />
         <meta name="msapplication-config" content="/browserconfig.xml" />
+        <meta name="title" content={siteTitle} />
         <link rel="preconnect" href="https://fonts.googleapis.com" />
         <link rel="preconnect" href="https://fonts.gstatic.com" crossOrigin="anonymous" />
         <link
-          href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700;800;900&display=swap"
+          href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap"
           rel="stylesheet"
         />
         <script

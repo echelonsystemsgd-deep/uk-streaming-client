@@ -1,18 +1,21 @@
 import type { Metadata } from "next";
+import { getSiteUrl } from "@/lib/site-url";
+
+const siteUrl = getSiteUrl();
 
 export const metadata: Metadata = {
-  title: "ChitramTV UK | 3-Minute Fast Device Setup Guide · Firestick, Smart TV & Box",
+  title: "ChitramTV UK | Fast 3-Minute Setup & Installation Guide",
   description:
     "Easy step-by-step setup guide for Amazon Firestick, Android TV, Samsung, LG & ChitramTV boxes. Includes UK broadband settings. Start streaming your channels now!",
   alternates: {
-    canonical: "https://chitramtv.eu/setup-guide",
+    canonical: `${siteUrl}/setup-guide`,
   },
   openGraph: {
     type: "website",
     locale: "en_GB",
-    url: "https://chitramtv.eu/setup-guide",
+    url: `${siteUrl}/setup-guide`,
     siteName: "ChitramTV UK",
-    title: "ChitramTV UK | 3-Minute Fast Device Setup Guide · Firestick, Smart TV & Box",
+    title: "ChitramTV UK | Fast 3-Minute Setup & Installation Guide",
     description:
       "Easy step-by-step setup guide for Amazon Firestick, Android TV, Samsung, LG & ChitramTV boxes. Includes UK broadband settings. Start streaming your channels now!",
     images: [
@@ -27,7 +30,7 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "ChitramTV UK | 3-Minute Fast Device Setup Guide · Firestick, Smart TV & Box",
+    title: "ChitramTV UK | Fast 3-Minute Setup & Installation Guide",
     description:
       "Easy step-by-step setup guide for Amazon Firestick, Android TV, Samsung, LG & ChitramTV boxes. Includes UK broadband settings. Start streaming your channels now!",
     images: ["/og-image.jpg"],

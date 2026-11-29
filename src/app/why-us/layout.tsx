@@ -1,18 +1,21 @@
 import type { Metadata } from "next";
+import { getSiteUrl } from "@/lib/site-url";
+
+const siteUrl = getSiteUrl();
 
 export const metadata: Metadata = {
-  title: "ChitramTV UK | Engineered for British Indian Families · London & UK Diaspora",
+  title: "ChitramTV UK | Built for British Indian Households & NHS",
   description:
     "Discover why British Indian households trust ChitramTV UK. Dedicated London edge CDN relays, 14-day DVR for NHS shift workers, and UK support. Join our family!",
   alternates: {
-    canonical: "https://chitramtv.eu/why-us",
+    canonical: `${siteUrl}/why-us`,
   },
   openGraph: {
     type: "website",
     locale: "en_GB",
-    url: "https://chitramtv.eu/why-us",
+    url: `${siteUrl}/why-us`,
     siteName: "ChitramTV UK",
-    title: "ChitramTV UK | Engineered for British Indian Families · London & UK Diaspora",
+    title: "ChitramTV UK | Built for British Indian Households & NHS",
     description:
       "Discover why British Indian households trust ChitramTV UK. Dedicated London edge CDN relays, 14-day DVR for NHS shift workers, and UK support. Join our family!",
     images: [
@@ -27,7 +30,7 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "ChitramTV UK | Engineered for British Indian Families · London & UK Diaspora",
+    title: "ChitramTV UK | Built for British Indian Households & NHS",
     description:
       "Discover why British Indian households trust ChitramTV UK. Dedicated London edge CDN relays, 14-day DVR for NHS shift workers, and UK support. Join our family!",
     images: ["/og-image.jpg"],
