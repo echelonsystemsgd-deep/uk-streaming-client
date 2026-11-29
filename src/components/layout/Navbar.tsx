@@ -121,7 +121,7 @@ export function Navbar({ onSubscribeClick }: NavbarProps) {
             href="https://wa.me/447979637777?text=Hi%20ChitramTV%20Support%2C%20I%20have%20an%20order%20enquiry."
             target="_blank"
             rel="noopener noreferrer"
-            className="flex items-center gap-2 bg-emerald-600 hover:bg-emerald-700 text-white px-3 sm:px-4 py-2 rounded text-xs font-bold transition-colors shadow-sm select-none"
+            className="flex items-center gap-2 bg-emerald-600 hover:bg-emerald-700 active:scale-95 text-white px-3 sm:px-4 py-2 rounded text-xs font-bold transition-all shadow-sm select-none focus-visible:ring-2 focus-visible:ring-emerald-500 focus-visible:ring-offset-2 focus-visible:outline-none"
             title="Chat on WhatsApp (07979637777)"
           >
             <MessageSquare className="w-4 h-4 text-white shrink-0" />

@@ -14,14 +14,11 @@ export function CtaBannerSection({ onSubscribeClick }: CtaBannerSectionProps) {
           
           <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 items-center relative z-10">
             <div className="lg:col-span-8 space-y-4">
-              <div className="inline-flex items-center gap-2 rounded-full border border-red-200 bg-red-50 px-3.5 py-1 text-xs font-bold uppercase tracking-wider text-[#dd0e1c]">
-                OVER 15,000+ UK SUBSCRIBERS
-              </div>
               <h2 className="text-2xl sm:text-4xl lg:text-5xl font-extrabold text-[#2c3640] tracking-tight leading-tight">
                 Ready for Buffer-Free Indian Television in the UK?
               </h2>
               <p className="text-sm sm:text-base text-gray-600 max-w-2xl leading-relaxed">
-                Get started today in less than 2 minutes. 500+ live channels, 14-day catch-up, and 4K live cricket delivered smoothly on your home broadband.
+                Join over 15,000+ UK households streaming 500+ live channels, 14-day catch-up DVR, and live 4K sports with instant setup on your home broadband.
               </p>
 
               {/* Badges */}

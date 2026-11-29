@@ -134,7 +134,7 @@ export function PayPalModal({ isOpen, onClose, plan }: PayPalModalProps) {
         {/* Close Button */}
         <button
           onClick={handleResetAndClose}
-          className="absolute right-4 top-4 rounded-full p-2 text-zinc-400 hover:bg-zinc-800 hover:text-white transition-colors"
+          className="absolute right-4 top-4 rounded-full p-2 text-zinc-400 hover:bg-zinc-800 hover:text-white transition-colors focus-visible:ring-2 focus-visible:ring-white focus-visible:outline-none"
           aria-label="Close"
         >
           <X className="h-5 w-5" />
@@ -331,7 +331,7 @@ export function PayPalModal({ isOpen, onClose, plan }: PayPalModalProps) {
                 <button
                   type="submit"
                   disabled={!isFormValid}
-                  className="w-full min-h-[52px] rounded-xl bg-emerald-600 hover:bg-emerald-500 text-white font-bold text-sm sm:text-base flex items-center justify-center gap-2 transition-transform active:scale-[0.98] disabled:opacity-50 shadow-lg cursor-pointer select-none"
+                  className="w-full min-h-[52px] rounded-xl bg-emerald-600 hover:bg-emerald-500 text-white font-bold text-sm sm:text-base flex items-center justify-center gap-2 transition-transform active:scale-[0.98] disabled:opacity-50 shadow-lg cursor-pointer select-none focus-visible:ring-2 focus-visible:ring-emerald-400 focus-visible:ring-offset-2 focus-visible:ring-offset-zinc-950 focus-visible:outline-none"
                 >
                   <MessageSquare className="h-5 w-5" />
                   <span>Continue to WhatsApp for Payment &amp; Setup</span>

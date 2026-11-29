@@ -1,9 +1,9 @@
 import type { Metadata } from "next";
 
 export const metadata: Metadata = {
-  title: "Subscription Plans & ChitramTV Black Edition C1 Box Bundles",
+  title: "ChitramTV UK | IPTV Pricing Plans & Transparent Tariffs · UK Nationwide",
   description:
-    "Official ChitramTV subscription plans, renewal passes, and ChitramTV Black Edition C1 Android 14 TV Box bundles. 100% PayPal Buyer Protection, no contracts, and instant digital credential dispatch.",
+    "Compare ChitramTV UK subscription packages from £6.43/month. Zero contract lock-ins, 14-day catch-up, and multi-device streaming across the UK. Get started today!",
   alternates: {
     canonical: "https://chitramtv.eu/plans",
   },
@@ -12,24 +12,36 @@ export const metadata: Metadata = {
     locale: "en_GB",
     url: "https://chitramtv.eu/plans",
     siteName: "ChitramTV UK",
-    title: "Subscription Plans & ChitramTV Black Edition C1 Box Bundles | ChitramTV UK",
+    title: "ChitramTV UK | IPTV Pricing Plans & Transparent Tariffs · UK Nationwide",
     description:
-      "Official ChitramTV subscription plans, renewal passes, and ChitramTV Black Edition C1 Android 14 TV Box bundles. 100% PayPal Buyer Protection, no contracts, and instant digital credential dispatch.",
+      "Compare ChitramTV UK subscription packages from £6.43/month. Zero contract lock-ins, 14-day catch-up, and multi-device streaming across the UK. Get started today!",
     images: [
       {
-        url: "/assets/client/logo.svg",
-        width: 280,
-        height: 64,
-        alt: "ChitramTV UK Plans",
+        url: "/og-image.jpg",
+        width: 1200,
+        height: 630,
+        type: "image/jpeg",
+        alt: "ChitramTV UK Pricing & Subscription Tariffs",
       },
     ],
   },
   twitter: {
     card: "summary_large_image",
-    title: "Subscription Plans & ChitramTV Black Edition C1 Box Bundles | ChitramTV UK",
+    title: "ChitramTV UK | IPTV Pricing Plans & Transparent Tariffs · UK Nationwide",
     description:
-      "Official ChitramTV subscription plans, renewal passes, and ChitramTV Black Edition C1 Android 14 TV Box bundles. 100% PayPal Buyer Protection, no contracts, and instant dispatch.",
-    images: ["/assets/client/logo.svg"],
+      "Compare ChitramTV UK subscription packages from £6.43/month. Zero contract lock-ins, 14-day catch-up, and multi-device streaming across the UK. Get started today!",
+    images: ["/og-image.jpg"],
+  },
+  robots: {
+    index: true,
+    follow: true,
+    googleBot: {
+      index: true,
+      follow: true,
+      "max-video-preview": -1,
+      "max-image-preview": "large",
+      "max-snippet": -1,
+    },
   },
 };
 

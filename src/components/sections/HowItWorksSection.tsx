@@ -33,15 +33,12 @@ export function HowItWorksSection() {
       <div className="container mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
         
         {/* Section Header */}
-        <div className="text-center max-w-3xl mx-auto mb-16 space-y-4">
-          <div className="inline-flex items-center gap-2 rounded-full border border-red-200 bg-red-50 px-4 py-1 text-xs font-bold uppercase tracking-wider text-[#dd0e1c]">
-            SIMPLE 2-MINUTE SETUP
-          </div>
+        <div className="text-center max-w-3xl mx-auto mb-14 space-y-3">
           <h2 className="text-3xl sm:text-4xl font-extrabold text-[#2c3640] tracking-tight">
-            How to Get Started in 3 Easy Steps
+            How to Get Started in 3 Simple Steps
           </h2>
-          <p className="text-base sm:text-lg text-gray-600 leading-relaxed">
-            No technicians, no satellite dishes, and no lengthy contracts. Get your entire UK household set up today.
+          <p className="text-base text-gray-600 leading-relaxed max-w-2xl mx-auto">
+            No technicians, no satellite dishes, and no contracts. Activate in minutes on your broadband.
           </p>
         </div>
 

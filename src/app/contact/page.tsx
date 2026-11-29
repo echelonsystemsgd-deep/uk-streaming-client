@@ -41,34 +41,58 @@ export default function ContactPage() {
     }
   };
 
-  const jsonLdData = {
-    "@context": "https://schema.org",
-    "@type": "LocalBusiness",
-    "name": "ChitramTV UK Customer Support Desk - Shiva Technology Ltd",
-    "image": "/Logo.png",
-    "telephone": "07979637777",
-    "email": "support@chitramtv.uk",
-    "address": {
-      "@type": "PostalAddress",
-      "addressCountry": "GB"
-    },
-    "openingHours": "Mo-Su 00:00-24:00",
-    "url": "https://chitramtv.uk/contact",
-    "contactPoint": [
-      {
-        "@type": "ContactPoint",
-        "telephone": "07979637777",
-        "contactType": "customer service",
-        "availableLanguage": ["English", "Hindi", "Punjabi"]
+  const jsonLdData = [
+    {
+      "@context": "https://schema.org",
+      "@type": "LocalBusiness",
+      "name": "ChitramTV UK Customer Support Desk - Shiva Technology Ltd",
+      "image": "/og-image.jpg",
+      "telephone": "+447979637777",
+      "email": "support@chitramtv.uk",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "124 City Road",
+        "addressLocality": "London",
+        "postalCode": "EC1V 2NX",
+        "addressRegion": "Greater London",
+        "addressCountry": "GB"
       },
-      {
-        "@type": "ContactPoint",
-        "url": "https://wa.me/447979637777",
-        "contactType": "technical support",
-        "availableLanguage": ["English", "Hindi", "Punjabi"]
-      }
-    ]
-  };
+      "openingHours": "Mo-Su 09:00-22:00",
+      "url": "https://chitramtv.eu/contact",
+      "contactPoint": [
+        {
+          "@type": "ContactPoint",
+          "telephone": "+447979637777",
+          "contactType": "customer service",
+          "availableLanguage": ["English", "Hindi", "Punjabi"]
+        },
+        {
+          "@type": "ContactPoint",
+          "url": "https://wa.me/447979637777",
+          "contactType": "technical support",
+          "availableLanguage": ["English", "Hindi", "Punjabi"]
+        }
+      ]
+    },
+    {
+      "@context": "https://schema.org",
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://chitramtv.eu"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Contact Us",
+          "item": "https://chitramtv.eu/contact"
+        }
+      ]
+    }
+  ];
 
   return (
     <>

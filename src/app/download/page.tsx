@@ -6,17 +6,37 @@ import { JsonLd } from "@/components/seo/JsonLd";
 import { Download, Tv, Smartphone, Monitor, CheckCircle2, ArrowRight, ShieldCheck, HelpCircle } from "lucide-react";
 
 export default function DownloadPage() {
-  const jsonLdData = {
-    "@context": "https://schema.org",
-    "@type": "WebPage",
-    "name": "ChitramTV UK App Downloads - Android TV, Firestick & Mobile",
-    "description": "Download ChitramTV UK APK for Android Smart TV, Amazon Firestick, Android Phone, Tablet and Windows PC / Mac LDPlayer.",
-    "publisher": {
-      "@type": "Organization",
-      "name": "Shiva Technology Ltd",
-      "telephone": "07979637777"
+  const jsonLdData = [
+    {
+      "@context": "https://schema.org",
+      "@type": "WebPage",
+      "name": "ChitramTV UK App Downloads - Android TV, Firestick & Mobile",
+      "description": "Download ChitramTV UK APK for Android Smart TV, Amazon Firestick, Android Phone, Tablet and Windows PC / Mac LDPlayer.",
+      "publisher": {
+        "@type": "Organization",
+        "name": "Shiva Technology Ltd",
+        "telephone": "07979637777"
+      }
+    },
+    {
+      "@context": "https://schema.org",
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://chitramtv.eu"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Download Apps",
+          "item": "https://chitramtv.eu/download"
+        }
+      ]
     }
-  };
+  ];
 
   return (
     <>

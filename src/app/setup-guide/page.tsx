@@ -29,29 +29,49 @@ export default function SetupGuidePage() {
   const { quickSubscribe } = useSiteShell();
   const [activeDevice, setActiveDevice] = useState("firestick");
 
-  const jsonLdData = {
-    "@context": "https://schema.org",
-    "@type": "HowTo",
-    "name": "How to Set Up ChitramTV UK on Amazon Firestick and Smart TV",
-    "description": "Step-by-step setup guide for streaming 500+ live Indian TV channels on Amazon Firestick in the UK with 14 Days Catch-Up TV.",
-    "step": [
-      {
-        "@type": "HowToStep",
-        "name": "1. Select Pass & Order via WhatsApp",
-        "text": "Select your plan and connect directly with our 24/7 UK WhatsApp desk for instant activation and payment in GBP."
-      },
-      {
-        "@type": "HowToStep",
-        "name": "2. Install Downloader on Firestick",
-        "text": "Open the Amazon Appstore, search for 'Downloader', install the app and enter the ChitramTV quick download code."
-      },
-      {
-        "@type": "HowToStep",
-        "name": "3. Login and Stream",
-        "text": "Launch ChitramTV, enter your username and password, and start watching 500+ live Indian channels with 14-day catch-up."
-      }
-    ]
-  };
+  const jsonLdData = [
+    {
+      "@context": "https://schema.org",
+      "@type": "HowTo",
+      "name": "How to Set Up ChitramTV UK on Amazon Firestick and Smart TV",
+      "description": "Step-by-step setup guide for streaming 500+ live Indian TV channels on Amazon Firestick in the UK with 14 Days Catch-Up TV.",
+      "step": [
+        {
+          "@type": "HowToStep",
+          "name": "1. Select Pass & Order via WhatsApp",
+          "text": "Select your plan and connect directly with our 24/7 UK WhatsApp desk for instant activation and payment in GBP."
+        },
+        {
+          "@type": "HowToStep",
+          "name": "2. Install Downloader on Firestick",
+          "text": "Open the Amazon Appstore, search for 'Downloader', install the app and enter the ChitramTV quick download code."
+        },
+        {
+          "@type": "HowToStep",
+          "name": "3. Login and Stream",
+          "text": "Launch ChitramTV, enter your username and password, and start watching 500+ live Indian channels with 14-day catch-up."
+        }
+      ]
+    },
+    {
+      "@context": "https://schema.org",
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://chitramtv.eu"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Setup Guide",
+          "item": "https://chitramtv.eu/setup-guide"
+        }
+      ]
+    }
+  ];
 
   return (
     <>

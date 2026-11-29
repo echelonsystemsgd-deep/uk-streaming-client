@@ -1,9 +1,9 @@
 import type { Metadata } from "next";
 
 export const metadata: Metadata = {
-  title: "500+ Live Channels & 14-Day Catch-Up Guide",
+  title: "ChitramTV UK | 500+ Live Indian TV Channels Guide · London, Midlands & UK",
   description:
-    "Explore 500+ live Indian TV channels in Hindi, Punjabi, Tamil, Telugu, Malayalam & English. 4K UHD sports, live cricket, and 14-day catch-up EPG across the UK.",
+    "Explore 500+ live Hindi, Punjabi, Tamil, Telugu, and Malayalam channels with 14-day catch-up and 4K sports across the UK. Browse the complete channel guide now!",
   alternates: {
     canonical: "https://chitramtv.eu/channels",
   },
@@ -12,24 +12,36 @@ export const metadata: Metadata = {
     locale: "en_GB",
     url: "https://chitramtv.eu/channels",
     siteName: "ChitramTV UK",
-    title: "500+ Live Indian TV Channels & 14-Day Catch-Up Guide | ChitramTV UK",
+    title: "ChitramTV UK | 500+ Live Indian TV Channels Guide · London, Midlands & UK",
     description:
-      "Explore 500+ live Indian TV channels in Hindi, Punjabi, Tamil, Telugu, Malayalam & English. 4K UHD sports, live cricket, and 14-day catch-up EPG across the UK.",
+      "Explore 500+ live Hindi, Punjabi, Tamil, Telugu, and Malayalam channels with 14-day catch-up and 4K sports across the UK. Browse the complete channel guide now!",
     images: [
       {
-        url: "/Logo.png",
-        width: 280,
-        height: 64,
-        alt: "ChitramTV UK Channels",
+        url: "/og-image.jpg",
+        width: 1200,
+        height: 630,
+        type: "image/jpeg",
+        alt: "ChitramTV UK 500+ Live Channels Directory",
       },
     ],
   },
   twitter: {
     card: "summary_large_image",
-    title: "500+ Live Indian TV Channels & 14-Day Catch-Up Guide | ChitramTV UK",
+    title: "ChitramTV UK | 500+ Live Indian TV Channels Guide · London, Midlands & UK",
     description:
-      "Explore 500+ live Indian TV channels in Hindi, Punjabi, Tamil, Telugu, Malayalam & English with 14-day catch-up across the UK.",
-    images: ["/Logo.png"],
+      "Explore 500+ live Hindi, Punjabi, Tamil, Telugu, and Malayalam channels with 14-day catch-up and 4K sports across the UK. Browse the complete channel guide now!",
+    images: ["/og-image.jpg"],
+  },
+  robots: {
+    index: true,
+    follow: true,
+    googleBot: {
+      index: true,
+      follow: true,
+      "max-video-preview": -1,
+      "max-image-preview": "large",
+      "max-snippet": -1,
+    },
   },
 };
 

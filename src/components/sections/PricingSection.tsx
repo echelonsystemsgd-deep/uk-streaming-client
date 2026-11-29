@@ -29,11 +29,8 @@ export function PricingSection({ onSelectPlan }: PricingSectionProps) {
         {/* Title Bar in Journal 3 Style */}
         <div className="flex flex-col sm:flex-row items-start sm:items-end justify-between border-b-2 border-[#dd0e1c] pb-3 mb-8 gap-2">
           <div>
-            <span className="text-xs font-bold uppercase tracking-wider text-gray-500">
-              Online Store • Official UK Catalogue
-            </span>
             <h2 className="text-2xl sm:text-3xl font-extrabold text-[#2c3640] tracking-tight">
-              Flexible Tariff Plans &amp; Hardware
+              Official UK Tariff Plans &amp; Hardware
             </h2>
           </div>
           <p className="text-xs text-gray-600 sm:text-right max-w-md">
@@ -134,7 +131,7 @@ export function PricingSection({ onSelectPlan }: PricingSectionProps) {
                 <div className="mt-5 pt-3 border-t border-gray-100">
                   <button
                     onClick={() => onSelectPlan(plan)}
-                    className="w-full bg-emerald-600 hover:bg-emerald-700 active:scale-[0.98] text-white text-xs sm:text-sm font-bold uppercase py-3 px-4 rounded-lg flex items-center justify-center gap-2 transition-all shadow-sm cursor-pointer select-none"
+                    className="w-full bg-emerald-600 hover:bg-emerald-700 active:scale-[0.98] text-white text-xs sm:text-sm font-bold uppercase py-3 px-4 rounded-lg flex items-center justify-center gap-2 transition-all shadow-sm cursor-pointer select-none focus-visible:ring-2 focus-visible:ring-emerald-500 focus-visible:ring-offset-2 focus-visible:outline-none"
                   >
                     <MessageSquare className="w-4 h-4 text-white" />
                     <span>Order on WhatsApp</span>

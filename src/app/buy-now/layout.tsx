@@ -1,9 +1,9 @@
 import type { Metadata } from "next";
 
 export const metadata: Metadata = {
-  title: "Buy Now — ChitramTV Subscriptions, C1 Box & Renewals | ChitramTV UK",
+  title: "ChitramTV UK | Official IPTV Boxes & Subscription Passes · UK Fast Dispatch",
   description:
-    "Order official ChitramTV UK passes, Black Edition C1 TV Box, and 12+2 month renewals in British Pounds (£) with secure PayPal checkout and 14-day catch-up.",
+    "Order genuine ChitramTV C1 boxes and 1 to 14-month subscriptions with fast UK delivery. Full PayPal protection and instant activation. Choose your package now!",
   alternates: {
     canonical: "https://chitramtv.eu/buy-now",
   },
@@ -12,17 +12,36 @@ export const metadata: Metadata = {
     locale: "en_GB",
     url: "https://chitramtv.eu/buy-now",
     siteName: "ChitramTV UK",
-    title: "Buy Now — ChitramTV Subscriptions, C1 Box & Renewals | ChitramTV UK",
+    title: "ChitramTV UK | Official IPTV Boxes & Subscription Passes · UK Fast Dispatch",
     description:
-      "Order official ChitramTV UK passes, Black Edition C1 TV Box, and 12+2 month renewals in British Pounds (£) with secure PayPal checkout and 14-day catch-up.",
+      "Order genuine ChitramTV C1 boxes and 1 to 14-month subscriptions with fast UK delivery. Full PayPal protection and instant activation. Choose your package now!",
     images: [
       {
-        url: "/Logo.png",
-        width: 280,
-        height: 64,
-        alt: "ChitramTV UK Buy Now Catalogue",
+        url: "/og-image.jpg",
+        width: 1200,
+        height: 630,
+        type: "image/jpeg",
+        alt: "ChitramTV UK Official Subscription & Hardware Catalogue",
       },
     ],
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: "ChitramTV UK | Official IPTV Boxes & Subscription Passes · UK Fast Dispatch",
+    description:
+      "Order genuine ChitramTV C1 boxes and 1 to 14-month subscriptions with fast UK delivery. Full PayPal protection and instant activation. Choose your package now!",
+    images: ["/og-image.jpg"],
+  },
+  robots: {
+    index: true,
+    follow: true,
+    googleBot: {
+      index: true,
+      follow: true,
+      "max-video-preview": -1,
+      "max-image-preview": "large",
+      "max-snippet": -1,
+    },
   },
 };
 

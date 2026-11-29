@@ -7,17 +7,37 @@ import { FileText, Shield, Tv, CheckCircle2, Lock, Clock, Truck } from "lucide-r
 import { COMPANY_NAME, HELPLINE_PHONE } from "@/data/plans";
 
 export default function TermsPage() {
-  const jsonLdData = {
-    "@context": "https://schema.org",
-    "@type": "WebPage",
-    "name": "ChitramTV UK Terms and Conditions - Shiva Technology Ltd",
-    "description": "Terms of service, hardware warranty, and subscription agreement for ChitramTV UK clients operated by Shiva Technology Ltd.",
-    "publisher": {
-      "@type": "Organization",
-      "name": "Shiva Technology Ltd",
-      "telephone": "07979637777"
+  const jsonLdData = [
+    {
+      "@context": "https://schema.org",
+      "@type": "WebPage",
+      "name": "ChitramTV UK Terms and Conditions - Shiva Technology Ltd",
+      "description": "Terms of service, hardware warranty, and subscription agreement for ChitramTV UK clients operated by Shiva Technology Ltd.",
+      "publisher": {
+        "@type": "Organization",
+        "name": "Shiva Technology Ltd",
+        "telephone": "07979637777"
+      }
+    },
+    {
+      "@context": "https://schema.org",
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://chitramtv.eu"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Terms and Conditions",
+          "item": "https://chitramtv.eu/terms"
+        }
+      ]
     }
-  };
+  ];
 
   return (
     <>

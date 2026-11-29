@@ -50,6 +50,12 @@
     overflow-x: clip;
     scrollbar-width: thin;
     scrollbar-color: #cbd5e1 #f1f5f9;
+    text-underline-offset: 4px;
+  }
+
+  ::selection {
+    background-color: #fee2e2;
+    color: #991b1b;
   }
 
   body {
@@ -58,6 +64,15 @@
     overflow-x: clip;
     width: 100%;
     background-color: #f4f6f8;
+    caret-color: #dd0e1c;
+  }
+
+  h1, h2, h3, h4, h5, h6 {
+    text-wrap: balance;
+  }
+
+  .tabular-nums {
+    font-variant-numeric: tabular-nums;
   }
 
   ::-webkit-scrollbar {

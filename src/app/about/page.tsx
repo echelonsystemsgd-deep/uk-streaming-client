@@ -7,17 +7,37 @@ import { JsonLd } from "@/components/seo/JsonLd";
 import { CheckCircle2, Tv, Clock, Film, Phone, MessageSquare, ShieldCheck, ArrowRight } from "lucide-react";
 
 export default function AboutPage() {
-  const jsonLdData = {
-    "@context": "https://schema.org",
-    "@type": "AboutPage",
-    "name": "About ChitramTV UK - Shiva Technology Ltd",
-    "description": "ChitramTV UK is operated by Shiva Technology Ltd, authorized reseller of Chitram TV delivering 500+ live channels, 10,000+ movies, and 14 days catch-up TV.",
-    "publisher": {
-      "@type": "Organization",
-      "name": "Shiva Technology Ltd",
-      "telephone": "07979637777"
+  const jsonLdData = [
+    {
+      "@context": "https://schema.org",
+      "@type": "AboutPage",
+      "name": "About ChitramTV UK - Shiva Technology Ltd",
+      "description": "ChitramTV UK is operated by Shiva Technology Ltd, authorized reseller of Chitram TV delivering 500+ live channels, 10,000+ movies, and 14 days catch-up TV.",
+      "publisher": {
+        "@type": "Organization",
+        "name": "Shiva Technology Ltd",
+        "telephone": "07979637777"
+      }
+    },
+    {
+      "@context": "https://schema.org",
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://chitramtv.eu"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "About Us",
+          "item": "https://chitramtv.eu/about"
+        }
+      ]
     }
-  };
+  ];
 
   return (
     <>

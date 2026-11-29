@@ -1,9 +1,9 @@
 import type { Metadata } from "next";
 
 export const metadata: Metadata = {
-  title: "Downloads — ChitramTV APK & App Setup | ChitramTV UK",
+  title: "ChitramTV UK | Download TV Apps, APKs & PC Emulators · Instant UK Access",
   description:
-    "Download official ChitramTV APKs for Android Smart TV, Amazon Firestick Downloader code, and mobile devices across the UK.",
+    "Download official ChitramTV APKs for Android Smart TV, Amazon Firestick, mobile devices, and PC emulators. Get instant WhatsApp activation links and stream today!",
   alternates: {
     canonical: "https://chitramtv.eu/download",
   },
@@ -12,17 +12,36 @@ export const metadata: Metadata = {
     locale: "en_GB",
     url: "https://chitramtv.eu/download",
     siteName: "ChitramTV UK",
-    title: "Downloads — ChitramTV APK & App Setup | ChitramTV UK",
+    title: "ChitramTV UK | Download TV Apps, APKs & PC Emulators · Instant UK Access",
     description:
-      "Download official ChitramTV APKs for Android Smart TV, Amazon Firestick Downloader code, and mobile devices across the UK.",
+      "Download official ChitramTV APKs for Android Smart TV, Amazon Firestick, mobile devices, and PC emulators. Get instant WhatsApp activation links and stream today!",
     images: [
       {
-        url: "/Logo.png",
-        width: 280,
-        height: 64,
-        alt: "ChitramTV UK Downloads",
+        url: "/og-image.jpg",
+        width: 1200,
+        height: 630,
+        type: "image/jpeg",
+        alt: "ChitramTV UK Official App and APK Downloads",
       },
     ],
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: "ChitramTV UK | Download TV Apps, APKs & PC Emulators · Instant UK Access",
+    description:
+      "Download official ChitramTV APKs for Android Smart TV, Amazon Firestick, mobile devices, and PC emulators. Get instant WhatsApp activation links and stream today!",
+    images: ["/og-image.jpg"],
+  },
+  robots: {
+    index: true,
+    follow: true,
+    googleBot: {
+      index: true,
+      follow: true,
+      "max-video-preview": -1,
+      "max-image-preview": "large",
+      "max-snippet": -1,
+    },
   },
 };
 

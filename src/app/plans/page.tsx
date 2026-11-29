@@ -97,6 +97,24 @@ export default function PlansPage() {
         "url": "https://chitramtv.eu/plans",
         "seller": { "@type": "Organization", "name": "ChitramTV" }
       }
+    },
+    {
+      "@context": "https://schema.org",
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://chitramtv.eu"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Pricing Plans",
+          "item": "https://chitramtv.eu/plans"
+        }
+      ]
     }
   ];
 

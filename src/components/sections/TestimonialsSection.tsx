@@ -61,10 +61,14 @@ export function TestimonialsSection() {
         
         {/* Section Header with Trust Rating */}
         <div className="text-center max-w-3xl mx-auto mb-12 sm:mb-14 space-y-3">
-          <div className="inline-flex items-center gap-1.5 rounded-full border border-gray-200 bg-white px-3.5 py-1 text-xs font-semibold text-gray-700 shadow-sm">
+          <h2 className="text-2xl sm:text-4xl font-extrabold text-[#2c3640] tracking-tight">
+            Trusted by British Indian Families Across the UK
+          </h2>
+
+          <div className="inline-flex items-center gap-2 rounded-full border border-gray-200 bg-white px-4 py-1.5 text-xs font-medium text-gray-700 shadow-sm">
             <div className="flex text-amber-500">
               {[...Array(5)].map((_, i) => (
-                <Star key={i} className="h-3 w-3 fill-current" />
+                <Star key={i} className="h-3.5 w-3.5 fill-current" />
               ))}
             </div>
             <span className="font-bold text-gray-900">4.9 / 5</span>
@@ -72,10 +76,7 @@ export function TestimonialsSection() {
             <span>Based on 1,840+ UK Subscriber Reviews</span>
           </div>
 
-          <h2 className="text-2xl sm:text-4xl font-extrabold text-[#2c3640] tracking-tight">
-            Trusted by British Indian Families Across the UK
-          </h2>
-          <p className="text-xs sm:text-sm text-gray-600 leading-relaxed max-w-2xl mx-auto">
+          <p className="text-sm sm:text-base text-gray-600 leading-relaxed max-w-2xl mx-auto pt-1">
             From London and Leicester to Birmingham and Manchester, discover why UK households choose ChitramTV for daily family streaming.
           </p>
         </div>

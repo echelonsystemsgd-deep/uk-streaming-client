@@ -120,18 +120,38 @@ export default function FaqPage() {
     });
   }, [selectedCategory, searchQuery]);
 
-  const jsonLdData = {
-    "@context": "https://schema.org",
-    "@type": "FAQPage",
-    "mainEntity": EXTENDED_FAQS.map((f) => ({
-      "@type": "Question",
-      "name": f.question,
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": f.answer
-      }
-    }))
-  };
+  const jsonLdData = [
+    {
+      "@context": "https://schema.org",
+      "@type": "FAQPage",
+      "mainEntity": EXTENDED_FAQS.map((f) => ({
+        "@type": "Question",
+        "name": f.question,
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": f.answer
+        }
+      }))
+    },
+    {
+      "@context": "https://schema.org",
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://chitramtv.eu"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "FAQ",
+          "item": "https://chitramtv.eu/faq"
+        }
+      ]
+    }
+  ];
 
   return (
     <>

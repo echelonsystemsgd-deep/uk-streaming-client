@@ -41,20 +41,40 @@ export default function ChannelsPage() {
     });
   }, [searchQuery, selectedCategory, selectedLanguage, selectedQuality]);
 
-  const jsonLdData = {
-    "@context": "https://schema.org",
-    "@type": "BroadcastService",
-    "name": "ChitramTV UK 500+ Channels",
-    "broadcastDisplayName": "ChitramTV UK",
-    "broadcastTimezone": "Europe/London",
-    "inLanguage": ["hi", "pa", "ta", "te", "ml", "en"],
-    "description": "Stream 500+ live Indian TV channels, live cricket in 4K UHD, and automatic 14-day catch-up across the UK.",
-    "provider": {
-      "@type": "Organization",
-      "name": "ChitramTV UK",
-      "url": "https://chitramtv.eu"
+  const jsonLdData = [
+    {
+      "@context": "https://schema.org",
+      "@type": "BroadcastService",
+      "name": "ChitramTV UK 500+ Channels",
+      "broadcastDisplayName": "ChitramTV UK",
+      "broadcastTimezone": "Europe/London",
+      "inLanguage": ["hi", "pa", "ta", "te", "ml", "en"],
+      "description": "Stream 500+ live Indian TV channels, live cricket in 4K UHD, and automatic 14-day catch-up across the UK.",
+      "provider": {
+        "@type": "Organization",
+        "name": "ChitramTV UK",
+        "url": "https://chitramtv.eu"
+      }
+    },
+    {
+      "@context": "https://schema.org",
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://chitramtv.eu"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Channels Directory",
+          "item": "https://chitramtv.eu/channels"
+        }
+      ]
     }
-  };
+  ];
 
   return (
     <>

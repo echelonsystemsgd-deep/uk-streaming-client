@@ -37,13 +37,10 @@ export function ContactSection() {
         
         {/* Section Header */}
         <div className="text-center max-w-3xl mx-auto mb-10 sm:mb-14 space-y-3">
-          <div className="inline-flex items-center gap-2 rounded-full border border-red-200 bg-red-50 px-3.5 py-1 text-xs font-bold uppercase tracking-wider text-[#dd0e1c]">
-            WE ARE HERE TO HELP
-          </div>
           <h2 className="text-2xl sm:text-4xl font-extrabold text-[#2c3640] tracking-tight">
-            Customer Care &amp; Support
+            Customer Care &amp; Technical Support
           </h2>
-          <p className="text-xs sm:text-base text-gray-600 leading-relaxed">
+          <p className="text-sm sm:text-base text-gray-600 leading-relaxed max-w-2xl mx-auto">
             Need device setup assistance, channel advice, renewal verification, or activation status? Connect directly with ChitramTV&apos;s UK support desk on WhatsApp.
           </p>
         </div>

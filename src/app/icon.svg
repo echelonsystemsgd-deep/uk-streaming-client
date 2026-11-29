@@ -1,5 +1,10 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="64" height="64" viewBox="0 0 64 64" fill="none">
-  <rect width="64" height="64" rx="16" fill="#0B101A" />
-  <rect width="52" height="52" x="6" y="6" rx="14" fill="#E50914" />
-  <path d="M26 20L44 32L26 44V20Z" fill="white" />
-</svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="64" height="64" viewBox="0 0 64 64">
+          <rect width="64" height="64" fill="#0B101A" />
+          <rect width="56.32" height="56.32" x="3.84" y="3.84" rx="14.08" fill="#dd0e1c" />
+          <!-- Play Triangle -->
+          <polygon points="24.96,20.48 44.8,32 24.96,43.52" fill="#ffffff" />
+          <!-- UK Union Badge subtle corner accent -->
+          <circle cx="48.64" cy="16.64" r="7.68" fill="#1E3A8A" stroke="#0B101A" stroke-width="1.28"/>
+          <path d="M48.64 9.6V23.68M41.6 16.64H55.68" stroke="white" stroke-width="1.28"/>
+          <path d="M43.52 11.52L53.76 21.76M53.76 11.52L43.52 21.76" stroke="#dd0e1c" stroke-width="0.768"/>
+        </svg>

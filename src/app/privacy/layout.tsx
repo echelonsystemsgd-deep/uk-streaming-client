@@ -1,9 +1,9 @@
 import type { Metadata } from "next";
 
 export const metadata: Metadata = {
-  title: "Privacy Policy & UK GDPR Compliance",
+  title: "ChitramTV UK | Privacy Policy & UK GDPR Compliance · Shiva Technology Ltd",
   description:
-    "UK GDPR-compliant privacy policy for ChitramTV streaming platform. Learn how we safeguard your personal data, order details, and streaming privacy.",
+    "Read our comprehensive privacy policy and UK GDPR compliance disclosure. Shiva Technology Ltd protects your data with end-to-end 256-bit SSL encryption.",
   alternates: {
     canonical: "https://chitramtv.eu/privacy",
   },
@@ -12,24 +12,36 @@ export const metadata: Metadata = {
     locale: "en_GB",
     url: "https://chitramtv.eu/privacy",
     siteName: "ChitramTV UK",
-    title: "Privacy Policy & UK GDPR Compliance | ChitramTV UK",
+    title: "ChitramTV UK | Privacy Policy & UK GDPR Compliance · Shiva Technology Ltd",
     description:
-      "UK GDPR-compliant privacy policy for ChitramTV streaming platform. Learn how we safeguard your personal data, order details, and streaming privacy.",
+      "Read our comprehensive privacy policy and UK GDPR compliance disclosure. Shiva Technology Ltd protects your data with end-to-end 256-bit SSL encryption.",
     images: [
       {
-        url: "/assets/client/logo.svg",
-        width: 280,
-        height: 64,
-        alt: "ChitramTV UK Privacy Policy",
+        url: "/og-image.jpg",
+        width: 1200,
+        height: 630,
+        type: "image/jpeg",
+        alt: "ChitramTV UK Privacy Policy & Data Security",
       },
     ],
   },
   twitter: {
     card: "summary_large_image",
-    title: "Privacy Policy & UK GDPR Compliance | ChitramTV UK",
+    title: "ChitramTV UK | Privacy Policy & UK GDPR Compliance · Shiva Technology Ltd",
     description:
-      "UK GDPR-compliant privacy policy for ChitramTV streaming platform.",
-    images: ["/assets/client/logo.svg"],
+      "Read our comprehensive privacy policy and UK GDPR compliance disclosure. Shiva Technology Ltd protects your data with end-to-end 256-bit SSL encryption.",
+    images: ["/og-image.jpg"],
+  },
+  robots: {
+    index: true,
+    follow: true,
+    googleBot: {
+      index: true,
+      follow: true,
+      "max-video-preview": -1,
+      "max-image-preview": "large",
+      "max-snippet": -1,
+    },
   },
 };
 

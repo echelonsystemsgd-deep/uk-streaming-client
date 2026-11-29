@@ -11,17 +11,37 @@ import { PRICING_PLANS } from "@/data/plans";
 export default function BuyNowPage() {
   const { openPlan } = useSiteShell();
 
-  const jsonLdData = {
-    "@context": "https://schema.org",
-    "@type": "CollectionPage",
-    "name": "ChitramTV UK - Buy Now (Official Passes & TV Boxes)",
-    "description": "Buy ChitramTV UK passes, renewals, and Android 14 C1 4K TV boxes in GBP with 24/7 WhatsApp Desk support and 14 Days Catch-Up TV.",
-    "publisher": {
-      "@type": "Organization",
-      "name": "Shiva Technology Ltd",
-      "telephone": "07979637777"
+  const jsonLdData = [
+    {
+      "@context": "https://schema.org",
+      "@type": "CollectionPage",
+      "name": "ChitramTV UK - Buy Now (Official Passes & TV Boxes)",
+      "description": "Buy ChitramTV UK passes, renewals, and Android 14 C1 4K TV boxes in GBP with 24/7 WhatsApp Desk support and 14 Days Catch-Up TV.",
+      "publisher": {
+        "@type": "Organization",
+        "name": "Shiva Technology Ltd",
+        "telephone": "07979637777"
+      }
+    },
+    {
+      "@context": "https://schema.org",
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://chitramtv.eu"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Buy Now",
+          "item": "https://chitramtv.eu/buy-now"
+        }
+      ]
     }
-  };
+  ];
 
   return (
     <>

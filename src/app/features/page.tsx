@@ -17,17 +17,37 @@ import {
 } from "lucide-react";
 
 export default function FeaturesPage() {
-  const jsonLdData = {
-    "@context": "https://schema.org",
-    "@type": "WebPage",
-    "name": "ChitramTV UK Features & 14 Days Catch-Up TV",
-    "description": "Explore ChitramTV UK features: 14 Days Catch-Up TV, 10,000+ Movies on demand, Timeshift, Parental Control, Internet Radio & Multi-Room 4 Devices.",
-    "publisher": {
-      "@type": "Organization",
-      "name": "Shiva Technology Ltd",
-      "telephone": "07979637777"
+  const jsonLdData = [
+    {
+      "@context": "https://schema.org",
+      "@type": "WebPage",
+      "name": "ChitramTV UK Features & 14 Days Catch-Up TV",
+      "description": "Explore ChitramTV UK features: 14 Days Catch-Up TV, 10,000+ Movies on demand, Timeshift, Parental Control, Internet Radio & Multi-Room 4 Devices.",
+      "publisher": {
+        "@type": "Organization",
+        "name": "Shiva Technology Ltd",
+        "telephone": "07979637777"
+      }
+    },
+    {
+      "@context": "https://schema.org",
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://chitramtv.eu"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Features & DVR",
+          "item": "https://chitramtv.eu/features"
+        }
+      ]
     }
-  };
+  ];
 
   const featureCards = [
     {

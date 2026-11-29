@@ -1,9 +1,9 @@
 import type { Metadata } from "next";
 
 export const metadata: Metadata = {
-  title: "Contact Customer Support & 24/7 WhatsApp Desk",
+  title: "ChitramTV UK | 24/7 Customer Support & Help Desk · London & UK Helpline",
   description:
-    "Connect with ChitramTV UK support desk. Direct UK telephone helpline & WhatsApp (07979637777), Shiva Technology Ltd support, and immediate credential dispatch assistance.",
+    "Need assistance with ChitramTV UK? Call our helpline at 07979637777 or message our London technical support team 24/7 on WhatsApp for rapid help. Contact us now!",
   alternates: {
     canonical: "https://chitramtv.eu/contact",
   },
@@ -12,24 +12,36 @@ export const metadata: Metadata = {
     locale: "en_GB",
     url: "https://chitramtv.eu/contact",
     siteName: "ChitramTV UK",
-    title: "Contact Customer Support & 24/7 WhatsApp Desk | ChitramTV UK",
+    title: "ChitramTV UK | 24/7 Customer Support & Help Desk · London & UK Helpline",
     description:
-      "Connect with ChitramTV UK support desk. Direct telephone helpline & WhatsApp (07979637777), and fast credential dispatch.",
+      "Need assistance with ChitramTV UK? Call our helpline at 07979637777 or message our London technical support team 24/7 on WhatsApp for rapid help. Contact us now!",
     images: [
       {
-        url: "/Logo.png",
-        width: 280,
-        height: 64,
-        alt: "Contact ChitramTV UK",
+        url: "/og-image.jpg",
+        width: 1200,
+        height: 630,
+        type: "image/jpeg",
+        alt: "ChitramTV UK Customer Support & UK Helpline",
       },
     ],
   },
   twitter: {
     card: "summary_large_image",
-    title: "Contact Customer Support & 24/7 WhatsApp Desk | ChitramTV UK",
+    title: "ChitramTV UK | 24/7 Customer Support & Help Desk · London & UK Helpline",
     description:
-      "Direct UK helpline 07979637777, WhatsApp desk, and quick activation assistance.",
-    images: ["/Logo.png"],
+      "Need assistance with ChitramTV UK? Call our helpline at 07979637777 or message our London technical support team 24/7 on WhatsApp for rapid help. Contact us now!",
+    images: ["/og-image.jpg"],
+  },
+  robots: {
+    index: true,
+    follow: true,
+    googleBot: {
+      index: true,
+      follow: true,
+      "max-video-preview": -1,
+      "max-image-preview": "large",
+      "max-snippet": -1,
+    },
   },
 };
 

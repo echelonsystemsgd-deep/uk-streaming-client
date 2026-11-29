@@ -7,17 +7,37 @@ import { ShieldCheck, CheckCircle2, MessageSquare, Phone, Lock } from "lucide-re
 import { COMPANY_NAME, HELPLINE_PHONE } from "@/data/plans";
 
 export default function RefundPolicyPage() {
-  const jsonLdData = {
-    "@context": "https://schema.org",
-    "@type": "WebPage",
-    "name": "ChitramTV UK 7-Day Refund Policy - Shiva Technology Ltd",
-    "description": "Unconditional 7-Day Money-Back Guarantee for ChitramTV UK subscription passes and hardware operated by Shiva Technology Ltd.",
-    "publisher": {
-      "@type": "Organization",
-      "name": "Shiva Technology Ltd",
-      "telephone": "07979637777"
+  const jsonLdData = [
+    {
+      "@context": "https://schema.org",
+      "@type": "WebPage",
+      "name": "ChitramTV UK 7-Day Refund Policy - Shiva Technology Ltd",
+      "description": "Unconditional 7-Day Money-Back Guarantee for ChitramTV UK subscription passes and hardware operated by Shiva Technology Ltd.",
+      "publisher": {
+        "@type": "Organization",
+        "name": "Shiva Technology Ltd",
+        "telephone": "07979637777"
+      }
+    },
+    {
+      "@context": "https://schema.org",
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://chitramtv.eu"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Refund Policy",
+          "item": "https://chitramtv.eu/refund-policy"
+        }
+      ]
     }
-  };
+  ];
 
   return (
     <>

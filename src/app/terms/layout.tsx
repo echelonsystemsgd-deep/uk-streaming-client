@@ -1,9 +1,9 @@
 import type { Metadata } from "next";
 
 export const metadata: Metadata = {
-  title: "Terms of Service & Subscription Agreement",
+  title: "ChitramTV UK | Terms & Conditions · Shiva Technology Ltd United Kingdom",
   description:
-    "Terms of service, fair usage policies, subscription terms, and hardware warranty details for ChitramTV streaming platform.",
+    "Read terms and conditions for ChitramTV UK services, subscriptions, and hardware sales operated by Shiva Technology Ltd under the laws of England and Wales.",
   alternates: {
     canonical: "https://chitramtv.eu/terms",
   },
@@ -12,24 +12,36 @@ export const metadata: Metadata = {
     locale: "en_GB",
     url: "https://chitramtv.eu/terms",
     siteName: "ChitramTV UK",
-    title: "Terms of Service & Subscription Agreement | ChitramTV UK",
+    title: "ChitramTV UK | Terms & Conditions · Shiva Technology Ltd United Kingdom",
     description:
-      "Terms of service, fair usage policies, subscription terms, and hardware warranty details for ChitramTV streaming platform.",
+      "Read terms and conditions for ChitramTV UK services, subscriptions, and hardware sales operated by Shiva Technology Ltd under the laws of England and Wales.",
     images: [
       {
-        url: "/assets/client/logo.svg",
-        width: 280,
-        height: 64,
-        alt: "ChitramTV UK Terms of Service",
+        url: "/og-image.jpg",
+        width: 1200,
+        height: 630,
+        type: "image/jpeg",
+        alt: "ChitramTV UK Terms and Conditions",
       },
     ],
   },
   twitter: {
     card: "summary_large_image",
-    title: "Terms of Service & Subscription Agreement | ChitramTV UK",
+    title: "ChitramTV UK | Terms & Conditions · Shiva Technology Ltd United Kingdom",
     description:
-      "Terms of service, subscription policies, and warranty details for ChitramTV clients.",
-    images: ["/assets/client/logo.svg"],
+      "Read terms and conditions for ChitramTV UK services, subscriptions, and hardware sales operated by Shiva Technology Ltd under the laws of England and Wales.",
+    images: ["/og-image.jpg"],
+  },
+  robots: {
+    index: true,
+    follow: true,
+    googleBot: {
+      index: true,
+      follow: true,
+      "max-video-preview": -1,
+      "max-image-preview": "large",
+      "max-snippet": -1,
+    },
   },
 };
 

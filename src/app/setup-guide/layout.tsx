@@ -1,9 +1,9 @@
 import type { Metadata } from "next";
 
 export const metadata: Metadata = {
-  title: "3-Minute Setup & Installation Guide",
+  title: "ChitramTV UK | 3-Minute Fast Device Setup Guide · Firestick, Smart TV & Box",
   description:
-    "Step-by-step setup guide for ChitramTV on Amazon Firestick, Android TV, Smart TVs (Samsung & LG), Apple TV, and PC. Fast UK broadband & router optimization tips.",
+    "Easy step-by-step setup guide for Amazon Firestick, Android TV, Samsung, LG & ChitramTV boxes. Includes UK broadband settings. Start streaming your channels now!",
   alternates: {
     canonical: "https://chitramtv.eu/setup-guide",
   },
@@ -12,24 +12,36 @@ export const metadata: Metadata = {
     locale: "en_GB",
     url: "https://chitramtv.eu/setup-guide",
     siteName: "ChitramTV UK",
-    title: "3-Minute Setup & Installation Guide | ChitramTV UK",
+    title: "ChitramTV UK | 3-Minute Fast Device Setup Guide · Firestick, Smart TV & Box",
     description:
-      "Step-by-step setup guide for ChitramTV on Amazon Firestick, Android TV, Smart TVs (Samsung & LG), Apple TV, and PC.",
+      "Easy step-by-step setup guide for Amazon Firestick, Android TV, Samsung, LG & ChitramTV boxes. Includes UK broadband settings. Start streaming your channels now!",
     images: [
       {
-        url: "/Logo.png",
-        width: 280,
-        height: 64,
-        alt: "ChitramTV UK Setup Guide",
+        url: "/og-image.jpg",
+        width: 1200,
+        height: 630,
+        type: "image/jpeg",
+        alt: "ChitramTV UK Fast Installation & Setup Guide",
       },
     ],
   },
   twitter: {
     card: "summary_large_image",
-    title: "3-Minute Setup & Installation Guide | ChitramTV UK",
+    title: "ChitramTV UK | 3-Minute Fast Device Setup Guide · Firestick, Smart TV & Box",
     description:
-      "Step-by-step setup guide for ChitramTV on Amazon Firestick, Android TV, Smart TVs, Apple TV, and PC.",
-    images: ["/Logo.png"],
+      "Easy step-by-step setup guide for Amazon Firestick, Android TV, Samsung, LG & ChitramTV boxes. Includes UK broadband settings. Start streaming your channels now!",
+    images: ["/og-image.jpg"],
+  },
+  robots: {
+    index: true,
+    follow: true,
+    googleBot: {
+      index: true,
+      follow: true,
+      "max-video-preview": -1,
+      "max-image-preview": "large",
+      "max-snippet": -1,
+    },
   },
 };
 

@@ -1,9 +1,9 @@
 import type { Metadata } from "next";
 
 export const metadata: Metadata = {
-  title: "Frequently Asked Questions & 24/7 Help Center",
+  title: "ChitramTV UK | Frequently Asked Questions & UK Support Desk · Help Center",
   description:
-    "Got questions about ChitramTV UK? Find verified answers about device setup, 14-day catch-up TV, UK broadband speeds, simultaneous streams, and PayPal payments.",
+    "Get instant answers regarding ChitramTV UK device setup, renewals, BT/Virgin broadband router tips, and payments. Contact our 24/7 UK WhatsApp help desk today!",
   alternates: {
     canonical: "https://chitramtv.eu/faq",
   },
@@ -12,24 +12,36 @@ export const metadata: Metadata = {
     locale: "en_GB",
     url: "https://chitramtv.eu/faq",
     siteName: "ChitramTV UK",
-    title: "Frequently Asked Questions & 24/7 Help Center | ChitramTV UK",
+    title: "ChitramTV UK | Frequently Asked Questions & UK Support Desk · Help Center",
     description:
-      "Got questions about ChitramTV UK? Find verified answers about device setup, 14-day catch-up TV, UK broadband speeds, simultaneous streams, and PayPal payments.",
+      "Get instant answers regarding ChitramTV UK device setup, renewals, BT/Virgin broadband router tips, and payments. Contact our 24/7 UK WhatsApp help desk today!",
     images: [
       {
-        url: "/Logo.png",
-        width: 280,
-        height: 64,
-        alt: "ChitramTV UK FAQ",
+        url: "/og-image.jpg",
+        width: 1200,
+        height: 630,
+        type: "image/jpeg",
+        alt: "ChitramTV UK Help Desk & FAQ",
       },
     ],
   },
   twitter: {
     card: "summary_large_image",
-    title: "Frequently Asked Questions & 24/7 Help Center | ChitramTV UK",
+    title: "ChitramTV UK | Frequently Asked Questions & UK Support Desk · Help Center",
     description:
-      "Find answers about device setup, 14-day catch-up, UK broadband requirements, and PayPal payments.",
-    images: ["/Logo.png"],
+      "Get instant answers regarding ChitramTV UK device setup, renewals, BT/Virgin broadband router tips, and payments. Contact our 24/7 UK WhatsApp help desk today!",
+    images: ["/og-image.jpg"],
+  },
+  robots: {
+    index: true,
+    follow: true,
+    googleBot: {
+      index: true,
+      follow: true,
+      "max-video-preview": -1,
+      "max-image-preview": "large",
+      "max-snippet": -1,
+    },
   },
 };
 

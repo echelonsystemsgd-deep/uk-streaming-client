@@ -20,21 +20,41 @@ const DIASPORA_CITIES = [
 export default function WhyUsPage() {
   const { quickSubscribe } = useSiteShell();
 
-  const jsonLdData = {
-    "@context": "https://schema.org",
-    "@type": "Organization",
-    "name": "ChitramTV UK",
-    "url": "https://chitramtv.eu",
-    "logo": "https://chitramtv.eu/Logo.png",
-    "description": "Dedicated UK Indian television streaming provider with 500+ live channels and 14-day catch-up TV.",
-    "telephone": "07979637777",
-    "contactPoint": {
-      "@type": "ContactPoint",
-      "telephone": "07979637777",
-      "contactType": "customer service",
-      "availableLanguage": ["English", "Hindi", "Punjabi"]
+  const jsonLdData = [
+    {
+      "@context": "https://schema.org",
+      "@type": "Organization",
+      "name": "ChitramTV UK",
+      "url": "https://chitramtv.eu",
+      "logo": "https://chitramtv.eu/Logo.png",
+      "description": "Dedicated UK Indian television streaming provider with 500+ live channels and 14-day catch-up TV.",
+      "telephone": "+447979637777",
+      "contactPoint": {
+        "@type": "ContactPoint",
+        "telephone": "+447979637777",
+        "contactType": "customer service",
+        "availableLanguage": ["English", "Hindi", "Punjabi"]
+      }
+    },
+    {
+      "@context": "https://schema.org",
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://chitramtv.eu"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Why Us",
+          "item": "https://chitramtv.eu/why-us"
+        }
+      ]
     }
-  };
+  ];
 
   return (
     <>

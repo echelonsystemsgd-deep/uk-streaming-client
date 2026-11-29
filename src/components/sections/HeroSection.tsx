@@ -11,7 +11,7 @@ const HERO_SLIDES = [
     image: "/Slide1-1280x550w.jpg",
     title: "Watch Your Favourite Indian TV Channels",
     subtitle: "On TV with Chitram 4K Set-Top Box with extended media player functionality",
-    ctaText: "BUY NOW",
+    ctaText: "ORDER ON WHATSAPP",
     ctaLink: "/buy-now",
   },
   {
@@ -83,14 +83,14 @@ export function HeroSection() {
                 <div className="mt-4 sm:mt-6 flex items-center gap-3">
                   <Link
                     href={slide.ctaLink}
-                    className="bg-[#dd0e1c] hover:bg-[#b00b16] text-white text-xs sm:text-sm font-bold uppercase tracking-wider px-5 sm:px-7 py-2.5 sm:py-3 rounded shadow-lg transition-transform hover:scale-105 inline-flex items-center gap-2"
+                    className="bg-[#dd0e1c] hover:bg-[#b00b16] text-white text-xs sm:text-sm font-bold uppercase tracking-wider px-5 sm:px-7 py-2.5 sm:py-3 rounded shadow-lg transition-transform hover:scale-105 inline-flex items-center gap-2 focus-visible:ring-2 focus-visible:ring-white focus-visible:outline-none"
                   >
                     <span>{slide.ctaText}</span>
                     <ArrowRight className="w-4 h-4" />
                   </Link>
                   <Link
                     href="/channels"
-                    className="bg-black/40 hover:bg-black/60 border border-white/40 text-white text-xs sm:text-sm font-bold uppercase tracking-wider px-4 sm:px-6 py-2.5 sm:py-3 rounded backdrop-blur-sm transition-colors"
+                    className="bg-black/40 hover:bg-black/60 border border-white/40 text-white text-xs sm:text-sm font-bold uppercase tracking-wider px-4 sm:px-6 py-2.5 sm:py-3 rounded backdrop-blur-sm transition-colors focus-visible:ring-2 focus-visible:ring-white focus-visible:outline-none"
                   >
                     500+ Channels
                   </Link>
@@ -103,14 +103,14 @@ export function HeroSection() {
         {/* Carousel Arrow Controls */}
         <button
           onClick={prevSlide}
-          className="absolute left-3 top-1/2 -translate-y-1/2 z-20 bg-black/40 hover:bg-black/70 text-white p-2 sm:p-3 rounded-full opacity-0 group-hover:opacity-100 transition-opacity"
+          className="absolute left-3 top-1/2 -translate-y-1/2 z-20 bg-black/40 hover:bg-black/70 text-white p-2 sm:p-3 rounded-full opacity-0 group-hover:opacity-100 transition-opacity focus-visible:opacity-100 focus-visible:ring-2 focus-visible:ring-white focus-visible:outline-none cursor-pointer"
           aria-label="Previous Slide"
         >
           <ChevronLeft className="w-5 h-5 sm:w-6 sm:h-6" />
         </button>
         <button
           onClick={nextSlide}
-          className="absolute right-3 top-1/2 -translate-y-1/2 z-20 bg-black/40 hover:bg-black/70 text-white p-2 sm:p-3 rounded-full opacity-0 group-hover:opacity-100 transition-opacity"
+          className="absolute right-3 top-1/2 -translate-y-1/2 z-20 bg-black/40 hover:bg-black/70 text-white p-2 sm:p-3 rounded-full opacity-0 group-hover:opacity-100 transition-opacity focus-visible:opacity-100 focus-visible:ring-2 focus-visible:ring-white focus-visible:outline-none cursor-pointer"
           aria-label="Next Slide"
         >
           <ChevronRight className="w-5 h-5 sm:w-6 sm:h-6" />

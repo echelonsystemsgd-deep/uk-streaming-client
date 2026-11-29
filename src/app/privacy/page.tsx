@@ -7,17 +7,37 @@ import { Lock, EyeOff, Server, ShieldCheck } from "lucide-react";
 import { COMPANY_NAME, HELPLINE_PHONE } from "@/data/plans";
 
 export default function PrivacyPage() {
-  const jsonLdData = {
-    "@context": "https://schema.org",
-    "@type": "WebPage",
-    "name": "ChitramTV UK Privacy Policy - Shiva Technology Ltd",
-    "description": "UK GDPR compliance and privacy policy for ChitramTV UK operated by Shiva Technology Ltd.",
-    "publisher": {
-      "@type": "Organization",
-      "name": "Shiva Technology Ltd",
-      "telephone": "07979637777"
+  const jsonLdData = [
+    {
+      "@context": "https://schema.org",
+      "@type": "WebPage",
+      "name": "ChitramTV UK Privacy Policy - Shiva Technology Ltd",
+      "description": "UK GDPR compliance and privacy policy for ChitramTV UK operated by Shiva Technology Ltd.",
+      "publisher": {
+        "@type": "Organization",
+        "name": "Shiva Technology Ltd",
+        "telephone": "07979637777"
+      }
+    },
+    {
+      "@context": "https://schema.org",
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://chitramtv.eu"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Privacy Policy",
+          "item": "https://chitramtv.eu/privacy"
+        }
+      ]
     }
-  };
+  ];
 
   return (
     <>

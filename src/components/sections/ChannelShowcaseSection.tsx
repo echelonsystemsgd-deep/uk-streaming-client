@@ -2,7 +2,7 @@
 
 import React from "react";
 import Link from "next/link";
-import { Clock, Tv, ChevronRight, Sparkles } from "lucide-react";
+import { Clock, Tv, ChevronRight } from "lucide-react";
 import { FEATURED_CHANNELS } from "@/data/channels";
 
 // Select 4 iconic flagship channels representing Entertainment, Punjabi devotional, and Cricket
@@ -53,15 +53,11 @@ export function ChannelShowcaseSection() {
     >
       <div className="container mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
         {/* Section Header */}
-        <div className="text-center max-w-3xl mx-auto mb-10 sm:mb-12 space-y-3">
-          <div className="inline-flex items-center gap-2 rounded-full border border-red-200 bg-red-50 px-3.5 py-1 text-xs font-semibold text-[#dd0e1c]">
-            <Sparkles className="h-3.5 w-3.5" />
-            <span>500+ LIVE &amp; CATCH-UP CHANNELS</span>
-          </div>
+        <div className="text-center max-w-3xl mx-auto mb-10 sm:mb-14 space-y-3">
           <h2 className="text-2xl sm:text-4xl font-extrabold text-[#2c3640] tracking-tight">
-            Explore Premium Indian Channels
+            Explore 500+ Premium Indian TV Channels
           </h2>
-          <p className="text-xs sm:text-base text-gray-600 leading-relaxed">
+          <p className="text-sm sm:text-base text-gray-600 leading-relaxed max-w-2xl mx-auto">
             Continuous live broadcasting across Hindi, Punjabi, Tamil, Telugu, and sports. Every channel includes our automatic 14-day cloud rewind.
           </p>
         </div>

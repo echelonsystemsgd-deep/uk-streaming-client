@@ -1,9 +1,9 @@
 import type { Metadata } from "next";
 
 export const metadata: Metadata = {
-  title: "Why ChitramTV UK — 14-Day Catch-Up, UK Edge CDN & Zero Buffering",
+  title: "ChitramTV UK | Engineered for British Indian Families · London & UK Diaspora",
   description:
-    "How ChitramTV UK bridges the 5.5-hour India-to-UK time gap with 14-day automated catch-up TV, dedicated London edge CDN relays, and 24/7 customer care.",
+    "Discover why British Indian households trust ChitramTV UK. Dedicated London edge CDN relays, 14-day DVR for NHS shift workers, and UK support. Join our family!",
   alternates: {
     canonical: "https://chitramtv.eu/why-us",
   },
@@ -12,24 +12,36 @@ export const metadata: Metadata = {
     locale: "en_GB",
     url: "https://chitramtv.eu/why-us",
     siteName: "ChitramTV UK",
-    title: "Why ChitramTV UK — 14-Day Catch-Up, UK Edge CDN & Zero Buffering",
+    title: "ChitramTV UK | Engineered for British Indian Families · London & UK Diaspora",
     description:
-      "How ChitramTV UK bridges the 5.5-hour India-to-UK time gap with 14-day automated catch-up TV, dedicated London edge CDN relays, and 24/7 customer care.",
+      "Discover why British Indian households trust ChitramTV UK. Dedicated London edge CDN relays, 14-day DVR for NHS shift workers, and UK support. Join our family!",
     images: [
       {
-        url: "/Logo.png",
-        width: 280,
-        height: 64,
-        alt: "Why ChitramTV UK",
+        url: "/og-image.jpg",
+        width: 1200,
+        height: 630,
+        type: "image/jpeg",
+        alt: "Why Choose ChitramTV UK — Diaspora Streaming Infrastructure",
       },
     ],
   },
   twitter: {
     card: "summary_large_image",
-    title: "Why ChitramTV UK — 14-Day Catch-Up & UK Edge CDN",
+    title: "ChitramTV UK | Engineered for British Indian Families · London & UK Diaspora",
     description:
-      "Bridging the India-to-UK time gap with 14-day catch-up TV, London edge CDN relays, and 24/7 support.",
-    images: ["/Logo.png"],
+      "Discover why British Indian households trust ChitramTV UK. Dedicated London edge CDN relays, 14-day DVR for NHS shift workers, and UK support. Join our family!",
+    images: ["/og-image.jpg"],
+  },
+  robots: {
+    index: true,
+    follow: true,
+    googleBot: {
+      index: true,
+      follow: true,
+      "max-video-preview": -1,
+      "max-image-preview": "large",
+      "max-snippet": -1,
+    },
   },
 };
 
