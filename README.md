@@ -2,7 +2,7 @@
 
 High-performance, mobile-optimized Next.js 14 streaming portal engineered for British Indian households. Delivers 500+ live Indian television channels, live cricket tournaments, and automatic 14-day catch-up TV tailored for the UK timezone.
 
-Operated by **Shiva Technology Ltd** (trading as ChitramTV UK). Official support helpline: **07979637777** • Email: **support@chitramtv.uk**.
+Operated by **Shiva Technology Ltd** (trading as ChitramTV UK). Official support helpline: **07979637777** • Email: **support@chitramtv.uk** • Canonical Domain: **`https://chitramtv.eu`**.
 
 ---
 
@@ -12,7 +12,7 @@ Operated by **Shiva Technology Ltd** (trading as ChitramTV UK). Official support
 The portal adheres to a clean, non-packed landing page design philosophy where every section serves as an executive summary of comprehensive subpages:
 - **`/` (Homepage)**: Fast, non-cluttered summary hub with official Journal 3 hero slides, a balanced 3-card value proposition (14-Day DVR, 4-Screen Multi-Room, and PayPal trust), a 6-product e-commerce tariff grid, a static 4-channel highlight preview with 1-click routing to the full catalogue, 3-step setup summary, UK diaspora proof, FAQ, and support desk.
 - **`/channels`**: Complete 500+ channel directory with live search, multi-language dialect tabs (Hindi, Punjabi, Tamil, Telugu, Malayalam, English), quality filters (4K UHD vs 1080p HD), and 14-day EPG catch-up guide.
-- **`/buy-now`**: Direct e-commerce catalogue featuring the 6 verified SKUs with "Add to Cart" and "Buy Now" workflows, returning subscriber renewal lookup (retaining account numbers & box MAC addresses), and real-time shopping cart drawer.
+- **`/buy-now`**: Direct e-commerce catalogue featuring the 6 verified SKUs with 1-click WhatsApp order tickets, returning subscriber renewal lookup (retaining account numbers & box MAC addresses), and instant activation.
 - **`/plans`**: Transparent pricing matrix with side-by-side feature comparison table, mobile-first category filter tabs, 1-Year Hardware Replacement Warranty, and 14-Day Return Window.
 - **`/setup-guide`**: Step-by-step 3-minute installation instructions with an interactive device switcher (Amazon Fire TV Stick, Android & Google TV, Samsung Tizen, LG webOS, Apple TV, PC/Mac), UK ISP router tips (BT Web Protect, Virgin Media Web Safe, Sky Broadband Shield), and optional broadband speed diagnostic.
 - **`/why-us`**: The British Indian diaspora story, detailing how ChitramTV solves the 5.5-hour India-to-UK time difference for NHS workers and working families, London low-latency edge CDN relays, and UK geographic coverage hubs.
@@ -33,12 +33,12 @@ Following client requirements and diaspora demographics:
 ---
 
 ### 3. Mobile-First Optimization & Ergonomics
-- **Solid Sticky Header**: Clean ~56px–60px sticky header with 100% solid white opacity (`bg-white border-b border-gray-200 shadow-sm`), guaranteeing zero background element bleed-through and instant access to cart and navigation across all devices.
-- **Universal Modal Scroll Locking**: Interacting with any drawer or modal (`CartDrawer`, Quickview, `PayPalModal`, mobile menu) locks background page scrolling (`useScrollLock`) with `overscroll-behavior: contain` and `touch-action: none`.
+- **Solid Sticky Header**: Clean ~56px–60px sticky header with 100% solid white opacity (`bg-white border-b border-gray-200 shadow-sm`), guaranteeing zero background element bleed-through and instant access to navigation across all devices.
+- **Universal Modal Scroll Locking**: Interacting with any drawer or modal (`PayPalModal`, mobile menu) locks background page scrolling (`useScrollLock`) with `overscroll-behavior: contain` and `touch-action: none`.
 - **Touch-Friendly Targets**: All buttons, navigation links, and category pills strictly adhere to minimum 44px–48px touch targets.
 - **Input Zoom Prevention**: Form fields use `text-base sm:text-sm` (16px font size) to eliminate iOS Safari auto-zoom on focus.
 - **Zero Scroll Interception**: All page components allow uninterrupted vertical thumb scrolling.
-- **WhatsApp-First Ordering & Payment**: Every product modal, cart drawer checkout, and pricing CTA directs buyers into pre-formatted, itemized WhatsApp order tickets (`07979637777`). Customers confirm their TV device and receive direct UK Bank Transfer (Faster Payments) or Card payment details with zero checkout friction or third-party processor delays.
+- **WhatsApp-First Ordering & Payment**: Product cards and pricing CTAs direct buyers into pre-formatted, itemized WhatsApp order tickets (`07979637777`). Customers confirm their TV device and receive direct UK Bank Transfer (Faster Payments) or Card payment details with zero checkout friction or processor delays.
 
 ---
 
@@ -52,14 +52,31 @@ Following client requirements and diaspora demographics:
 
 ---
 
-### 5. SEO, AEO & Structured Data (JSON-LD)
-Structured JSON-LD schemas embedded across every route for citation by search engines and AI answer engines (ChatGPT, Google Gemini AI Overviews, Perplexity):
-- `BroadcastService` Schema on `/channels`
-- `Product` & `Offer` Schema on `/plans` and `/buy-now`
-- `HowTo` Schema on `/setup-guide`
-- `Organization` Schema on `/why-us` and `/`
-- `FAQPage` Schema on `/faq`
-- `LocalBusiness` Schema on `/contact`
+### 5. SEO, Social Preview & Structured Data Architecture
+- **Real Website Layout Snapshot (No Synthetic Boxes)**:
+  - High-DPI (1200×630, 1.91:1) true layout snapshot of the real hero fold with live navigation, brand emblem, typography, and primary CTAs.
+  - `src/app/opengraph-image.png` & `src/app/twitter-image.png` (Next.js App Router conventions).
+  - `public/og-image.jpg` (MozJPEG compressed <110 KB for instant previews on WhatsApp, iMessage, and LinkedIn) & `public/og-image.png`.
+- **Complete App Icon & Favicon Suite**:
+  - `public/favicon.ico` (multi-resolution 16×16, 32×32, 48×48) & `public/favicon.svg` (vector modern browsers).
+  - `public/apple-touch-icon.png` (180×180 iOS home screen).
+  - `public/icon-192.png` & `public/icon-512.png` (PWA standard).
+  - `public/icon-maskable-192.png` & `public/icon-maskable-512.png` (Android adaptive with 20% safe zone padding).
+  - `public/mstile-150x150.png` & `public/browserconfig.xml` (Windows start tiles).
+  - `public/safari-pinned-tab.svg` (Safari pinned tab monochrome vector).
+  - `public/site.webmanifest` & `src/app/manifest.ts` (Synchronized PWA manifests).
+- **Interconnected Schema.org JSON-LD `@graph` (`src/app/layout.tsx`)**:
+  - `WebSite`: Canonical `https://chitramtv.eu/#website`, alternate names, and Sitelinks `SearchAction` (`/channels?q={search_term_string}`).
+  - `LocalBusiness` / `Organization`: Shiva Technology Ltd (Company No. `11488219`, VAT `GB319482103`), 124 City Road London, GPS coordinates, opening hours, phones (`07979637777`), 4.9/5 review rating aggregate, and social media links.
+  - `OfferCatalog`: Full listing of the 6 core catalogue SKUs.
+  - `BreadcrumbList`: Embedded on all 13 interior subpages (`/channels`, `/plans`, `/setup-guide`, `/why-us`, `/features`, `/download`, `/faq`, `/contact`, `/about`, `/refund-policy`, `/terms`, `/privacy`, `/buy-now`).
+  - Specialized Schemas: `BroadcastService` on `/channels`, `HowTo` on `/setup-guide`, and `FAQPage` on `/faq`.
+- **Route-by-Route Metadata Matrix**:
+  - Unique high-converting `<title>` following `Brand Name | Core Value Proposition · Local City / Region`.
+  - 150–160 character descriptions with explicit calls to action.
+  - Canonical URLs pointing strictly to `https://chitramtv.eu/...`.
+  - Strict robots directives (`index: true, follow: true` for public routes; `index: false, follow: true` for checkout & 404 routes).
+  - Zero framework boilerplate traces (`create next app`, `Vercel`, `shadcn`).
 
 ---
 
@@ -74,7 +91,7 @@ Structured JSON-LD schemas embedded across every route for citation by search en
 
 ---
 
-## 🏃 Getting Started
+## 🏃 Getting Started & Verification
 
 ```bash
 # Install dependencies
@@ -83,10 +100,13 @@ npm install
 # Run development server
 npm run dev
 
+# Run automated metadata & asset suite verification (116+ checks)
+node scripts/verify_metadata.mjs
+
 # Run TypeScript compilation check
 npx tsc --noEmit
 
-# Build production bundle
+# Build production bundle (100% static generation across 34 routes)
 npm run build
 ```
 
