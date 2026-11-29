@@ -37,8 +37,8 @@ export default function SetupGuidePage() {
     "step": [
       {
         "@type": "HowToStep",
-        "name": "1. Subscribe via PayPal",
-        "text": "Select your plan and complete PayPal checkout in GBP. Receive credentials via WhatsApp & Email within 2 minutes."
+        "name": "1. Select Pass & Order via WhatsApp",
+        "text": "Select your plan and connect directly with our 24/7 UK WhatsApp desk for instant activation and payment in GBP."
       },
       {
         "@type": "HowToStep",
@@ -88,9 +88,9 @@ export default function SetupGuidePage() {
           <div className="rounded-xl border border-gray-200 bg-white p-6 relative shadow-sm">
             <span className="text-3xl font-black text-[#dd0e1c]/20 absolute top-4 right-4">01</span>
             <div className="text-xs font-bold uppercase tracking-wider text-[#dd0e1c] mb-2">Step 1</div>
-            <h3 className="text-base font-bold text-[#2c3640]">Subscribe via PayPal</h3>
+            <h3 className="text-base font-bold text-[#2c3640]">Order via WhatsApp Desk</h3>
             <p className="text-xs text-gray-600 mt-1 leading-relaxed">
-              Choose your pass (1M, 6M, 12+2 Free). Checkout securely in GBP through PayPal Buyer Protection.
+              Choose your pass (1M, 6M, 12+2 Free). Connect directly with our UK desk for instant activation and payment in GBP.
             </p>
           </div>
           <div className="rounded-xl border border-gray-200 bg-white p-6 relative shadow-sm">

@@ -32,7 +32,7 @@ export const SERVICE_STATS: ServiceStat[] = [
   {
     id: "guarantee",
     metric: "100%",
-    label: "PayPal Protected",
+    label: "Verified UK Desk",
     sublabel: "7-Day Full Refund Guarantee",
     iconName: "ShieldCheck",
     highlight: true,
@@ -197,10 +197,10 @@ export interface TrustPillar {
 
 export const TRUST_PILLARS: TrustPillar[] = [
   {
-    title: "100% Official PayPal Checkout",
-    highlight: "Full Buyer Protection",
-    description: "Every pass is processed securely via PayPal Orders v2 with PSD2 Strong Customer Authentication and full dispute protection.",
-    badge: "PayPal Verified",
+    title: "Official UK WhatsApp Desk",
+    highlight: "Direct Bank Transfer & Card",
+    description: "Every pass is activated directly with our dedicated UK support team via WhatsApp with zero payment friction and rapid credential delivery.",
+    badge: "Verified UK Support",
   },
   {
     title: "7-Day Unconditional Money-Back",

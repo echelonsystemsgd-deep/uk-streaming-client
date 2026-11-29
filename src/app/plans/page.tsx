@@ -4,7 +4,7 @@ import React, { useState } from "react";
 import Link from "next/link";
 import { useSiteShell } from "@/components/layout/SiteShell";
 import { JsonLd } from "@/components/seo/JsonLd";
-import { PRICING_PLANS, PricingPlan, HARDWARE_NAME } from "@/data/plans";
+import { PRICING_PLANS, PricingPlan, HARDWARE_NAME, HELPLINE_PHONE } from "@/data/plans";
 import {
   Check,
   ShieldCheck,
@@ -294,7 +294,7 @@ export default function PlansPage() {
                         ? "Order C1 Box + 1Yr Bundle"
                         : isHardware
                         ? "Order Standalone C1 Box"
-                        : "Order with PayPal"}
+                        : "Order via WhatsApp"}
                     </span>
                   </Button>
                 </div>
@@ -409,9 +409,9 @@ export default function PlansPage() {
             <div className="h-9 w-9 rounded-lg bg-red-50 flex items-center justify-center text-[#dd0e1c]">
               <ShieldCheck className="h-5 w-5" />
             </div>
-            <h3 className="text-base font-bold text-[#2c3640]">100% PayPal Buyer Protection</h3>
+            <h3 className="text-base font-bold text-[#2c3640]">Verified 24/7 UK WhatsApp Desk</h3>
             <p className="text-xs text-gray-600 leading-relaxed">
-              Every checkout is executed securely through PayPal in British Pounds (£). You are backed by PayPal&apos;s full dispute resolution and customer protection guarantee.
+              Every pass is confirmed and activated through our official UK support desk ({HELPLINE_PHONE}). Direct bank transfer &amp; debit card accepted with zero processing delays.
             </p>
           </div>
           <div className="rounded-xl border border-gray-200 bg-white p-6 space-y-2.5 shadow-sm">

@@ -99,9 +99,9 @@ export function StickyFooterBar({ onSubscribeClick }: StickyFooterBarProps) {
             variant="default"
             size="sm"
             onClick={onSubscribeClick}
-            className="bg-[#dd0e1c] hover:bg-[#b00b16] text-white font-bold text-xs h-9 px-5 flex-1 sm:flex-initial flex items-center justify-center gap-1.5 shadow"
+            className="bg-emerald-600 hover:bg-emerald-700 text-white font-bold text-xs h-9 px-5 flex-1 sm:flex-initial flex items-center justify-center gap-1.5 shadow"
           >
-            <span>Order via PayPal</span>
+            <span>Order on WhatsApp</span>
             <ChevronRight className="h-3.5 w-3.5" />
           </Button>
         </div>

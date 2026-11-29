@@ -15,7 +15,7 @@ export default function BuyNowPage() {
     "@context": "https://schema.org",
     "@type": "CollectionPage",
     "name": "ChitramTV UK - Buy Now (Official Passes & TV Boxes)",
-    "description": "Buy ChitramTV UK passes, renewals, and Android 14 C1 4K TV boxes in GBP with PayPal Buyer Protection and 14 Days Catch-Up TV.",
+    "description": "Buy ChitramTV UK passes, renewals, and Android 14 C1 4K TV boxes in GBP with 24/7 WhatsApp Desk support and 14 Days Catch-Up TV.",
     "publisher": {
       "@type": "Organization",
       "name": "Shiva Technology Ltd",
@@ -49,7 +49,7 @@ export default function BuyNowPage() {
           </div>
           <div className="flex items-center gap-2">
             <ShieldCheck className="w-4 h-4 text-[#50ad55] shrink-0" />
-            <span><strong>100% PayPal</strong> Buyer Protection</span>
+            <span><strong>24/7 WhatsApp</strong> Verified Support</span>
           </div>
           <div className="flex items-center gap-2">
             <Phone className="w-4 h-4 text-[#fdc22d] shrink-0" />

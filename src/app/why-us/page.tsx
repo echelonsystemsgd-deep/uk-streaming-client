@@ -229,9 +229,9 @@ export default function WhyUsPage() {
               variant="default"
               size="lg"
               onClick={quickSubscribe}
-              className="font-bold text-xs h-12 px-6 bg-[#dd0e1c] hover:bg-[#b00b16] text-white shadow-sm"
+              className="font-bold text-xs h-12 px-6 bg-emerald-600 hover:bg-emerald-700 text-white shadow-sm"
             >
-              Get Started via PayPal (£6.43/mo)
+              Order via WhatsApp Desk (£6.43/mo)
             </Button>
           </div>
         </div>

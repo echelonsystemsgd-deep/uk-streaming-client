@@ -43,9 +43,10 @@ export function CtaBannerSection({ onSubscribeClick }: CtaBannerSectionProps) {
                 variant="default"
                 size="lg"
                 onClick={onSubscribeClick}
-                className="w-full sm:w-auto font-bold flex items-center justify-center gap-2 h-12 px-8 bg-[#dd0e1c] hover:bg-[#b00b16] text-white shadow-sm"
+                className="w-full sm:w-auto font-bold flex items-center justify-center gap-2 h-12 px-8 bg-emerald-600 hover:bg-emerald-700 text-white shadow-sm"
               >
-                <span>Subscribe via PayPal</span>
+                <MessageSquare className="h-4 w-4" />
+                <span>Order via WhatsApp</span>
                 <ArrowRight className="h-4 w-4" />
               </Button>
               <a

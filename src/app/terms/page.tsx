@@ -76,7 +76,7 @@ export default function TermsPage() {
           <div className="space-y-2 border-t pt-4">
             <h2 className="text-base font-bold text-gray-900">4. Transparent Billing in British Pounds (£ GBP)</h2>
             <p>
-              All catalogue prices are displayed and charged in <strong>British Pounds (£ GBP)</strong>. Checkout is securely executed via official <strong>PayPal Orders v2</strong> with full Buyer Protection, Debit/Credit Card support, and PayPal Pay in 3. There are zero hidden rolling contract lock-ins.
+              All catalogue prices are displayed and charged in <strong>British Pounds (£ GBP)</strong>. Orders are confirmed and activated securely via our official <strong>24/7 UK WhatsApp Desk</strong> with UK Bank Transfer and Debit/Credit Card support. There are zero hidden rolling contract lock-ins.
             </p>
           </div>
 

@@ -3,7 +3,7 @@
 import React from "react";
 import Link from "next/link";
 import Image from "next/image";
-import { X, Trash2, ShoppingBag, ArrowRight } from "lucide-react";
+import { X, Trash2, ShoppingBag, ArrowRight, MessageSquare } from "lucide-react";
 import { useCart } from "@/context/CartContext";
 import { Button } from "@/components/ui/button";
 import { useScrollLock } from "@/hooks/useScrollLock";
@@ -135,9 +135,11 @@ export function CartDrawer() {
                 <Link
                   href="/checkout"
                   onClick={() => setIsCartDrawerOpen(false)}
-                  className="w-full bg-[#dd0e1c] hover:bg-[#b00b16] text-white text-center py-2.5 rounded font-bold uppercase text-xs flex items-center justify-center gap-1 shadow-md transition-colors"
+                  className="w-full bg-emerald-600 hover:bg-emerald-700 text-white text-center py-2.5 rounded font-bold uppercase text-xs flex items-center justify-center gap-1.5 shadow-md transition-colors"
                 >
-                  Checkout <ArrowRight className="w-3.5 h-3.5" />
+                  <MessageSquare className="w-3.5 h-3.5" />
+                  <span>Order via WhatsApp</span>
+                  <ArrowRight className="w-3.5 h-3.5" />
                 </Link>
                 <Link
                   href="/buy-now"

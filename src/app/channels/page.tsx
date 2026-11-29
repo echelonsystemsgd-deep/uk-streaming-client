@@ -308,9 +308,9 @@ export default function ChannelsPage() {
               variant="default"
               size="lg"
               onClick={quickSubscribe}
-              className="w-full sm:w-auto font-bold h-12 px-6 bg-[#dd0e1c] hover:bg-[#b00b16] text-white shadow-sm"
+              className="w-full sm:w-auto font-bold h-12 px-6 bg-emerald-600 hover:bg-emerald-700 text-white shadow-sm"
             >
-              Subscribe via PayPal (£6.43/mo)
+              Order via WhatsApp (£6.43/mo)
             </Button>
             <Link href="/buy-now">
               <Button

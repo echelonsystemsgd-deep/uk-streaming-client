@@ -10,7 +10,7 @@ export function HowItWorksSection() {
       icon: CreditCard,
       title: "Choose Your Plan or Hardware",
       description:
-        "Select your subscription pass, renewal, or ChitramTV Black Edition C1 Box. Complete payment securely via PayPal buyer protection in British Pounds (£).",
+        "Select your subscription pass, renewal, or ChitramTV Black Edition C1 Box. Connect directly with our 24/7 UK WhatsApp desk for instant confirmation and payment in British Pounds (£).",
     },
     {
       step: "02",

@@ -71,7 +71,7 @@ export default function RefundPolicyPage() {
             </p>
             <ul className="list-disc pl-5 space-y-2 text-gray-600">
               <li>
-                <strong className="text-gray-900">WhatsApp Desk:</strong> Message our WhatsApp help desk at <a href="https://wa.me/447979637777" className="text-[#dd0e1c] hover:underline font-semibold">{HELPLINE_PHONE}</a> with your registered email and PayPal Transaction ID.
+                <strong className="text-gray-900">WhatsApp Desk:</strong> Message our WhatsApp help desk at <a href="https://wa.me/447979637777" className="text-[#dd0e1c] hover:underline font-semibold">{HELPLINE_PHONE}</a> with your registered email and order reference.
               </li>
               <li>
                 <strong className="text-gray-900">Email Request:</strong> Send an email to <a href="mailto:support@chitramtv.uk" className="text-[#dd0e1c] hover:underline font-semibold">support@chitramtv.uk</a> with the subject line &ldquo;Refund Request - [Your Order ID]&rdquo;.
@@ -88,10 +88,10 @@ export default function RefundPolicyPage() {
               <span>3. Processing Times &amp; Method</span>
             </h2>
             <p>
-              All refunds are processed directly back to your original payment method via <strong>PayPal in British Pounds (&pound; GBP)</strong>.
+              All refunds are processed directly back to your original payment method (Bank Transfer or Debit/Credit Card) in <strong>British Pounds (&pound; GBP)</strong>.
             </p>
             <p>
-              Once approved by our support team, PayPal refunds are issued immediately with zero deduction fees. Funds typically reflect in your PayPal balance or linked bank account within 1 to 3 business days.
+              Once approved by our support team, refunds are issued immediately with zero deduction fees. Bank transfer funds typically reflect in your UK bank account within 1 to 2 business days.
             </p>
           </div>
 

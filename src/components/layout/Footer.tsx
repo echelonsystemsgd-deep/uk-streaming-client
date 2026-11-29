@@ -147,7 +147,7 @@ export function Footer() {
               </p>
               <div className="pt-2 flex items-center gap-3 text-xs text-gray-400">
                 <span className="flex items-center gap-1">
-                  <ShieldCheck className="w-4 h-4 text-emerald-400" /> PayPal Protected
+                  <ShieldCheck className="w-4 h-4 text-emerald-400" /> WhatsApp Verified
                 </span>
                 <span className="flex items-center gap-1">
                   <Lock className="w-4 h-4 text-blue-400" /> 256-Bit SSL
@@ -177,14 +177,14 @@ export function Footer() {
             </p>
           </div>
           <div className="flex items-center gap-2 text-xs font-semibold text-gray-400 bg-gray-800 px-3 py-1.5 rounded border border-gray-700">
-            <span>Accepted Payments:</span>
-            <span className="text-blue-400 font-bold">PayPal</span>
+            <span>Payment Methods:</span>
+            <span className="text-emerald-400 font-bold">Bank Transfer</span>
+            <span>•</span>
+            <span className="text-white">Debit Card</span>
             <span>•</span>
             <span className="text-white">Visa</span>
             <span>•</span>
-            <span className="text-white">Mastercard</span>
-            <span>•</span>
-            <span className="text-amber-400">Pay in 3</span>
+            <span className="text-amber-400">WhatsApp Desk</span>
           </div>
         </div>
       </div>

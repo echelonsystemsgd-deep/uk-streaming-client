@@ -38,7 +38,7 @@ Following client requirements and diaspora demographics:
 - **Touch-Friendly Targets**: All buttons, navigation links, and category pills strictly adhere to minimum 44px–48px touch targets.
 - **Input Zoom Prevention**: Form fields use `text-base sm:text-sm` (16px font size) to eliminate iOS Safari auto-zoom on focus.
 - **Zero Scroll Interception**: All page components allow uninterrupted vertical thumb scrolling.
-- **Direct WhatsApp Escalation**: Download links and contact forms provide 1-tap WhatsApp deep links (`https://wa.me/447979637777`) with pre-filled inquiries, replacing intrusive browser `alert()` popups.
+- **WhatsApp-First Ordering & Payment**: Every product modal, cart drawer checkout, and pricing CTA directs buyers into pre-formatted, itemized WhatsApp order tickets (`07979637777`). Customers confirm their TV device and receive direct UK Bank Transfer (Faster Payments) or Card payment details with zero checkout friction or third-party processor delays.
 
 ---
 

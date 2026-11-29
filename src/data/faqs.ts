@@ -18,7 +18,7 @@ export const FAQ_ITEMS: FaqItem[] = [
   {
     id: "faq-3",
     question: "How quickly will I receive my login credentials after paying?",
-    answer: "Activation is fully automated. As soon as your PayPal checkout is approved, your personal activation credentials and step-by-step setup guide will be dispatched immediately to your email address and WhatsApp number within 60 to 120 seconds. If you have questions, our UK helpline is 07979637777.",
+    answer: "Activation is rapid and guided. As soon as your order enquiry is confirmed via our 24/7 WhatsApp desk, your personal activation credentials and step-by-step setup guide will be dispatched immediately to your email address and WhatsApp within minutes. If you have questions, our UK helpline is 07979637777.",
   },
   {
     id: "faq-4",
@@ -27,8 +27,8 @@ export const FAQ_ITEMS: FaqItem[] = [
   },
   {
     id: "faq-5",
-    question: "How does the PayPal payment work?",
-    answer: "We support instant, secure checkout via PayPal in British Pounds (£ GBP). You can pay using your PayPal balance, linked bank account, Debit/Credit Card (Visa, Mastercard, Amex), or PayPal Pay in 3 instalments. All transactions are securely processed by Shiva Technology Ltd trading as ChitramTV UK.",
+    question: "How do I pay and activate my subscription?",
+    answer: "Ordering is simple and direct via our 24/7 UK WhatsApp Help Desk (07979637777). Once you select your package, our team confirms your TV or Firestick device and provides secure payment instructions via UK Bank Transfer (Faster Payments) or Debit/Credit Card. All transactions are handled by Shiva Technology Ltd trading as ChitramTV UK.",
   },
   {
     id: "faq-6",
