@@ -16,6 +16,7 @@ import {
   RotateCcw,
   Sparkles,
   ArrowRight,
+  MessageSquare,
 } from "lucide-react";
 import { Button } from "@/components/ui/button";
 
@@ -275,26 +276,19 @@ export default function PlansPage() {
                 <div className="pt-4 border-t border-gray-100">
                   <Button
                     onClick={() => openPlan(plan)}
-                    variant={isBestValue ? "default" : "outline"}
+                    variant="default"
                     size="lg"
-                    className={`w-full font-bold justify-center h-12 text-sm min-h-[48px] ${
-                      isBestValue
-                        ? "bg-[#dd0e1c] hover:bg-[#b00b16] text-white shadow-sm"
-                        : isRenewal
-                        ? "border-emerald-600 bg-emerald-50 hover:bg-emerald-100 text-emerald-800"
-                        : isBox
-                        ? "border-amber-500 bg-amber-50 hover:bg-amber-100 text-amber-900"
-                        : "bg-white border-gray-300 hover:bg-gray-50 text-gray-800 shadow-sm"
-                    }`}
+                    className="w-full font-bold justify-center h-12 text-sm min-h-[48px] bg-emerald-600 hover:bg-emerald-700 text-white shadow-sm flex items-center gap-2"
                   >
+                    <MessageSquare className="w-4 h-4" />
                     <span>
                       {isRenewal
-                        ? "Renew Existing Subscription"
+                        ? "Renew on WhatsApp"
                         : isBox
-                        ? "Order C1 Box + 1Yr Bundle"
+                        ? "Order Box Bundle on WhatsApp"
                         : isHardware
-                        ? "Order Standalone C1 Box"
-                        : "Order via WhatsApp"}
+                        ? "Order C1 Box on WhatsApp"
+                        : "Order on WhatsApp"}
                     </span>
                   </Button>
                 </div>

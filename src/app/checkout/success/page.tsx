@@ -15,8 +15,8 @@ import {
   AlertCircle,
   FileText,
 } from "lucide-react";
-import { useCart } from "@/context/CartContext";
 import { COMPANY_NAME, HELPLINE_PHONE, WHATSAPP_PHONE, BRAND_NAME } from "@/data/plans";
+import { useCart } from "@/context/CartContext";
 
 interface CapturedOrderDetails {
   orderId: string;
@@ -31,19 +31,16 @@ interface CapturedOrderDetails {
 }
 
 function CheckoutSuccessContent() {
+  const { clearCart } = useCart();
   const searchParams = useSearchParams();
   const token = searchParams.get("token") || searchParams.get("orderId");
   const isMock = searchParams.get("mock") === "true";
-  const { clearCart } = useCart();
 
   const [isLoading, setIsLoading] = useState(true);
   const [error, setError] = useState<string | null>(null);
   const [orderDetails, setOrderDetails] = useState<CapturedOrderDetails | null>(null);
 
   useEffect(() => {
-    // Clear cart immediately upon successful redirect arrival
-    clearCart();
-
     const currentToken = token;
     if (!currentToken) {
       setIsLoading(false);
@@ -106,7 +103,7 @@ function CheckoutSuccessContent() {
     return () => {
       isMounted = false;
     };
-  }, [token, clearCart]);
+  }, [token]);
 
   if (isLoading) {
     return (

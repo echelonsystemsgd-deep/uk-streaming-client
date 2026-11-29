@@ -14,7 +14,6 @@ import {
   Tv,
   ChevronDown,
 } from "lucide-react";
-import { useCart } from "@/context/CartContext";
 import { useScrollLock } from "@/hooks/useScrollLock";
 
 interface NavbarProps {
@@ -26,7 +25,6 @@ export function Navbar({ onSubscribeClick }: NavbarProps) {
   const [searchQuery, setSearchQuery] = useState("");
   const pathname = usePathname();
   const router = useRouter();
-  const { totalItems, totalPrice, setIsCartDrawerOpen } = useCart();
 
   // Close menu on Escape
   useEffect(() => {
@@ -116,28 +114,23 @@ export function Navbar({ onSubscribeClick }: NavbarProps) {
           </form>
         </div>
 
-        {/* Right Suite: Cart Button + Mobile Hamburger */}
-        <div className="flex items-center gap-3">
-          {/* Cart Button */}
-          <button
-            onClick={() => setIsCartDrawerOpen(true)}
-            className="flex items-center gap-2 bg-gray-100 hover:bg-gray-200 border border-gray-300 px-3 py-2 rounded text-left transition-colors"
+        {/* Right Suite: Direct WhatsApp Order Desk + Mobile Hamburger */}
+        <div className="flex items-center gap-2 sm:gap-3">
+          {/* Direct WhatsApp Order Desk Button */}
+          <a
+            href="https://wa.me/447979637777?text=Hi%20ChitramTV%20Support%2C%20I%20have%20an%20order%20enquiry."
+            target="_blank"
+            rel="noopener noreferrer"
+            className="flex items-center gap-2 bg-emerald-600 hover:bg-emerald-700 text-white px-3 sm:px-4 py-2 rounded text-xs font-bold transition-colors shadow-sm select-none"
+            title="Chat on WhatsApp (07979637777)"
           >
-            <div className="relative">
-              <ShoppingBag className="w-5 h-5 text-gray-700" />
-              {totalItems > 0 && (
-                <span className="absolute -top-1.5 -right-2 bg-[#dd0e1c] text-white text-[10px] font-bold rounded-full h-4 w-4 flex items-center justify-center">
-                  {totalItems}
-                </span>
-              )}
+            <MessageSquare className="w-4 h-4 text-white shrink-0" />
+            <div className="hidden sm:block text-left leading-tight">
+              <div className="text-[10px] text-emerald-100 font-medium">Order Desk</div>
+              <div className="font-extrabold text-white">24/7 WhatsApp</div>
             </div>
-            <div className="hidden sm:block text-xs">
-              <div className="text-gray-500 font-medium">Cart</div>
-              <div className="text-gray-900 font-bold">
-                {totalItems} item(s) - £{totalPrice.toFixed(2)}
-              </div>
-            </div>
-          </button>
+            <span className="sm:hidden text-xs font-bold">WhatsApp</span>
+          </a>
 
           {/* Mobile Hamburger Button */}
           <button

@@ -82,9 +82,10 @@ export default function BuyNowPage() {
               const renewalPlan = PRICING_PLANS.find((p) => p.isRenewal) || PRICING_PLANS[3];
               openPlan(renewalPlan);
             }}
-            className="bg-[#dd0e1c] hover:bg-[#b00b16] text-white px-6 py-3 rounded font-bold uppercase text-xs shrink-0 shadow transition-colors"
+            className="bg-emerald-600 hover:bg-emerald-700 active:scale-[0.98] text-white px-6 py-3 rounded-lg font-bold uppercase text-xs shrink-0 shadow flex items-center gap-2 transition-all cursor-pointer select-none"
           >
-            Renew Existing Line
+            <MessageSquare className="w-4 h-4" />
+            <span>Renew on WhatsApp (£89.99)</span>
           </button>
         </div>
       </div>

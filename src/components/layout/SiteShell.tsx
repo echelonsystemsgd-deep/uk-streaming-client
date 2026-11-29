@@ -1,14 +1,13 @@
 "use client";
 
 import React, { createContext, useContext, useState } from "react";
+import { CartProvider } from "@/context/CartContext";
 import { TopBanner } from "@/components/layout/TopBanner";
 import { Navbar } from "@/components/layout/Navbar";
 import { Footer } from "@/components/layout/Footer";
 import { StickyFooterBar } from "@/components/layout/StickyFooterBar";
 import { PayPalModal } from "@/components/checkout/PayPalModal";
 import { PRICING_PLANS, PricingPlan } from "@/data/plans";
-import { CartProvider } from "@/context/CartContext";
-import { CartDrawer } from "@/components/cart/CartDrawer";
 
 interface SiteShellContextType {
   openPlan: (plan: PricingPlan) => void;
@@ -55,8 +54,6 @@ export function SiteShell({ children }: SiteShellProps) {
           <Footer />
 
           <StickyFooterBar onSubscribeClick={quickSubscribe} />
-
-          <CartDrawer />
 
           <PayPalModal
             isOpen={isModalOpen}

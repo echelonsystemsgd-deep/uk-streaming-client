@@ -2,21 +2,15 @@
 
 import React, { useState } from "react";
 import Image from "next/image";
-import Link from "next/link";
 import {
-  ShoppingBag,
-  Zap,
   Eye,
   Check,
-  ShieldCheck,
-  Tv,
   Star,
-  RefreshCw,
   X,
   ArrowRight,
+  MessageSquare,
 } from "lucide-react";
 import { PRICING_PLANS, PricingPlan } from "@/data/plans";
-import { useCart } from "@/context/CartContext";
 import { useScrollLock } from "@/hooks/useScrollLock";
 
 interface PricingSectionProps {
@@ -24,24 +18,10 @@ interface PricingSectionProps {
 }
 
 export function PricingSection({ onSelectPlan }: PricingSectionProps) {
-  const { addToCart } = useCart();
   const [quickviewPlan, setQuickviewPlan] = useState<PricingPlan | null>(null);
-  const [selectedDevice, setSelectedDevice] = useState("Amazon Fire TV Stick");
-  const [accountIdentifier, setAccountIdentifier] = useState("");
-  const [addedToast, setAddedToast] = useState<string | null>(null);
 
   // Lock background scrolling when Quickview modal is open
   useScrollLock(Boolean(quickviewPlan));
-
-  const handleAddToCart = (plan: PricingPlan, e: React.MouseEvent) => {
-    e.stopPropagation();
-    addToCart(plan, {
-      deviceType: selectedDevice,
-      accountIdentifier: plan.isRenewal ? accountIdentifier : undefined,
-    });
-    setAddedToast(plan.name);
-    setTimeout(() => setAddedToast(null), 3000);
-  };
 
   return (
     <section id="plans" className="py-12 sm:py-16 bg-[#f4f6f8] border-b border-gray-200">
@@ -57,26 +37,16 @@ export function PricingSection({ onSelectPlan }: PricingSectionProps) {
             </h2>
           </div>
           <p className="text-xs text-gray-600 sm:text-right max-w-md">
-            All prices in British Pounds (£ GBP). 14 Days Catch-Up TV included. Instant digital dispatch &amp; UK courier delivery.
+            All prices in British Pounds (£ GBP). 14 Days Catch-Up TV included. Instant 24/7 activation &amp; UK courier dispatch via WhatsApp.
           </p>
         </div>
 
-        {/* Added to Cart Notification Toast */}
-        {addedToast && (
-          <div className="fixed top-20 right-4 z-50 bg-[#2c3640] text-white px-5 py-3 rounded shadow-xl border-l-4 border-[#50ad55] flex items-center gap-3 animate-in slide-in-from-top-2">
-            <Check className="w-5 h-5 text-[#50ad55]" />
-            <div className="text-xs">
-              <span className="font-bold">{addedToast}</span> was added to your shopping cart!
-            </div>
-          </div>
-        )}
-
-        {/* 6-Product Grid (Journal 3 Classic E-Commerce Cards) */}
+        {/* 6-Product Grid (Clean Single-CTA Cards) */}
         <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
           {PRICING_PLANS.map((plan) => (
             <div
               key={plan.id}
-              className="bg-white rounded border border-gray-200 hover:border-gray-300 shadow-sm hover:shadow-md transition-all flex flex-col overflow-hidden group"
+              className="bg-white rounded-xl border border-gray-200 hover:border-gray-300 shadow-sm hover:shadow-md transition-all flex flex-col overflow-hidden group"
             >
               {/* Product Card Top: Badges & Image */}
               <div className="relative aspect-square w-full bg-gray-50 p-6 flex items-center justify-center border-b border-gray-100">
@@ -104,7 +74,8 @@ export function PricingSection({ onSelectPlan }: PricingSectionProps) {
                 {/* Quickview Floating Button */}
                 <button
                   onClick={() => setQuickviewPlan(plan)}
-                  className="absolute bottom-3 left-1/2 -translate-x-1/2 bg-[#2c3640]/90 hover:bg-[#2c3640] text-white text-xs font-semibold px-4 py-1.5 rounded-full opacity-0 group-hover:opacity-100 transition-opacity shadow flex items-center gap-1.5 backdrop-blur-sm"
+                  className="absolute bottom-3 left-1/2 -translate-x-1/2 bg-[#2c3640]/90 hover:bg-[#2c3640] text-white text-xs font-semibold px-4 py-1.5 rounded-full opacity-0 group-hover:opacity-100 transition-opacity shadow flex items-center gap-1.5 backdrop-blur-sm cursor-pointer"
+                  title="Preview details"
                 >
                   <Eye className="w-3.5 h-3.5 text-[#fdc22d]" />
                   <span>Quickview</span>
@@ -112,67 +83,62 @@ export function PricingSection({ onSelectPlan }: PricingSectionProps) {
               </div>
 
               {/* Product Card Body: Info & Price */}
-              <div className="p-5 flex-1 flex flex-col">
-                <div className="flex items-center gap-1 mb-2 text-[#fdc22d]">
-                  {[...Array(5)].map((_, i) => (
-                    <Star key={i} className="w-3.5 h-3.5 fill-current" />
-                  ))}
-                  <span className="text-[11px] text-gray-400 font-semibold ml-1">
-                    (4.9)
-                  </span>
-                </div>
-
-                <h3 className="text-sm font-bold text-gray-900 hover:text-[#dd0e1c] transition-colors line-clamp-2 leading-snug">
-                  {plan.name}
-                </h3>
-
-                <p className="text-xs text-gray-500 mt-1 line-clamp-2 leading-relaxed">
-                  {plan.description}
-                </p>
-
-                {/* Price Display */}
-                <div className="mt-4 pt-3 border-t border-gray-100 flex items-baseline gap-2">
-                  <span className="text-xl sm:text-2xl font-black text-[#dd0e1c]">
-                    £{plan.price.toFixed(2)}
-                  </span>
-                  {plan.originalPrice && (
-                    <span className="text-xs font-medium text-gray-400 line-through">
-                      £{plan.originalPrice.toFixed(2)}
+              <div className="p-5 flex-1 flex flex-col justify-between">
+                <div>
+                  <div className="flex items-center gap-1 mb-2 text-[#fdc22d]">
+                    {[...Array(5)].map((_, i) => (
+                      <Star key={i} className="w-3.5 h-3.5 fill-current" />
+                    ))}
+                    <span className="text-[11px] text-gray-400 font-semibold ml-1">
+                      5.0 (UK Verified)
                     </span>
-                  )}
-                  <span className="text-[11px] text-gray-500 font-medium ml-auto">
-                    {plan.period}
-                  </span>
+                  </div>
+
+                  <h3 className="font-bold text-sm text-gray-900 leading-snug line-clamp-2 min-h-[40px]">
+                    {plan.name}
+                  </h3>
+
+                  {/* Pricing row */}
+                  <div className="mt-3 flex items-baseline gap-2">
+                    <span className="text-2xl font-black text-[#dd0e1c]">
+                      £{plan.price.toFixed(2)}
+                    </span>
+                    {plan.originalPrice && (
+                      <span className="text-xs text-gray-400 line-through">
+                        £{plan.originalPrice.toFixed(2)}
+                      </span>
+                    )}
+                    <span className="text-xs font-bold text-gray-600">
+                      ({plan.period})
+                    </span>
+                  </div>
+
+                  {/* Highlights list */}
+                  <div className="mt-4 space-y-1.5 text-xs text-gray-600">
+                    <div className="flex items-center gap-1.5">
+                      <Check className="w-3.5 h-3.5 text-[#50ad55] shrink-0" />
+                      <span>500+ Indian Live TV Channels</span>
+                    </div>
+                    <div className="flex items-center gap-1.5">
+                      <Check className="w-3.5 h-3.5 text-[#50ad55] shrink-0" />
+                      <span>14 Days Catch-Up TV DVR</span>
+                    </div>
+                    <div className="flex items-center gap-1.5">
+                      <Check className="w-3.5 h-3.5 text-[#50ad55] shrink-0" />
+                      <span>Up to {plan.devices} simultaneous devices</span>
+                    </div>
+                  </div>
                 </div>
 
-                {/* Key Bullet Highlights */}
-                <div className="mt-3 space-y-1 text-[11px] text-gray-600">
-                  <div className="flex items-center gap-1.5">
-                    <Check className="w-3.5 h-3.5 text-[#50ad55] shrink-0" />
-                    <span>14 Days Catch-Up TV DVR</span>
-                  </div>
-                  <div className="flex items-center gap-1.5">
-                    <Check className="w-3.5 h-3.5 text-[#50ad55] shrink-0" />
-                    <span>Up to {plan.devices} simultaneous devices</span>
-                  </div>
-                </div>
-
-                {/* Action Buttons (Journal 3 Two-Action Setup) */}
-                <div className="mt-5 pt-3 border-t border-gray-100 grid grid-cols-2 gap-2">
-                  <button
-                    onClick={(e) => handleAddToCart(plan, e)}
-                    className="w-full bg-[#2c3640] hover:bg-[#3a4754] text-white text-xs font-bold uppercase py-2.5 px-3 rounded flex items-center justify-center gap-1.5 transition-colors shadow-sm"
-                  >
-                    <ShoppingBag className="w-3.5 h-3.5 text-[#fdc22d]" />
-                    <span>Add to Cart</span>
-                  </button>
-
+                {/* Single Primary Action: Order via WhatsApp */}
+                <div className="mt-5 pt-3 border-t border-gray-100">
                   <button
                     onClick={() => onSelectPlan(plan)}
-                    className="w-full bg-[#dd0e1c] hover:bg-[#b00b16] text-white text-xs font-bold uppercase py-2.5 px-3 rounded flex items-center justify-center gap-1.5 transition-colors shadow-sm"
+                    className="w-full bg-emerald-600 hover:bg-emerald-700 active:scale-[0.98] text-white text-xs sm:text-sm font-bold uppercase py-3 px-4 rounded-lg flex items-center justify-center gap-2 transition-all shadow-sm cursor-pointer select-none"
                   >
-                    <Zap className="w-3.5 h-3.5" />
-                    <span>Buy Now</span>
+                    <MessageSquare className="w-4 h-4 text-white" />
+                    <span>Order on WhatsApp</span>
+                    <ArrowRight className="w-3.5 h-3.5 ml-0.5" />
                   </button>
                 </div>
               </div>
@@ -189,20 +155,21 @@ export function PricingSection({ onSelectPlan }: PricingSectionProps) {
           onClick={() => setQuickviewPlan(null)}
         >
           <div
-            className="bg-white rounded-lg shadow-2xl max-w-2xl w-full overflow-hidden border border-gray-300 animate-in fade-in zoom-in-95 pointer-events-auto overscroll-contain"
+            className="bg-white rounded-2xl shadow-2xl max-w-2xl w-full overflow-hidden border border-gray-300 animate-in fade-in zoom-in-95 pointer-events-auto overscroll-contain"
             onClick={(e) => e.stopPropagation()}
           >
             {/* Modal Header */}
             <div className="bg-[#2c3640] text-white p-4 flex items-center justify-between">
               <div className="flex items-center gap-2">
-                <span className="text-xs bg-[#dd0e1c] px-2 py-0.5 rounded font-bold uppercase">
+                <span className="text-xs bg-[#dd0e1c] px-2.5 py-0.5 rounded font-bold uppercase">
                   Product Details
                 </span>
-                <span className="text-xs text-gray-300">ChitramTV UK</span>
+                <span className="text-xs text-gray-300">ChitramTV UK Official</span>
               </div>
               <button
                 onClick={() => setQuickviewPlan(null)}
-                className="text-gray-300 hover:text-white p-1"
+                className="text-gray-300 hover:text-white p-1 rounded-full hover:bg-gray-700/50 transition-colors"
+                aria-label="Close"
               >
                 <X className="w-5 h-5" />
               </button>
@@ -210,7 +177,7 @@ export function PricingSection({ onSelectPlan }: PricingSectionProps) {
 
             {/* Modal Content */}
             <div className="p-6 grid grid-cols-1 sm:grid-cols-2 gap-6 items-center">
-              <div className="relative aspect-square w-full bg-gray-50 border rounded p-4 flex items-center justify-center">
+              <div className="relative aspect-square w-full bg-gray-50 border rounded-xl p-4 flex items-center justify-center">
                 <Image
                   src={quickviewPlan.image}
                   alt={quickviewPlan.name}
@@ -242,22 +209,6 @@ export function PricingSection({ onSelectPlan }: PricingSectionProps) {
                   {quickviewPlan.description}
                 </p>
 
-                {/* Renewal Field if applicable */}
-                {quickviewPlan.isRenewal && (
-                  <div className="bg-amber-50 border border-amber-200 p-2.5 rounded text-xs space-y-1">
-                    <label className="font-bold text-gray-800 block">
-                      Account ID or Box MAC Address:
-                    </label>
-                    <input
-                      type="text"
-                      value={accountIdentifier}
-                      onChange={(e) => setAccountIdentifier(e.target.value)}
-                      placeholder="e.g. CTV-88912 or 00:1A:79:..."
-                      className="w-full px-2 py-1.5 text-xs bg-white border border-gray-300 rounded"
-                    />
-                  </div>
-                )}
-
                 {/* Feature Bullet Points */}
                 <div className="space-y-1.5 text-xs text-gray-700 max-h-40 overflow-y-auto pr-1">
                   {quickviewPlan.features.slice(0, 5).map((f, i) => (
@@ -268,29 +219,19 @@ export function PricingSection({ onSelectPlan }: PricingSectionProps) {
                   ))}
                 </div>
 
-                {/* Action Buttons */}
-                <div className="pt-2 grid grid-cols-2 gap-2">
-                  <button
-                    onClick={(e) => {
-                      handleAddToCart(quickviewPlan, e);
-                      setQuickviewPlan(null);
-                    }}
-                    className="w-full bg-[#2c3640] hover:bg-[#3a4754] text-white text-xs font-bold uppercase py-2.5 rounded flex items-center justify-center gap-1.5 shadow"
-                  >
-                    <ShoppingBag className="w-3.5 h-3.5 text-[#fdc22d]" />
-                    <span>Add to Cart</span>
-                  </button>
-
+                {/* Single Primary Action inside Quickview */}
+                <div className="pt-3 border-t border-gray-100">
                   <button
                     onClick={() => {
                       const p = quickviewPlan;
                       setQuickviewPlan(null);
                       onSelectPlan(p);
                     }}
-                    className="w-full bg-[#dd0e1c] hover:bg-[#b00b16] text-white text-xs font-bold uppercase py-2.5 rounded flex items-center justify-center gap-1.5 shadow"
+                    className="w-full bg-emerald-600 hover:bg-emerald-700 active:scale-[0.98] text-white text-xs sm:text-sm font-bold uppercase py-3 px-4 rounded-lg flex items-center justify-center gap-2 transition-all shadow cursor-pointer select-none"
                   >
-                    <Zap className="w-3.5 h-3.5" />
-                    <span>Buy Now</span>
+                    <MessageSquare className="w-4 h-4 text-white" />
+                    <span>Order on WhatsApp — £{quickviewPlan.price.toFixed(2)}</span>
+                    <ArrowRight className="w-3.5 h-3.5 ml-0.5" />
                   </button>
                 </div>
               </div>
