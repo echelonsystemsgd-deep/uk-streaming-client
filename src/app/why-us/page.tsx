@@ -183,9 +183,9 @@ export default function WhyUsPage() {
             <div className="h-10 w-10 rounded-lg bg-red-50 border border-red-200 flex items-center justify-center text-[#dd0e1c]">
               <ShieldCheck className="h-5 w-5" />
             </div>
-            <h3 className="text-base font-bold text-[#2c3640]">100% PayPal Buyer Protection</h3>
+            <h3 className="text-base font-bold text-[#2c3640]">Direct UK Faster Payments &amp; Card</h3>
             <p className="text-xs text-gray-600 leading-relaxed">
-              All transactions are processed through PayPal in British Pounds (£ GBP). No credit card details stored on our servers. 7-day full refund policy.
+              Order securely through our UK WhatsApp desk via UK Faster Payments (Bank Transfer) or Card in British Pounds (£ GBP). Transparent pricing and 7-day refund guarantee.
             </p>
           </div>
 

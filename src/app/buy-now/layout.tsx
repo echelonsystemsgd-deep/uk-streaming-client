@@ -6,7 +6,7 @@ const siteUrl = getSiteUrl();
 export const metadata: Metadata = {
   title: "ChitramTV UK | Official IPTV Boxes & Subscription Passes",
   description:
-    "Order genuine ChitramTV C1 boxes and 1 to 14-month subscriptions with fast UK delivery. Full PayPal protection and instant activation. Choose your package now!",
+    "Order genuine ChitramTV C1 boxes and 1 to 14-month subscriptions with fast UK delivery. Direct WhatsApp support and instant activation. Choose your package now!",
   alternates: {
     canonical: `${siteUrl}/buy-now`,
   },
@@ -17,7 +17,7 @@ export const metadata: Metadata = {
     siteName: "ChitramTV UK",
     title: "ChitramTV UK | Official IPTV Boxes & Subscription Passes",
     description:
-      "Order genuine ChitramTV C1 boxes and 1 to 14-month subscriptions with fast UK delivery. Full PayPal protection and instant activation. Choose your package now!",
+      "Order genuine ChitramTV C1 boxes and 1 to 14-month subscriptions with fast UK delivery. Direct WhatsApp support and instant activation. Choose your package now!",
     images: [
       {
         url: "/og-image.jpg",
@@ -32,7 +32,7 @@ export const metadata: Metadata = {
     card: "summary_large_image",
     title: "ChitramTV UK | Official IPTV Boxes & Subscription Passes",
     description:
-      "Order genuine ChitramTV C1 boxes and 1 to 14-month subscriptions with fast UK delivery. Full PayPal protection and instant activation. Choose your package now!",
+      "Order genuine ChitramTV C1 boxes and 1 to 14-month subscriptions with fast UK delivery. Direct WhatsApp support and instant activation. Choose your package now!",
     images: ["/og-image.jpg"],
   },
   robots: {

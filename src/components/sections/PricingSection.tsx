@@ -96,18 +96,35 @@ export function PricingSection({ onSelectPlan }: PricingSectionProps) {
                   </h3>
 
                   {/* Pricing row */}
-                  <div className="mt-3 flex items-baseline gap-2">
-                    <span className="text-2xl font-black text-[#dd0e1c]">
-                      £{plan.price.toFixed(2)}
-                    </span>
-                    {plan.originalPrice && (
-                      <span className="text-xs text-gray-400 line-through">
-                        £{plan.originalPrice.toFixed(2)}
+                  <div className="mt-3">
+                    <div className="flex items-baseline gap-2">
+                      <span className="text-2xl font-black text-[#dd0e1c]">
+                        £{plan.price.toFixed(2)}
                       </span>
+                      {plan.originalPrice && (
+                        <span className="text-xs text-gray-400 line-through">
+                          £{plan.originalPrice.toFixed(2)}
+                        </span>
+                      )}
+                      <span className="text-xs font-bold text-gray-600">
+                        ({plan.period})
+                      </span>
+                    </div>
+
+                    {/* Effective Monthly Breakdown Pill */}
+                    {plan.effectiveMonthly && (
+                      <div className="mt-2 flex items-center gap-1.5 flex-wrap">
+                        <span className="inline-flex items-center gap-1 bg-emerald-50 border border-emerald-200 text-emerald-800 text-[11px] font-extrabold px-2 py-0.5 rounded-md">
+                          <span className="h-1.5 w-1.5 rounded-full bg-emerald-500 animate-pulse" />
+                          Rate: {plan.effectiveMonthly}/month
+                        </span>
+                        {plan.savings && (
+                          <span className="text-[10px] font-bold text-[#dd0e1c] bg-red-50 border border-red-200 px-1.5 py-0.5 rounded">
+                            {plan.savings}
+                          </span>
+                        )}
+                      </div>
                     )}
-                    <span className="text-xs font-bold text-gray-600">
-                      ({plan.period})
-                    </span>
                   </div>
 
                   {/* Highlights list */}
@@ -201,6 +218,19 @@ export function PricingSection({ onSelectPlan }: PricingSectionProps) {
                     ({quickviewPlan.period})
                   </span>
                 </div>
+
+                {quickviewPlan.effectiveMonthly && (
+                  <div className="mt-1 flex items-center gap-2">
+                    <span className="inline-flex items-center gap-1 bg-emerald-50 border border-emerald-200 text-emerald-800 text-xs font-bold px-2 py-0.5 rounded">
+                      Rate: {quickviewPlan.effectiveMonthly}/month
+                    </span>
+                    {quickviewPlan.savings && (
+                      <span className="text-xs font-bold text-[#dd0e1c]">
+                        ({quickviewPlan.savings})
+                      </span>
+                    )}
+                  </div>
+                )}
 
                 <p className="text-xs text-gray-600 leading-relaxed">
                   {quickviewPlan.description}

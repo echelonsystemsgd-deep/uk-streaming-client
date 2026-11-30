@@ -33,16 +33,16 @@ const EXTENDED_FAQS: ExtendedFaqItem[] = [
   {
     id: "faq-3",
     category: "billing",
-    categoryLabel: "Payments & PayPal",
-    question: "How does PayPal payment and Buyer Protection work?",
-    answer: "All subscription passes and hardware orders are billed securely in British Pounds (£ GBP) through PayPal. You can pay using your PayPal balance, linked bank account, or any major credit/debit card (Visa, Mastercard, Amex). Every transaction is covered by PayPal's 100% Buyer Protection guarantee, meaning your funds are secure and you are never locked into automatic rolling contracts."
+    categoryLabel: "Payments & Billing",
+    question: "How do payments and ordering work?",
+    answer: "All subscription passes and hardware orders are billed securely in British Pounds (£ GBP). Once you select your package via our official UK WhatsApp desk (+44 7979637777), our support team confirms your streaming device and provides direct payment instructions via UK Faster Payments (Bank Transfer) or Card. You are never locked into automatic rolling contracts or unexpected renewals."
   },
   {
     id: "faq-4",
     category: "setup",
     categoryLabel: "Setup & Devices",
     question: "How quickly do I receive my streaming credentials after paying?",
-    answer: "Credential dispatch is fully automated and runs 24 hours a day, 7 days a week. Within 60 to 120 seconds of your PayPal payment being approved, your unique username, password, Downloader quick-code, and personal M3U playlist URL are dispatched directly to your WhatsApp number and email address."
+    answer: "Credential dispatch is rapid. Within minutes of your order confirmation via WhatsApp, your unique username, password, Downloader quick-code, and setup guide are dispatched directly to your WhatsApp and email address."
   },
   {
     id: "faq-5",
@@ -68,9 +68,9 @@ const EXTENDED_FAQS: ExtendedFaqItem[] = [
   {
     id: "faq-8",
     category: "billing",
-    categoryLabel: "Payments & PayPal",
+    categoryLabel: "Payments & Billing",
     question: "Is there a money-back guarantee?",
-    answer: "Yes. We offer an unconditional 7-Day Money-Back Guarantee. If you experience streaming difficulties or buffering that our 24/7 UK support desk cannot resolve, we will issue a full refund back to your original PayPal payment method with zero deductions."
+    answer: "Yes. We offer an unconditional 7-Day Money-Back Guarantee. If you experience streaming difficulties or buffering that our UK support desk cannot resolve, we will issue a full refund back to you with zero deductions."
   },
   {
     id: "faq-9",
@@ -91,7 +91,7 @@ const EXTENDED_FAQS: ExtendedFaqItem[] = [
 const CATEGORIES = [
   { id: "all", label: "All Questions (10)" },
   { id: "setup", label: "Setup & Devices" },
-  { id: "billing", label: "Payments & PayPal" },
+  { id: "billing", label: "Payments & Orders" },
   { id: "catchup", label: "Catch-Up TV" },
   { id: "tech", label: "Broadband & Speed" },
 ];
@@ -177,7 +177,7 @@ export default function FaqPage() {
             Frequently Asked <span className="text-[#dd0e1c]">Questions</span>
           </h1>
           <p className="mt-4 text-sm sm:text-base text-gray-600 leading-relaxed">
-            Everything you need to know about ChitramTV UK: 14-day catch-up, PayPal security, Amazon Firestick installation, and UK broadband compatibility.
+            Everything you need to know about ChitramTV UK: 14-day catch-up, device installation, ordering, and UK broadband compatibility.
           </p>
         </div>
       </section>
@@ -189,7 +189,7 @@ export default function FaqPage() {
           <Search className="absolute left-3.5 top-3.5 h-4 w-4 text-gray-400 pointer-events-none" />
           <input
             type="text"
-            placeholder="Search questions (e.g. PayPal, Firestick, Catch-up, Virgin Media)..."
+            placeholder="Search questions (e.g. Firestick, Catch-up, Renewal, Virgin Media)..."
             value={searchQuery}
             onChange={(e) => setSearchQuery(e.target.value)}
             className="w-full rounded-lg border border-gray-300 bg-white pl-10 pr-10 py-3 text-base sm:text-sm text-gray-900 placeholder:text-gray-400 focus:border-[#dd0e1c] focus:outline-none focus:ring-1 focus:ring-[#dd0e1c] min-h-[46px] shadow-sm"

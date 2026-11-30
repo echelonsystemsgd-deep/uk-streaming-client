@@ -29,7 +29,7 @@ const TESTIMONIALS: Testimonial[] = [
     location: "Birmingham (Smethwick)",
     device: "Samsung Smart TV",
     plan: "14 Months Pass",
-    comment: "We replaced our old satellite setup. We get Sun TV, Star Maa, and all Hindi soaps for under £6.43 a month. Setup took 3 minutes and PayPal buyer protection gave us complete peace of mind."
+    comment: "We replaced our old satellite setup. We get Sun TV, Star Maa, and all Hindi soaps for under £6.43 a month. Setup took 3 minutes and direct UK WhatsApp support gave us complete peace of mind."
   },
   {
     name: "Jaswinder Dhillon",

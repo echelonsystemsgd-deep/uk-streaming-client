@@ -177,6 +177,9 @@ export function PayPalModal({ isOpen, onClose, plan }: PayPalModalProps) {
                   {plan.period && (
                     <div className="text-[10px] text-zinc-500 font-medium">{plan.period}</div>
                   )}
+                  {plan.effectiveMonthly && plan.effectiveMonthly !== `${currency}${plan.price.toFixed(2)}` && (
+                    <div className="text-[10px] text-emerald-400 font-bold mt-0.5">({plan.effectiveMonthly}/mo)</div>
+                  )}
                 </div>
               </div>
 

@@ -272,7 +272,7 @@ export function ValuePropositionSection() {
           </div>
         </div>
 
-        {/* CARD 3: 100% PAYPAL PROTECTION & TRUST VERIFICATION (FULL WIDTH) */}
+        {/* CARD 3: 100% VERIFIED UK ORDERING & TRUST (FULL WIDTH) */}
         <div className="rounded-2xl border border-gray-200 bg-white p-6 sm:p-8 shadow-sm relative overflow-hidden">
           <div className="grid grid-cols-1 lg:grid-cols-12 gap-6 items-center">
             <div className="lg:col-span-4 space-y-2">
@@ -281,10 +281,10 @@ export function ValuePropositionSection() {
                 <span>100% VERIFIED UK COMMERCE</span>
               </div>
               <h3 className="text-2xl sm:text-3xl font-black text-[#2c3640] tracking-tight">
-                PayPal Protected &amp; 7-Day Money-Back
+                Direct UK Ordering &amp; 7-Day Money-Back
               </h3>
               <p className="text-xs sm:text-sm text-gray-600 leading-relaxed">
-                Never risk your card on dodgy forms. Every transaction is covered by PayPal Buyer Protection, billed in GBP with zero rolling contract traps.
+                Order securely via our official UK WhatsApp desk with direct UK Bank Transfer (Faster Payments) or Card. Billed in GBP with instant activation, full 7-day guarantee, and zero rolling contracts.
               </p>
             </div>
 

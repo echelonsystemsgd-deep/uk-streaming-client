@@ -321,7 +321,7 @@ export default function ChannelsPage() {
             Get Instant Access to All 500+ Channels
           </h2>
           <p className="text-xs sm:text-sm text-gray-600 max-w-xl mx-auto">
-            Activation takes under 2 minutes. Receive your credentials via WhatsApp &amp; Email immediately following secure PayPal checkout.
+            Activation takes under 2 minutes. Receive your credentials via WhatsApp &amp; Email immediately upon order confirmation.
           </p>
           <div className="flex flex-col sm:flex-row items-center justify-center gap-3 pt-2">
             <Button
@@ -330,7 +330,7 @@ export default function ChannelsPage() {
               onClick={quickSubscribe}
               className="w-full sm:w-auto font-bold h-12 px-6 bg-emerald-600 hover:bg-emerald-700 text-white shadow-sm"
             >
-              Order via WhatsApp (£6.43/mo)
+              Order via WhatsApp (from £6.43/mo)
             </Button>
             <Link href="/buy-now">
               <Button

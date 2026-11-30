@@ -21,7 +21,7 @@ export function FaqSection() {
             Got Questions? We’ve Got Answers
           </h2>
           <p className="text-base text-gray-600 leading-relaxed">
-            Everything you need to know about our UK streaming subscriptions, devices, 14-day catch-up, and PayPal checkout.
+            Everything you need to know about our UK streaming subscriptions, devices, 14-day catch-up, and quick WhatsApp ordering.
           </p>
         </div>
 
