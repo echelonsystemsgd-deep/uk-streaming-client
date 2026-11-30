@@ -129,11 +129,11 @@ export default function AboutPage() {
           </div>
 
           <h3 className="text-lg font-bold text-gray-900 pt-2">
-            24/7 UK Customer Assistance
+            UK Customer Assistance (Open All Days 09:00 – 18:00)
           </h3>
 
           <p>
-            We are pleased to inform all our valuable customers that you can reach our UK desk directly for any inquiries, setup assistance, or account renewals. We are available 24 x 7 via phone and WhatsApp:
+            We are pleased to inform all our valuable customers that you can reach our UK desk directly for any inquiries, setup assistance, or account renewals. We are open all days from 09:00 to 18:00 via phone and WhatsApp:
           </p>
 
           <div className="p-5 bg-gray-900 text-white rounded-lg flex flex-col sm:flex-row items-center justify-between gap-4">
@@ -156,7 +156,7 @@ export default function AboutPage() {
                 rel="noopener noreferrer"
                 className="bg-emerald-600 hover:bg-emerald-500 text-white px-5 py-2.5 rounded text-xs font-bold uppercase transition-colors"
               >
-                WhatsApp Desk
+                WhatsApp (+44 7979637777)
               </a>
             </div>
           </div>

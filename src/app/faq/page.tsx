@@ -285,7 +285,7 @@ export default function FaqPage() {
           <div className="space-y-1.5 text-center md:text-left">
             <h3 className="text-lg font-bold text-[#2c3640]">Still have questions?</h3>
             <p className="text-xs text-gray-600 max-w-md">
-              Our support team is online 24/7 on WhatsApp and telephone. We respond in under 5 minutes.
+              Our support team is online all days 09:00 - 18:00 on WhatsApp (+44 7979637777) and telephone. We respond in under 5 minutes.
             </p>
           </div>
           <div className="flex flex-col sm:flex-row items-center gap-3 w-full md:w-auto">

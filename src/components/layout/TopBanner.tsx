@@ -43,7 +43,7 @@ export function TopBanner() {
             className="flex items-center gap-1.5 text-emerald-400 hover:text-emerald-300 transition-colors font-medium"
           >
             <MessageSquare className="h-3 w-3 shrink-0" />
-            <span>24/7 WhatsApp</span>
+            <span>WhatsApp: +44 7979637777 (09:00 - 18:00)</span>
           </a>
 
           <span className="text-gray-600 hidden sm:inline">|</span>

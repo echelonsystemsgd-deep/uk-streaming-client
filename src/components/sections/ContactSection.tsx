@@ -60,7 +60,7 @@ export function ContactSection() {
                     WhatsApp Live Desk
                   </h4>
                   <span className="text-xs text-emerald-700 font-semibold">
-                    Fastest Response (&lt;5 Minutes)
+                    Open All Days: 09:00 – 18:00 UK
                   </span>
                 </div>
               </div>
@@ -74,7 +74,7 @@ export function ContactSection() {
                 className="inline-flex items-center justify-center gap-2 rounded-lg bg-emerald-600 hover:bg-emerald-700 text-white font-semibold text-xs px-4 py-3 h-11 w-full transition-colors shadow-sm min-h-[44px]"
               >
                 <MessageSquare className="h-4 w-4" />
-                <span>Chat on WhatsApp (07979637777)</span>
+                <span>Chat on WhatsApp (+44 7979637777)</span>
               </a>
             </Card>
 
@@ -230,7 +230,7 @@ export function ContactSection() {
                       className="inline-flex items-center justify-center gap-2 bg-emerald-600 hover:bg-emerald-700 text-white font-bold text-xs h-12 px-6 rounded-lg transition-colors shadow-sm min-h-[48px]"
                     >
                       <MessageSquare className="h-4 w-4" />
-                      <span>Continue to WhatsApp Desk (07979637777)</span>
+                      <span>Continue to WhatsApp Desk (+44 7979637777)</span>
                       <ExternalLink className="h-3.5 w-3.5 ml-1" />
                     </a>
                     <Button

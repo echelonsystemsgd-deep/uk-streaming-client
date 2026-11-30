@@ -140,10 +140,10 @@ export function Footer() {
                 className="flex items-center gap-2 text-emerald-400 hover:text-emerald-300 transition-colors"
               >
                 <MessageSquare className="w-4 h-4 shrink-0" />
-                <span>24/7 WhatsApp Support</span>
+                <span>WhatsApp: +44 7979637777</span>
               </a>
-              <p className="text-gray-400 pt-1">
-                Hours: Mon – Sun, 9:00 AM – 10:00 PM UK
+              <p className="text-gray-400 pt-1 text-[11px]">
+                Hours: Open All Days, 09:00 – 18:00 (Mon – Sun)
               </p>
               <div className="pt-2 flex items-center gap-3 text-xs text-gray-400">
                 <span className="flex items-center gap-1">

@@ -4,9 +4,9 @@ import { getSiteUrl } from "@/lib/site-url";
 const siteUrl = getSiteUrl();
 
 export const metadata: Metadata = {
-  title: "ChitramTV UK | 24/7 UK Customer Support & Help Desk",
+  title: "ChitramTV UK | UK Customer Support & Help Desk (All Days 09:00 - 18:00)",
   description:
-    "Need assistance with ChitramTV UK? Call our helpline at 07979637777 or message our London technical support team 24/7 on WhatsApp for rapid help. Contact us now!",
+    "Need assistance with ChitramTV UK? Call our helpline at 07979637777 or message our UK technical support team on WhatsApp (+44 7979637777, open all days 09:00 - 18:00) for rapid help. Contact us now!",
   alternates: {
     canonical: `${siteUrl}/contact`,
   },
@@ -15,9 +15,9 @@ export const metadata: Metadata = {
     locale: "en_GB",
     url: `${siteUrl}/contact`,
     siteName: "ChitramTV UK",
-    title: "ChitramTV UK | 24/7 UK Customer Support & Help Desk",
+    title: "ChitramTV UK | UK Customer Support & Help Desk (All Days 09:00 - 18:00)",
     description:
-      "Need assistance with ChitramTV UK? Call our helpline at 07979637777 or message our London technical support team 24/7 on WhatsApp for rapid help. Contact us now!",
+      "Need assistance with ChitramTV UK? Call our helpline at 07979637777 or message our UK technical support team on WhatsApp (+44 7979637777, open all days 09:00 - 18:00) for rapid help. Contact us now!",
     images: [
       {
         url: "/og-image.jpg",
@@ -30,9 +30,9 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "ChitramTV UK | 24/7 UK Customer Support & Help Desk",
+    title: "ChitramTV UK | UK Customer Support & Help Desk (All Days 09:00 - 18:00)",
     description:
-      "Need assistance with ChitramTV UK? Call our helpline at 07979637777 or message our London technical support team 24/7 on WhatsApp for rapid help. Contact us now!",
+      "Need assistance with ChitramTV UK? Call our helpline at 07979637777 or message our UK technical support team on WhatsApp (+44 7979637777, open all days 09:00 - 18:00) for rapid help. Contact us now!",
     images: ["/og-image.jpg"],
   },
   robots: {

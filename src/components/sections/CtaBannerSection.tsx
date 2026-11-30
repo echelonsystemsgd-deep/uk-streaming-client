@@ -53,7 +53,7 @@ export function CtaBannerSection({ onSubscribeClick }: CtaBannerSectionProps) {
                 className="inline-flex items-center justify-center gap-2 rounded-md border border-gray-300 bg-gray-50 hover:bg-gray-100 text-gray-800 font-semibold text-xs px-6 py-3 h-12 w-full sm:w-auto transition-colors shadow-sm"
               >
                 <MessageSquare className="h-4 w-4 text-emerald-600" />
-                <span>Talk to WhatsApp Support</span>
+                <span>WhatsApp Support (+44 7979637777 • 09:00 - 18:00)</span>
               </a>
             </div>
           </div>

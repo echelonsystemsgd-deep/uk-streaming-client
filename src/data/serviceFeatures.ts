@@ -199,7 +199,7 @@ export const TRUST_PILLARS: TrustPillar[] = [
   {
     title: "Official UK WhatsApp Desk",
     highlight: "Direct Bank Transfer & Card",
-    description: "Every pass is activated directly with our dedicated UK support team via WhatsApp with zero payment friction and rapid credential delivery.",
+    description: "Every pass is activated directly with our dedicated UK support team via WhatsApp (+44 7979637777, open all days 09:00 - 18:00) with zero payment friction and rapid credential delivery.",
     badge: "Verified UK Support",
   },
   {

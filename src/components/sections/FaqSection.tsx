@@ -54,7 +54,7 @@ export function FaqSection() {
             className="inline-flex items-center gap-2 rounded-lg bg-gray-50 hover:bg-gray-100 border border-gray-300 text-gray-800 font-semibold text-xs px-5 py-3 h-11 transition-colors shadow-sm"
           >
             <MessageSquare className="h-4 w-4 text-emerald-600" />
-            <span>Chat on WhatsApp (07979637777)</span>
+            <span>Chat on WhatsApp (+44 7979637777 • Open 09:00 – 18:00)</span>
           </a>
         </div>
 

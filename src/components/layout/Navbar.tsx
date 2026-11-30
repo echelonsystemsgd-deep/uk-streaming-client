@@ -125,8 +125,8 @@ export function Navbar({ onSubscribeClick }: NavbarProps) {
           >
             <MessageSquare className="w-4 h-4 text-white shrink-0" />
             <div className="hidden sm:block text-left leading-tight">
-              <div className="text-[10px] text-emerald-100 font-medium">Order Desk</div>
-              <div className="font-extrabold text-white">24/7 WhatsApp</div>
+              <div className="text-[10px] text-emerald-100 font-medium">Open 09:00 - 18:00</div>
+              <div className="font-extrabold text-white">WhatsApp Desk</div>
             </div>
             <span className="sm:hidden text-xs font-bold">WhatsApp</span>
           </a>
@@ -242,7 +242,7 @@ export function Navbar({ onSubscribeClick }: NavbarProps) {
                 className="flex items-center gap-2 text-emerald-400 font-semibold"
               >
                 <MessageSquare className="w-4 h-4" />
-                <span>WhatsApp 24/7 Desk</span>
+                <span>WhatsApp: +44 7979637777 (09:00 - 18:00)</span>
               </a>
             </div>
           </div>

@@ -18,7 +18,7 @@ export const FAQ_ITEMS: FaqItem[] = [
   {
     id: "faq-3",
     question: "How quickly will I receive my login credentials after paying?",
-    answer: "Activation is rapid and guided. As soon as your order enquiry is confirmed via our 24/7 WhatsApp desk, your personal activation credentials and step-by-step setup guide will be dispatched immediately to your email address and WhatsApp within minutes. If you have questions, our UK helpline is 07979637777.",
+    answer: "Activation is rapid and guided. As soon as your order enquiry is confirmed via our WhatsApp desk (open all days 09:00 - 18:00), your personal activation credentials and step-by-step setup guide will be dispatched immediately to your email address and WhatsApp within minutes. If you have questions, our UK helpline is +44 7979637777.",
   },
   {
     id: "faq-4",
@@ -28,7 +28,7 @@ export const FAQ_ITEMS: FaqItem[] = [
   {
     id: "faq-5",
     question: "How do I pay and activate my subscription?",
-    answer: "Ordering is simple and direct via our 24/7 UK WhatsApp Help Desk (07979637777). Once you select your package, our team confirms your TV or Firestick device and provides secure payment instructions via UK Bank Transfer (Faster Payments) or Debit/Credit Card. All transactions are handled by Shiva Technology Ltd trading as ChitramTV UK.",
+    answer: "Ordering is simple and direct via our UK WhatsApp Help Desk (+44 7979637777, open all days 09:00 - 18:00). Once you select your package, our team confirms your TV or Firestick device and provides secure payment instructions via UK Bank Transfer (Faster Payments) or Debit/Credit Card. All transactions are handled by Shiva Technology Ltd trading as ChitramTV UK.",
   },
   {
     id: "faq-6",

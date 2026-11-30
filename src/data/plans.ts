@@ -63,7 +63,7 @@ export const PRICING_PLANS: PricingPlan[] = [
       "Automatic 14-Day Catch-up TV & Recording",
       "4 Simultaneous Devices for the whole home",
       "Watch on Firestick, Android TV, Smart TV & Mobile",
-      "Priority WhatsApp Customer Service: 07979637777",
+      "Priority WhatsApp Customer Service: +44 7979637777 (09:00 - 18:00)",
       "Instant Activation in under 2 minutes",
     ],
   },

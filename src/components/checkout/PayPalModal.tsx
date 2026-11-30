@@ -146,7 +146,7 @@ export function PayPalModal({ isOpen, onClose, plan }: PayPalModalProps) {
             <div className="mb-4">
               <div className="inline-flex items-center gap-1.5 rounded-full border border-emerald-500/30 bg-emerald-500/10 px-3 py-0.5 text-xs font-bold text-emerald-400 mb-2">
                 <MessageSquare className="h-3.5 w-3.5 text-emerald-400" />
-                <span>24/7 UK WhatsApp Desk Ordering</span>
+                <span>UK WhatsApp Desk • All Days 09:00 – 18:00</span>
               </div>
               <h3 className="text-xl sm:text-2xl font-black text-white tracking-tight">
                 {isRenewal ? "Renew Your ChitramTV Subscription" : "Order & Payment Enquiry"}

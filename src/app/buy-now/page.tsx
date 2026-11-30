@@ -69,11 +69,11 @@ export default function BuyNowPage() {
           </div>
           <div className="flex items-center gap-2">
             <ShieldCheck className="w-4 h-4 text-[#50ad55] shrink-0" />
-            <span><strong>24/7 WhatsApp</strong> Verified Support</span>
+            <span><strong>WhatsApp Support</strong> (+44 7979637777 • 09:00 - 18:00)</span>
           </div>
           <div className="flex items-center gap-2">
             <Phone className="w-4 h-4 text-[#fdc22d] shrink-0" />
-            <span>UK Helpline: <strong>07979637777</strong></span>
+            <span>UK Helpline: <strong>+44 7979637777</strong></span>
           </div>
         </div>
       </div>

@@ -57,7 +57,7 @@ export default function ContactPage() {
         "addressRegion": "Greater London",
         "addressCountry": "GB"
       },
-      "openingHours": "Mo-Su 09:00-22:00",
+      "openingHours": "Mo-Su 09:00-18:00",
       "url": "https://www.chitramtvstreaming.co.uk/contact",
       "contactPoint": [
         {
@@ -112,10 +112,10 @@ export default function ContactPage() {
         <div className="container mx-auto max-w-7xl px-4 sm:px-6 lg:px-8 text-center max-w-3xl">
           <div className="inline-flex items-center gap-2 rounded-full border border-red-200 bg-red-50 px-3.5 py-1 text-xs font-semibold text-[#dd0e1c] mb-4">
             <span className="h-2 w-2 rounded-full bg-emerald-500 animate-pulse" />
-            <span>SUPPORT DESK ONLINE • OPEN 24 HOURS</span>
+            <span>SUPPORT DESK ONLINE • ALL DAYS 09:00 – 18:00</span>
           </div>
           <h1 className="text-3xl sm:text-5xl font-extrabold text-[#2c3640] tracking-tight leading-tight">
-            We Are Here <span className="text-[#dd0e1c]">24 Hours a Day</span>
+            We Are Here <span className="text-[#dd0e1c]">All Days 09:00 – 18:00</span>
           </h1>
           <p className="mt-4 text-sm sm:text-base text-gray-600 leading-relaxed">
             Need ChitramTV Black Edition C1 Box setup assistance, Firestick quick codes, renewal verification, channel inquiries, or activation status? Connect directly with ChitramTV on WhatsApp or telephone.
@@ -150,7 +150,7 @@ export default function ContactPage() {
                 className="w-full inline-flex items-center justify-center gap-2 bg-emerald-600 hover:bg-emerald-700 text-white font-bold text-xs h-11 px-4 rounded-lg transition-colors select-none shadow-sm"
               >
                 <MessageSquare className="h-4 w-4" />
-                <span>Start WhatsApp Chat (07979637777)</span>
+                <span>Start WhatsApp Chat (+44 7979637777)</span>
               </a>
             </div>
           </div>
@@ -163,7 +163,7 @@ export default function ContactPage() {
                   <Phone className="h-5 w-5" />
                 </div>
                 <span className="text-[10px] font-bold text-emerald-700 bg-emerald-50 border border-emerald-200 px-2 py-0.5 rounded">
-                  Available 24/7
+                  Open All Days 09:00 – 18:00
                 </span>
               </div>
               <h3 className="text-base font-bold text-[#2c3640]">UK Telephone Helpline</h3>
@@ -240,7 +240,7 @@ export default function ContactPage() {
                     className="inline-flex items-center justify-center gap-2 bg-emerald-600 hover:bg-emerald-700 text-white font-bold text-xs h-12 px-6 rounded-lg transition-colors shadow-sm min-h-[48px]"
                   >
                     <MessageSquare className="h-4 w-4" />
-                    <span>Open WhatsApp Help Desk (07979637777)</span>
+                    <span>Open WhatsApp Help Desk (+44 7979637777)</span>
                   </a>
                   <Button
                     variant="outline"
@@ -354,7 +354,7 @@ export default function ContactPage() {
               <div className="space-y-2 text-xs divide-y divide-gray-100 text-gray-700">
                 <div className="pt-2 flex items-center justify-between">
                   <span>Customer Support Desk</span>
-                  <span className="font-semibold text-emerald-700">Open 24 Hours</span>
+                  <span className="font-semibold text-emerald-700">All Days 09:00 – 18:00</span>
                 </div>
                 <div className="pt-2 flex items-center justify-between">
                   <span>WhatsApp Live Response</span>

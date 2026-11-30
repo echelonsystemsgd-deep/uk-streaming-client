@@ -34,7 +34,7 @@ export function PricingSection({ onSelectPlan }: PricingSectionProps) {
             </h2>
           </div>
           <p className="text-xs text-gray-600 sm:text-right max-w-md">
-            All prices in British Pounds (£ GBP). 14 Days Catch-Up TV included. Instant 24/7 activation &amp; UK courier dispatch via WhatsApp.
+            All prices in British Pounds (£ GBP). 14 Days Catch-Up TV included. Instant WhatsApp activation (All Days 09:00 – 18:00) &amp; UK courier dispatch.
           </p>
         </div>
 

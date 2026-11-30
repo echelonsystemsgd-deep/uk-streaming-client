@@ -193,9 +193,9 @@ export default function WhyUsPage() {
             <div className="h-10 w-10 rounded-lg bg-red-50 border border-red-200 flex items-center justify-center text-[#dd0e1c]">
               <Heart className="h-5 w-5" />
             </div>
-            <h3 className="text-base font-bold text-[#2c3640]">24/7 WhatsApp Help Desk</h3>
+            <h3 className="text-base font-bold text-[#2c3640]">Dedicated WhatsApp Help Desk</h3>
             <p className="text-xs text-gray-600 leading-relaxed">
-              Our ChitramTV UK support team speaks English, Hindi, and Punjabi. Direct WhatsApp support for Firestick setup, ChitramTV Black Edition C1 box advice, and renewal assistance.
+              Our ChitramTV UK support team speaks English, Hindi, and Punjabi. Direct WhatsApp support (+44 7979637777, open all days 09:00 - 18:00) for Firestick setup, ChitramTV Black Edition C1 box advice, and renewal assistance.
             </p>
           </div>
         </div>
