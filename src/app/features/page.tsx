@@ -37,13 +37,13 @@ export default function FeaturesPage() {
           "@type": "ListItem",
           "position": 1,
           "name": "Home",
-          "item": "https://chitramtv.eu"
+          "item": "https://www.chitramtvstreaming.co.uk"
         },
         {
           "@type": "ListItem",
           "position": 2,
           "name": "Features & DVR",
-          "item": "https://chitramtv.eu/features"
+          "item": "https://www.chitramtvstreaming.co.uk/features"
         }
       ]
     }
@@ -201,3 +201,4 @@ export default function FeaturesPage() {
     </>
   );
 }
+

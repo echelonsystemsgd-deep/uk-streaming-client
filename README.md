@@ -2,7 +2,7 @@
 
 High-performance, mobile-optimized Next.js 14 streaming portal engineered for British Indian households. Delivers 500+ live Indian television channels, live cricket tournaments, and automatic 14-day catch-up TV tailored for the UK timezone.
 
-Operated by **Shiva Technology Ltd** (trading as ChitramTV UK). Official support helpline: **07979637777** • Email: **support@chitramtv.uk** • Canonical Domain: **`https://chitramtv.eu`**.
+Operated by **Shiva Technology Ltd** (trading as ChitramTV UK). Official support helpline: **07979637777** • Email: **support@chitramtv.uk** • Canonical Domain: **`https://www.chitramtvstreaming.co.uk`**.
 
 ---
 

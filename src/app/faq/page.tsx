@@ -141,13 +141,13 @@ export default function FaqPage() {
           "@type": "ListItem",
           "position": 1,
           "name": "Home",
-          "item": "https://chitramtv.eu"
+          "item": "https://www.chitramtvstreaming.co.uk"
         },
         {
           "@type": "ListItem",
           "position": 2,
           "name": "FAQ",
-          "item": "https://chitramtv.eu/faq"
+          "item": "https://www.chitramtvstreaming.co.uk/faq"
         }
       ]
     }
@@ -311,3 +311,4 @@ export default function FaqPage() {
     </>
   );
 }
+

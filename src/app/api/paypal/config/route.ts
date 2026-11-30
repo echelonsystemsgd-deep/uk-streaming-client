@@ -13,3 +13,4 @@ export async function GET() {
     environment: process.env.PAYPAL_ENVIRONMENT || "sandbox",
   });
 }
+

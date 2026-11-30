@@ -61,13 +61,13 @@ export default function SetupGuidePage() {
           "@type": "ListItem",
           "position": 1,
           "name": "Home",
-          "item": "https://chitramtv.eu"
+          "item": "https://www.chitramtvstreaming.co.uk"
         },
         {
           "@type": "ListItem",
           "position": 2,
           "name": "Setup Guide",
-          "item": "https://chitramtv.eu/setup-guide"
+          "item": "https://www.chitramtvstreaming.co.uk/setup-guide"
         }
       ]
     }
@@ -444,3 +444,4 @@ export default function SetupGuidePage() {
     </>
   );
 }
+

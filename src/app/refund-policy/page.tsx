@@ -27,13 +27,13 @@ export default function RefundPolicyPage() {
           "@type": "ListItem",
           "position": 1,
           "name": "Home",
-          "item": "https://chitramtv.eu"
+          "item": "https://www.chitramtvstreaming.co.uk"
         },
         {
           "@type": "ListItem",
           "position": 2,
           "name": "Refund Policy",
-          "item": "https://chitramtv.eu/refund-policy"
+          "item": "https://www.chitramtvstreaming.co.uk/refund-policy"
         }
       ]
     }
@@ -129,3 +129,4 @@ export default function RefundPolicyPage() {
     </>
   );
 }
+

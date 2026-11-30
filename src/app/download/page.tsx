@@ -26,13 +26,13 @@ export default function DownloadPage() {
           "@type": "ListItem",
           "position": 1,
           "name": "Home",
-          "item": "https://chitramtv.eu"
+          "item": "https://www.chitramtvstreaming.co.uk"
         },
         {
           "@type": "ListItem",
           "position": 2,
           "name": "Download Apps",
-          "item": "https://chitramtv.eu/download"
+          "item": "https://www.chitramtvstreaming.co.uk/download"
         }
       ]
     }
@@ -253,3 +253,4 @@ export default function DownloadPage() {
     </>
   );
 }
+

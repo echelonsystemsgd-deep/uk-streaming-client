@@ -58,7 +58,7 @@ export default function ContactPage() {
         "addressCountry": "GB"
       },
       "openingHours": "Mo-Su 09:00-22:00",
-      "url": "https://chitramtv.eu/contact",
+      "url": "https://www.chitramtvstreaming.co.uk/contact",
       "contactPoint": [
         {
           "@type": "ContactPoint",
@@ -82,13 +82,13 @@ export default function ContactPage() {
           "@type": "ListItem",
           "position": 1,
           "name": "Home",
-          "item": "https://chitramtv.eu"
+          "item": "https://www.chitramtvstreaming.co.uk"
         },
         {
           "@type": "ListItem",
           "position": 2,
           "name": "Contact Us",
-          "item": "https://chitramtv.eu/contact"
+          "item": "https://www.chitramtvstreaming.co.uk/contact"
         }
       ]
     }
@@ -379,7 +379,7 @@ export default function ContactPage() {
               <p className="text-xs text-gray-600 leading-relaxed">
                 Operating Entity: <strong className="text-gray-900">Shiva Technology Ltd (t/a ChitramTV UK)</strong><br />
                 Telephone: <strong className="text-gray-900">07979637777</strong><br />
-                Email: <strong className="text-gray-900">support@chitramtv.eu</strong>
+                Email: <strong className="text-gray-900">support@chitramtv.uk</strong>
               </p>
             </div>
           </div>
@@ -410,3 +410,4 @@ export default function ContactPage() {
     </>
   );
 }
+

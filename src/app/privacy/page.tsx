@@ -27,13 +27,13 @@ export default function PrivacyPage() {
           "@type": "ListItem",
           "position": 1,
           "name": "Home",
-          "item": "https://chitramtv.eu"
+          "item": "https://www.chitramtvstreaming.co.uk"
         },
         {
           "@type": "ListItem",
           "position": 2,
           "name": "Privacy Policy",
-          "item": "https://chitramtv.eu/privacy"
+          "item": "https://www.chitramtvstreaming.co.uk/privacy"
         }
       ]
     }
@@ -112,3 +112,4 @@ export default function PrivacyPage() {
     </>
   );
 }
+

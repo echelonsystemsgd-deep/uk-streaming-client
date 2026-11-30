@@ -35,7 +35,7 @@ export async function POST(request: Request) {
           given_name: subscriberName?.split(" ")[0] || "Valued",
           surname: subscriberName?.split(" ").slice(1).join(" ") || "Subscriber",
         },
-        email_address: email || "customer@chitramtv.eu",
+        email_address: email || "customer@chitramtvstreaming.co.uk",
       },
       application_context: {
         brand_name: "ChitramTV UK",
@@ -66,3 +66,4 @@ export async function POST(request: Request) {
     );
   }
 }
+

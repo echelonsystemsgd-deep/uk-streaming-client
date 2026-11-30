@@ -15,7 +15,7 @@ export async function POST(request: Request) {
 
     // Determine host origin for return and cancel redirect URLs
     const headerOrigin = request.headers.get("origin") || request.headers.get("referer");
-    let baseUrl = process.env.NEXT_PUBLIC_APP_URL || "https://chitramtv.eu";
+    let baseUrl = process.env.NEXT_PUBLIC_APP_URL || "https://www.chitramtvstreaming.co.uk";
     if (headerOrigin) {
       try {
         const parsed = new URL(headerOrigin);
@@ -153,3 +153,4 @@ export async function POST(request: Request) {
     );
   }
 }
+

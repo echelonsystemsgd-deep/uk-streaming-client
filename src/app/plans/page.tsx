@@ -39,7 +39,7 @@ export default function PlansPage() {
       "@context": "https://schema.org",
       "@type": "Product",
       "name": "ChitramTV 12+2 Months Service Pass",
-      "image": "https://chitramtv.eu/Logo.png",
+      "image": "https://www.chitramtvstreaming.co.uk/Logo.png",
       "description": "14 full months of 500+ live Indian TV channels, 4K cricket, and 14-day catch-up TV for Android TV & Firestick.",
       "brand": { "@type": "Brand", "name": "ChitramTV" },
       "offers": {
@@ -48,7 +48,7 @@ export default function PlansPage() {
         "priceCurrency": "GBP",
         "availability": "https://schema.org/InStock",
         "priceValidUntil": "2027-12-31",
-        "url": "https://chitramtv.eu/plans",
+        "url": "https://www.chitramtvstreaming.co.uk/plans",
         "seller": { "@type": "Organization", "name": "ChitramTV" }
       }
     },
@@ -56,7 +56,7 @@ export default function PlansPage() {
       "@context": "https://schema.org",
       "@type": "Product",
       "name": "ChitramTV Renewal (12+2 Free Months)",
-      "image": "https://chitramtv.eu/assets/client/logo.svg",
+      "image": "https://www.chitramtvstreaming.co.uk/assets/client/logo.svg",
       "description": "14 months service extension for existing ChitramTV subscribers with zero interruption to active equipment.",
       "brand": { "@type": "Brand", "name": "ChitramTV" },
       "offers": {
@@ -64,7 +64,7 @@ export default function PlansPage() {
         "price": "89.99",
         "priceCurrency": "GBP",
         "availability": "https://schema.org/InStock",
-        "url": "https://chitramtv.eu/plans",
+        "url": "https://www.chitramtvstreaming.co.uk/plans",
         "seller": { "@type": "Organization", "name": "ChitramTV" }
       }
     },
@@ -79,7 +79,7 @@ export default function PlansPage() {
         "price": "109.99",
         "priceCurrency": "GBP",
         "availability": "https://schema.org/InStock",
-        "url": "https://chitramtv.eu/plans",
+        "url": "https://www.chitramtvstreaming.co.uk/plans",
         "seller": { "@type": "Organization", "name": "ChitramTV" }
       }
     },
@@ -94,7 +94,7 @@ export default function PlansPage() {
         "price": "59.99",
         "priceCurrency": "GBP",
         "availability": "https://schema.org/InStock",
-        "url": "https://chitramtv.eu/plans",
+        "url": "https://www.chitramtvstreaming.co.uk/plans",
         "seller": { "@type": "Organization", "name": "ChitramTV" }
       }
     },
@@ -106,13 +106,13 @@ export default function PlansPage() {
           "@type": "ListItem",
           "position": 1,
           "name": "Home",
-          "item": "https://chitramtv.eu"
+          "item": "https://www.chitramtvstreaming.co.uk"
         },
         {
           "@type": "ListItem",
           "position": 2,
           "name": "Pricing Plans",
-          "item": "https://chitramtv.eu/plans"
+          "item": "https://www.chitramtvstreaming.co.uk/plans"
         }
       ]
     }
@@ -449,3 +449,4 @@ export default function PlansPage() {
     </>
   );
 }
+

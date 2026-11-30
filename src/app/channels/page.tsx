@@ -53,7 +53,7 @@ export default function ChannelsPage() {
       "provider": {
         "@type": "Organization",
         "name": "ChitramTV UK",
-        "url": "https://chitramtv.eu"
+        "url": "https://www.chitramtvstreaming.co.uk"
       }
     },
     {
@@ -64,13 +64,13 @@ export default function ChannelsPage() {
           "@type": "ListItem",
           "position": 1,
           "name": "Home",
-          "item": "https://chitramtv.eu"
+          "item": "https://www.chitramtvstreaming.co.uk"
         },
         {
           "@type": "ListItem",
           "position": 2,
           "name": "Channels Directory",
-          "item": "https://chitramtv.eu/channels"
+          "item": "https://www.chitramtvstreaming.co.uk/channels"
         }
       ]
     }
@@ -347,3 +347,4 @@ export default function ChannelsPage() {
     </>
   );
 }
+

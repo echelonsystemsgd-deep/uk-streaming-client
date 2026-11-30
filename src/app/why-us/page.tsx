@@ -25,8 +25,8 @@ export default function WhyUsPage() {
       "@context": "https://schema.org",
       "@type": "Organization",
       "name": "ChitramTV UK",
-      "url": "https://chitramtv.eu",
-      "logo": "https://chitramtv.eu/Logo.png",
+      "url": "https://www.chitramtvstreaming.co.uk",
+      "logo": "https://www.chitramtvstreaming.co.uk/Logo.png",
       "description": "Dedicated UK Indian television streaming provider with 500+ live channels and 14-day catch-up TV.",
       "telephone": "+447979637777",
       "contactPoint": {
@@ -44,13 +44,13 @@ export default function WhyUsPage() {
           "@type": "ListItem",
           "position": 1,
           "name": "Home",
-          "item": "https://chitramtv.eu"
+          "item": "https://www.chitramtvstreaming.co.uk"
         },
         {
           "@type": "ListItem",
           "position": 2,
           "name": "Why Us",
-          "item": "https://chitramtv.eu/why-us"
+          "item": "https://www.chitramtvstreaming.co.uk/why-us"
         }
       ]
     }
@@ -259,3 +259,4 @@ export default function WhyUsPage() {
     </>
   );
 }
+

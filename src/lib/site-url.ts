@@ -16,5 +16,5 @@ export function getSiteUrl(): string {
   }
 
   // 3. Canonical Production Fallback
-  return "https://chitramtv.eu";
+  return "https://www.chitramtvstreaming.co.uk";
 }

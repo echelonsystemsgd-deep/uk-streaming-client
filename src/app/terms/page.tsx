@@ -27,13 +27,13 @@ export default function TermsPage() {
           "@type": "ListItem",
           "position": 1,
           "name": "Home",
-          "item": "https://chitramtv.eu"
+          "item": "https://www.chitramtvstreaming.co.uk"
         },
         {
           "@type": "ListItem",
           "position": 2,
           "name": "Terms and Conditions",
-          "item": "https://chitramtv.eu/terms"
+          "item": "https://www.chitramtvstreaming.co.uk/terms"
         }
       ]
     }
@@ -130,3 +130,4 @@ export default function TermsPage() {
     </>
   );
 }
+

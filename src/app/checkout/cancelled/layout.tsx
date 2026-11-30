@@ -16,3 +16,4 @@ export default function CheckoutCancelledLayout({
 }) {
   return <>{children}</>;
 }
+
