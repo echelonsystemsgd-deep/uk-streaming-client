@@ -4,9 +4,9 @@ import { getSiteUrl } from "@/lib/site-url";
 const siteUrl = getSiteUrl();
 
 export const metadata: Metadata = {
-  title: "ChitramTV UK | UK Customer Support & Help Desk (All Days 09:00 - 18:00)",
+  title: "ChitramTV Streaming UK | UK Support & Help Desk",
   description:
-    "Need assistance with ChitramTV UK? Call our helpline at 07979637777 or message our UK technical support team on WhatsApp (+44 7979637777, open all days 09:00 - 18:00) for rapid help. Contact us now!",
+    "Need assistance with ChitramTV Streaming UK? Call 07979637777 or message our UK WhatsApp desk (all days 09:00–18:00) for fast setup and renewal help.",
   alternates: {
     canonical: `${siteUrl}/contact`,
   },

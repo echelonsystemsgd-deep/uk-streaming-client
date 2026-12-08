@@ -2,13 +2,13 @@ import { MetadataRoute } from "next";
 
 export default function manifest(): MetadataRoute.Manifest {
   return {
-    name: "ChitramTV UK — Premium Live Indian TV Channels & Catch-Up Streaming",
+    name: "ChitramTV Streaming UK — Live Indian TV & 14-Day Catch-Up",
     short_name: "ChitramTV UK",
     description:
       "Stream 500+ live Indian TV channels, live cricket in 4K UHD, and 10,000+ movies on Smart TV, Firestick, Mobile & PC across the UK.",
     start_url: "/",
     display: "standalone",
-    background_color: "#ffffff",
+    background_color: "#1c1917",
     theme_color: "#dd0e1c",
     icons: [
       {

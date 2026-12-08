@@ -6,7 +6,7 @@ const __filename = fileURLToPath(import.meta.url);
 const __dirname = path.dirname(__filename);
 const rootDir = path.resolve(__dirname, "..");
 
-const CANONICAL_DOMAIN = "https://chitramtv.eu";
+const CANONICAL_DOMAIN = "https://www.chitramtvstreaming.co.uk";
 
 let testsPassed = 0;
 let testsFailed = 0;

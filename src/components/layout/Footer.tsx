@@ -11,12 +11,12 @@ export function Footer() {
           {/* Brand & Company Details */}
           <div className="space-y-4 lg:col-span-1">
             <Link href="/" className="inline-block">
-              <div className="relative h-12 w-48 bg-white/10 p-2 rounded">
+              <div className="relative h-14 w-44 bg-[#1c1917] p-2 rounded-lg border border-amber-400/20 shadow-sm">
                 <Image
                   src="/Logo.png"
-                  alt="ChitramTV UK"
+                  alt="ChitramTV Streaming UK"
                   fill
-                  className="object-contain"
+                  className="object-contain p-1.5"
                 />
               </div>
             </Link>

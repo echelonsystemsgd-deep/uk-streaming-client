@@ -69,25 +69,22 @@ export function Navbar({ onSubscribeClick }: NavbarProps) {
       <div className="container mx-auto max-w-7xl px-4 sm:px-6 py-2.5 sm:py-3 flex items-center justify-between gap-4">
         {/* Logo */}
         <Link href="/" className="flex items-center gap-2.5 select-none shrink-0 group">
-          <div className="relative h-11 w-11 sm:h-13 sm:w-13 shrink-0">
+          <div className="relative h-11 w-28 sm:h-12 sm:w-32 shrink-0 bg-[#1c1917] rounded-lg px-2 py-1 border border-amber-400/20 shadow-sm flex items-center justify-center">
             <Image
               src="/Logo.png"
-              alt="ChitramTV UK"
+              alt="ChitramTV Streaming UK"
               fill
               priority
-              className="object-contain"
+              className="object-contain p-1"
             />
           </div>
-          <div className="flex flex-col justify-center">
+          <div className="hidden xs:flex flex-col justify-center">
             <div className="flex items-center gap-1.5 leading-none">
-              <span className="text-xl sm:text-2xl font-black tracking-tight text-[#dd0e1c]">
-                CHITRAM<span className="text-[#2c3640]">TV</span>
-              </span>
               <span className="bg-[#dd0e1c] text-white text-[9px] font-extrabold px-1.5 py-0.5 rounded uppercase tracking-wider">
-                UK
+                STREAMING UK
               </span>
             </div>
-            <span className="text-[10px] font-semibold text-gray-500 tracking-wider uppercase mt-0.5 hidden xs:block">
+            <span className="text-[10px] font-semibold text-gray-500 tracking-wider uppercase mt-1">
               500+ Channels &bull; 14-Day DVR
             </span>
           </div>

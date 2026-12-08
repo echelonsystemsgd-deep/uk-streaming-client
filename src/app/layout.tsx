@@ -4,24 +4,24 @@ import { SiteShell } from "@/components/layout/SiteShell";
 import { getSiteUrl } from "@/lib/site-url";
 
 const siteUrl = getSiteUrl();
-const siteTitle = "ChitramTV UK | Live Indian TV & 14-Day Catch-Up Streaming";
+const siteTitle = "ChitramTV Streaming UK | Live Indian TV & Catch-Up";
 const siteDescription =
-  "Stream 500+ live Indian TV channels, live cricket in 4K UHD, and 10,000+ movies across the UK. Enjoy 14-day catch-up TV. Order your official subscription today!";
+  "Stream 500+ live Indian TV channels, live cricket in 4K UHD, and 10,000+ movies across the UK with 14-day catch-up TV. Order your official pass today!";
 
 export const metadata: Metadata = {
   metadataBase: new URL(siteUrl),
   title: {
     default: siteTitle,
-    template: "%s | ChitramTV UK",
+    template: "%s | ChitramTV Streaming UK",
   },
   description: siteDescription,
-  applicationName: "ChitramTV UK",
+  applicationName: "ChitramTV Streaming UK",
   authors: [
-    { name: "ChitramTV UK", url: siteUrl },
+    { name: "ChitramTV Streaming UK", url: siteUrl },
     { name: "Mercian Wealth Automation", url: "https://mercianwealth.com" },
   ],
-  creator: "ChitramTV UK",
-  publisher: "ChitramTV UK",
+  creator: "ChitramTV Streaming UK",
+  publisher: "ChitramTV Streaming UK",
   manifest: "/site.webmanifest",
   icons: {
     icon: [
@@ -216,7 +216,7 @@ const linkedSchemaGraph = {
     {
       "@type": "OfferCatalog",
       "@id": `${siteUrl}/#catalog`,
-      "name": "ChitramTV UK Plans & Hardware Catalogue",
+      "name": "ChitramTV Streaming UK Plans & Hardware Catalogue",
       "numberOfItems": 6,
       "itemListElement": [
         {
@@ -227,6 +227,29 @@ const linkedSchemaGraph = {
             "description":
               "14-month flagship subscription with 500+ Indian channels, 4K cricket, and 14-day DVR for up to 4 devices.",
             "sku": "CTV-SUB-14M",
+            "image": `${siteUrl}/products/14months.webp`,
+            "brand": { "@type": "Brand", "name": "ChitramTV" },
+            "offers": {
+              "@type": "Offer",
+              "price": "89.99",
+              "priceCurrency": "GBP",
+              "priceValidUntil": "2027-12-31",
+              "availability": "https://schema.org/InStock",
+              "url": `${siteUrl}/buy-now`,
+              "hasMerchantReturnPolicy": {
+                "@type": "MerchantReturnPolicy",
+                "applicableCountry": "GB",
+                "returnPolicyCategory": "https://schema.org/MerchantReturnFiniteReturnWindow",
+                "merchantReturnDays": 7,
+                "returnMethod": "https://schema.org/ReturnByMail",
+                "returnFees": "https://schema.org/FreeReturn",
+              },
+              "shippingDetails": {
+                "@type": "OfferShippingDetails",
+                "shippingRate": { "@type": "MonetaryAmount", "value": "0", "currency": "GBP" },
+                "shippingDestination": { "@type": "DefinedRegion", "addressCountry": "GB" },
+              },
+            },
           },
           "price": "89.99",
           "priceCurrency": "GBP",
@@ -241,6 +264,29 @@ const linkedSchemaGraph = {
             "description":
               "Instant line extension for existing ChitramTV set-top box or Firestick accounts.",
             "sku": "CTV-REN-14M",
+            "image": `${siteUrl}/products/renewal.webp`,
+            "brand": { "@type": "Brand", "name": "ChitramTV" },
+            "offers": {
+              "@type": "Offer",
+              "price": "89.99",
+              "priceCurrency": "GBP",
+              "priceValidUntil": "2027-12-31",
+              "availability": "https://schema.org/InStock",
+              "url": `${siteUrl}/buy-now`,
+              "hasMerchantReturnPolicy": {
+                "@type": "MerchantReturnPolicy",
+                "applicableCountry": "GB",
+                "returnPolicyCategory": "https://schema.org/MerchantReturnFiniteReturnWindow",
+                "merchantReturnDays": 7,
+                "returnMethod": "https://schema.org/ReturnByMail",
+                "returnFees": "https://schema.org/FreeReturn",
+              },
+              "shippingDetails": {
+                "@type": "OfferShippingDetails",
+                "shippingRate": { "@type": "MonetaryAmount", "value": "0", "currency": "GBP" },
+                "shippingDestination": { "@type": "DefinedRegion", "addressCountry": "GB" },
+              },
+            },
           },
           "price": "89.99",
           "priceCurrency": "GBP",
@@ -255,6 +301,29 @@ const linkedSchemaGraph = {
             "description":
               "Multi-month family pass with 14-day DVR and 3 simultaneous screens.",
             "sku": "CTV-SUB-6M",
+            "image": `${siteUrl}/products/6months.webp`,
+            "brand": { "@type": "Brand", "name": "ChitramTV" },
+            "offers": {
+              "@type": "Offer",
+              "price": "59.99",
+              "priceCurrency": "GBP",
+              "priceValidUntil": "2027-12-31",
+              "availability": "https://schema.org/InStock",
+              "url": `${siteUrl}/buy-now`,
+              "hasMerchantReturnPolicy": {
+                "@type": "MerchantReturnPolicy",
+                "applicableCountry": "GB",
+                "returnPolicyCategory": "https://schema.org/MerchantReturnFiniteReturnWindow",
+                "merchantReturnDays": 7,
+                "returnMethod": "https://schema.org/ReturnByMail",
+                "returnFees": "https://schema.org/FreeReturn",
+              },
+              "shippingDetails": {
+                "@type": "OfferShippingDetails",
+                "shippingRate": { "@type": "MonetaryAmount", "value": "0", "currency": "GBP" },
+                "shippingDestination": { "@type": "DefinedRegion", "addressCountry": "GB" },
+              },
+            },
           },
           "price": "59.99",
           "priceCurrency": "GBP",
@@ -269,6 +338,29 @@ const linkedSchemaGraph = {
             "description":
               "Zero-contract monthly streaming pass for 2 simultaneous devices.",
             "sku": "CTV-SUB-1M",
+            "image": `${siteUrl}/products/1month.webp`,
+            "brand": { "@type": "Brand", "name": "ChitramTV" },
+            "offers": {
+              "@type": "Offer",
+              "price": "14.99",
+              "priceCurrency": "GBP",
+              "priceValidUntil": "2027-12-31",
+              "availability": "https://schema.org/InStock",
+              "url": `${siteUrl}/buy-now`,
+              "hasMerchantReturnPolicy": {
+                "@type": "MerchantReturnPolicy",
+                "applicableCountry": "GB",
+                "returnPolicyCategory": "https://schema.org/MerchantReturnFiniteReturnWindow",
+                "merchantReturnDays": 7,
+                "returnMethod": "https://schema.org/ReturnByMail",
+                "returnFees": "https://schema.org/FreeReturn",
+              },
+              "shippingDetails": {
+                "@type": "OfferShippingDetails",
+                "shippingRate": { "@type": "MonetaryAmount", "value": "0", "currency": "GBP" },
+                "shippingDestination": { "@type": "DefinedRegion", "addressCountry": "GB" },
+              },
+            },
           },
           "price": "14.99",
           "priceCurrency": "GBP",
@@ -283,6 +375,29 @@ const linkedSchemaGraph = {
             "description":
               "Official 4K HDR Android 14 streaming receiver with Bluetooth remote.",
             "sku": "CTV-HW-C1",
+            "image": `${siteUrl}/products/box-only.png`,
+            "brand": { "@type": "Brand", "name": "ChitramTV" },
+            "offers": {
+              "@type": "Offer",
+              "price": "59.99",
+              "priceCurrency": "GBP",
+              "priceValidUntil": "2027-12-31",
+              "availability": "https://schema.org/InStock",
+              "url": `${siteUrl}/buy-now`,
+              "hasMerchantReturnPolicy": {
+                "@type": "MerchantReturnPolicy",
+                "applicableCountry": "GB",
+                "returnPolicyCategory": "https://schema.org/MerchantReturnFiniteReturnWindow",
+                "merchantReturnDays": 14,
+                "returnMethod": "https://schema.org/ReturnByMail",
+                "returnFees": "https://schema.org/FreeReturn",
+              },
+              "shippingDetails": {
+                "@type": "OfferShippingDetails",
+                "shippingRate": { "@type": "MonetaryAmount", "value": "0", "currency": "GBP" },
+                "shippingDestination": { "@type": "DefinedRegion", "addressCountry": "GB" },
+              },
+            },
           },
           "price": "59.99",
           "priceCurrency": "GBP",
@@ -297,6 +412,29 @@ const linkedSchemaGraph = {
             "description":
               "Turnkey hardware + 12-month pass with 1-year UK hardware warranty.",
             "sku": "CTV-BND-C1-1YR",
+            "image": `${siteUrl}/products/box-bundle.png`,
+            "brand": { "@type": "Brand", "name": "ChitramTV" },
+            "offers": {
+              "@type": "Offer",
+              "price": "109.99",
+              "priceCurrency": "GBP",
+              "priceValidUntil": "2027-12-31",
+              "availability": "https://schema.org/InStock",
+              "url": `${siteUrl}/buy-now`,
+              "hasMerchantReturnPolicy": {
+                "@type": "MerchantReturnPolicy",
+                "applicableCountry": "GB",
+                "returnPolicyCategory": "https://schema.org/MerchantReturnFiniteReturnWindow",
+                "merchantReturnDays": 14,
+                "returnMethod": "https://schema.org/ReturnByMail",
+                "returnFees": "https://schema.org/FreeReturn",
+              },
+              "shippingDetails": {
+                "@type": "OfferShippingDetails",
+                "shippingRate": { "@type": "MonetaryAmount", "value": "0", "currency": "GBP" },
+                "shippingDestination": { "@type": "DefinedRegion", "addressCountry": "GB" },
+              },
+            },
           },
           "price": "109.99",
           "priceCurrency": "GBP",
