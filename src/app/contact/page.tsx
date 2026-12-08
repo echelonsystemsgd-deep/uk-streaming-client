@@ -51,10 +51,10 @@ export default function ContactPage() {
       "email": "support@chitramtv.uk",
       "address": {
         "@type": "PostalAddress",
-        "streetAddress": "124 City Road",
-        "addressLocality": "London",
-        "postalCode": "EC1V 2NX",
-        "addressRegion": "Greater London",
+        "streetAddress": "138 Uxbridge Road",
+        "addressLocality": "Hayes",
+        "postalCode": "UB4 0JH",
+        "addressRegion": "Middlesex",
         "addressCountry": "GB"
       },
       "openingHours": "Mo-Su 09:00-18:00",
@@ -378,6 +378,7 @@ export default function ContactPage() {
               </h3>
               <p className="text-xs text-gray-600 leading-relaxed">
                 Operating Entity: <strong className="text-gray-900">Shiva Technology Ltd (t/a ChitramTV UK)</strong><br />
+                Address: <strong className="text-gray-900">138 Uxbridge Road, Hayes, Middlesex, UB4 0JH</strong><br />
                 Telephone: <strong className="text-gray-900">07979637777</strong><br />
                 Email: <strong className="text-gray-900">support@chitramtv.uk</strong>
               </p>

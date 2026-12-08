@@ -149,16 +149,16 @@ const linkedSchemaGraph = {
       ],
       "address": {
         "@type": "PostalAddress",
-        "streetAddress": "124 City Road",
-        "addressLocality": "London",
-        "addressRegion": "Greater London",
-        "postalCode": "EC1V 2NX",
+        "streetAddress": "138 Uxbridge Road",
+        "addressLocality": "Hayes",
+        "addressRegion": "Middlesex",
+        "postalCode": "UB4 0JH",
         "addressCountry": "GB",
       },
       "geo": {
         "@type": "GeoCoordinates",
-        "latitude": 51.5273,
-        "longitude": -0.0886,
+        "latitude": 51.5229,
+        "longitude": -0.422,
       },
       "openingHoursSpecification": [
         {
