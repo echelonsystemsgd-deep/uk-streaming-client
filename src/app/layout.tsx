@@ -6,8 +6,7 @@ import { getSiteUrl } from "@/lib/site-url";
 export const viewport: Viewport = {
   width: "device-width",
   initialScale: 1,
-  viewportFit: "cover",
-  themeColor: "#2c3640",
+  themeColor: "#ffffff",
 };
 
 const siteUrl = getSiteUrl();
@@ -461,7 +460,6 @@ export default function RootLayout({
   return (
     <html lang="en" className="scroll-smooth">
       <head>
-        <meta name="theme-color" content="#dd0e1c" />
         <meta name="msapplication-TileColor" content="#dd0e1c" />
         <meta name="msapplication-config" content="/browserconfig.xml" />
         <meta name="title" content={siteTitle} />

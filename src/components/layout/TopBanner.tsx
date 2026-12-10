@@ -4,10 +4,7 @@ import { Phone, MessageSquare, Clock, Heart, User, CheckCircle } from "lucide-re
 
 export function TopBanner() {
   return (
-    <div
-      style={{ paddingTop: "max(6px, env(safe-area-inset-top))" }}
-      className="bg-[#2c3640] text-gray-300 text-[11px] sm:text-xs pb-1.5 px-3 sm:px-4 border-b border-gray-700/60 select-none"
-    >
+    <div className="hidden sm:block bg-[#2c3640] text-gray-300 text-xs py-1.5 px-4 border-b border-gray-700/60 select-none">
       <div className="container mx-auto max-w-7xl flex items-center justify-between gap-2 sm:gap-4">
         {/* Left: Call Now Helpline & Catch-up note */}
         <div className="flex items-center gap-3 sm:gap-4 font-medium min-w-0">
