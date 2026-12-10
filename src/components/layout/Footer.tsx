@@ -176,7 +176,7 @@ export function Footer() {
               </a>
             </p>
           </div>
-          <div className="flex items-center gap-2 text-xs font-semibold text-gray-400 bg-gray-800 px-3 py-1.5 rounded border border-gray-700">
+          <div className="flex flex-wrap items-center justify-center gap-x-2 gap-y-1 text-xs font-semibold text-gray-400 bg-gray-800 px-3 py-1.5 rounded border border-gray-700">
             <span>Payment Methods:</span>
             <span className="text-emerald-400 font-bold">Bank Transfer</span>
             <span>•</span>

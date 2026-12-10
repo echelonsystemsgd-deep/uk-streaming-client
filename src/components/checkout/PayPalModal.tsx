@@ -126,6 +126,7 @@ export function PayPalModal({ isOpen, onClose, plan }: PayPalModalProps) {
     <div
       className="fixed inset-0 z-[100] flex items-center justify-center p-3 sm:p-4 bg-black/85 backdrop-blur-md animate-in fade-in duration-200 touch-none"
       style={{ overscrollBehavior: "contain" }}
+      onClick={handleResetAndClose}
     >
       <div
         className="relative w-full max-w-lg rounded-2xl border border-zinc-800 bg-zinc-950 p-5 sm:p-7 text-white shadow-2xl max-h-[92vh] overflow-y-auto overscroll-contain"
@@ -143,10 +144,10 @@ export function PayPalModal({ isOpen, onClose, plan }: PayPalModalProps) {
         {!submitted ? (
           <div>
             {/* Modal Header */}
-            <div className="mb-4">
-              <div className="inline-flex items-center gap-1.5 rounded-full border border-emerald-500/30 bg-emerald-500/10 px-3 py-0.5 text-xs font-bold text-emerald-400 mb-2">
-                <MessageSquare className="h-3.5 w-3.5 text-emerald-400" />
-                <span>UK WhatsApp Desk • All Days 09:00 – 18:00</span>
+            <div className="mb-4 pr-10">
+              <div className="inline-flex items-center gap-1.5 rounded-full border border-emerald-500/30 bg-emerald-500/10 px-3 py-0.5 text-[11px] sm:text-xs font-bold text-emerald-400 mb-2">
+                <MessageSquare className="h-3.5 w-3.5 text-emerald-400 shrink-0" />
+                <span>UK WhatsApp Desk • 09:00 – 18:00</span>
               </div>
               <h3 className="text-xl sm:text-2xl font-black text-white tracking-tight">
                 {isRenewal ? "Renew Your ChitramTV Subscription" : "Order & Payment Enquiry"}
@@ -158,9 +159,9 @@ export function PayPalModal({ isOpen, onClose, plan }: PayPalModalProps) {
 
             {/* Plan Preview Banner */}
             <div className="mb-4 rounded-xl border border-zinc-800 bg-zinc-900/80 p-3.5 sm:p-4">
-              <div className="flex items-center justify-between gap-3">
-                <div>
-                  <div className="flex items-center gap-2">
+              <div className="flex items-start justify-between gap-3">
+                <div className="min-w-0">
+                  <div className="flex flex-wrap items-center gap-2">
                     <h4 className="font-bold text-sm sm:text-base text-white">{plan.name}</h4>
                     {plan.isPopular && (
                       <span className="bg-[#dd0e1c] text-white text-[9px] font-extrabold uppercase px-1.5 py-0.5 rounded">
@@ -334,11 +335,11 @@ export function PayPalModal({ isOpen, onClose, plan }: PayPalModalProps) {
                 <button
                   type="submit"
                   disabled={!isFormValid}
-                  className="w-full min-h-[52px] rounded-xl bg-emerald-600 hover:bg-emerald-500 text-white font-bold text-sm sm:text-base flex items-center justify-center gap-2 transition-transform active:scale-[0.98] disabled:opacity-50 shadow-lg cursor-pointer select-none focus-visible:ring-2 focus-visible:ring-emerald-400 focus-visible:ring-offset-2 focus-visible:ring-offset-zinc-950 focus-visible:outline-none"
+                  className="w-full min-h-[52px] px-4 py-3 rounded-xl bg-emerald-600 hover:bg-emerald-500 text-white font-bold text-sm sm:text-base flex items-center justify-center gap-2 text-center transition-transform active:scale-[0.98] disabled:opacity-50 shadow-lg cursor-pointer select-none focus-visible:ring-2 focus-visible:ring-emerald-400 focus-visible:ring-offset-2 focus-visible:ring-offset-zinc-950 focus-visible:outline-none"
                 >
-                  <MessageSquare className="h-5 w-5" />
+                  <MessageSquare className="h-5 w-5 shrink-0" />
                   <span>Continue to WhatsApp for Payment &amp; Setup</span>
-                  <ArrowRight className="h-4 w-4 ml-1" />
+                  <ArrowRight className="h-4 w-4 shrink-0" />
                 </button>
               </div>
 

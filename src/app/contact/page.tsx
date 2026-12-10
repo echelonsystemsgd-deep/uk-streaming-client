@@ -108,14 +108,15 @@ export default function ContactPage() {
       </div>
 
       {/* Hero Header */}
-      <section className="relative overflow-hidden pt-8 pb-12 sm:pt-14 sm:pb-16 bg-[#f4f6f8] border-b border-gray-200">
+      <section className="relative overflow-hidden pt-7 pb-6 sm:pt-14 sm:pb-16 bg-[#f4f6f8] sm:border-b sm:border-gray-200">
         <div className="container mx-auto max-w-7xl px-4 sm:px-6 lg:px-8 text-center max-w-3xl">
-          <div className="inline-flex items-center gap-2 rounded-full border border-red-200 bg-red-50 px-3.5 py-1 text-xs font-semibold text-[#dd0e1c] mb-4">
-            <span className="h-2 w-2 rounded-full bg-emerald-500 animate-pulse" />
+          <div className="inline-flex items-center gap-2 rounded-full border border-red-200 bg-red-50 px-3.5 py-1 text-[11px] sm:text-xs font-semibold text-[#dd0e1c] mb-4">
+            <span className="h-2 w-2 rounded-full bg-emerald-500 animate-pulse shrink-0" />
             <span>SUPPORT DESK ONLINE • ALL DAYS 09:00 – 18:00</span>
           </div>
           <h1 className="text-3xl sm:text-5xl font-extrabold text-[#2c3640] tracking-tight leading-tight">
-            We Are Here <span className="text-[#dd0e1c]">All Days 09:00 – 18:00</span>
+            We Are Here <br className="sm:hidden" />
+            <span className="text-[#dd0e1c]">All Days 09:00 – 18:00</span>
           </h1>
           <p className="mt-4 text-sm sm:text-base text-gray-600 leading-relaxed">
             Need ChitramTV Black Edition C1 Box setup assistance, Firestick quick codes, renewal verification, channel inquiries, or activation status? Connect directly with ChitramTV on WhatsApp or telephone.
@@ -124,7 +125,7 @@ export default function ContactPage() {
       </section>
 
       {/* 3 Contact Method Cards */}
-      <section className="container mx-auto max-w-7xl px-4 sm:px-6 lg:px-8 -mt-6">
+      <section className="relative z-10 container mx-auto max-w-7xl px-4 sm:px-6 lg:px-8 mt-2 sm:-mt-6">
         <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
           {/* WhatsApp Card */}
           <div className="rounded-xl border border-gray-200 bg-white p-6 flex flex-col justify-between shadow-sm">
@@ -352,21 +353,21 @@ export default function ContactPage() {
                 <span>Operating Schedule</span>
               </h3>
               <div className="space-y-2 text-xs divide-y divide-gray-100 text-gray-700">
-                <div className="pt-2 flex items-center justify-between">
+                <div className="pt-2 flex items-center justify-between gap-2">
                   <span>Customer Support Desk</span>
-                  <span className="font-semibold text-emerald-700">All Days 09:00 – 18:00</span>
+                  <span className="font-semibold text-emerald-700 text-right">All Days 09:00 – 18:00</span>
                 </div>
-                <div className="pt-2 flex items-center justify-between">
+                <div className="pt-2 flex items-center justify-between gap-2">
                   <span>WhatsApp Live Response</span>
-                  <span className="font-semibold text-gray-900">&lt;5 Minutes</span>
+                  <span className="font-semibold text-gray-900 text-right">&lt;5 Minutes</span>
                 </div>
-                <div className="pt-2 flex items-center justify-between">
+                <div className="pt-2 flex items-center justify-between gap-2">
                   <span>Weekend &amp; Holiday Coverage</span>
-                  <span className="font-semibold text-gray-900">Fully Active</span>
+                  <span className="font-semibold text-gray-900 text-right">Fully Active</span>
                 </div>
-                <div className="pt-2 flex items-center justify-between text-emerald-700">
+                <div className="pt-2 flex items-center justify-between gap-2 text-emerald-700">
                   <span>Automated Credential Dispatch</span>
-                  <span className="font-bold">24/7 Instant (60–120s)</span>
+                  <span className="font-bold text-right">24/7 Instant (60–120s)</span>
                 </div>
               </div>
             </div>

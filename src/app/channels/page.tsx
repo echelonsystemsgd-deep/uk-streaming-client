@@ -90,7 +90,7 @@ export default function ChannelsPage() {
       </div>
 
       {/* Hero Header */}
-      <section className="relative overflow-hidden pt-8 pb-12 sm:pt-12 sm:pb-16 bg-[#f4f6f8] border-b border-gray-200">
+      <section className="relative overflow-hidden pt-7 pb-6 sm:pt-12 sm:pb-16 bg-[#f4f6f8] sm:border-b sm:border-gray-200">
         <div className="container mx-auto max-w-7xl px-4 sm:px-6 lg:px-8 text-center max-w-3xl">
           <div className="inline-flex items-center gap-2 rounded-full border border-red-200 bg-red-50 px-3.5 py-1 text-xs font-semibold text-[#dd0e1c] mb-4">
             <span className="h-2 w-2 rounded-full bg-[#dd0e1c] animate-pulse" />
@@ -106,18 +106,18 @@ export default function ChannelsPage() {
       </section>
 
       {/* Time-Shift Catch-up Explainer Banner */}
-      <div className="container mx-auto max-w-7xl px-4 sm:px-6 lg:px-8 -mt-6">
-        <div className="rounded-xl border border-gray-200 bg-white p-4 sm:p-5 shadow-sm flex flex-col md:flex-row items-center justify-between gap-4">
-          <div className="flex items-center gap-3">
-            <div className="h-10 w-10 rounded-lg bg-red-50 border border-red-200 flex items-center justify-center text-[#dd0e1c] shrink-0">
+      <div className="relative z-10 container mx-auto max-w-7xl px-4 sm:px-6 lg:px-8 mt-2 sm:-mt-6">
+        <div className="rounded-xl border border-gray-200 bg-white p-4 sm:p-5 shadow-sm flex flex-col md:flex-row items-start md:items-center justify-between gap-4">
+          <div className="flex items-start sm:items-center gap-3">
+            <div className="h-10 w-10 rounded-lg bg-red-50 border border-red-200 flex items-center justify-center text-[#dd0e1c] shrink-0 mt-0.5 sm:mt-0">
               <Clock className="h-5 w-5" />
             </div>
-            <div>
-              <div className="text-sm font-bold text-gray-900 flex items-center gap-2">
+            <div className="min-w-0">
+              <div className="text-sm font-bold text-gray-900 flex flex-wrap items-center gap-1.5 sm:gap-2">
                 <span>The 5.5-Hour UK Time Shift Solved</span>
-                <span className="text-[10px] bg-red-50 text-[#dd0e1c] border border-red-200 px-2 py-0.5 rounded font-semibold uppercase">No DVR Needed</span>
+                <span className="text-[10px] bg-red-50 text-[#dd0e1c] border border-red-200 px-2 py-0.5 rounded font-semibold uppercase whitespace-nowrap shrink-0">No DVR Needed</span>
               </div>
-              <p className="text-xs text-gray-600 mt-0.5 leading-relaxed">
+              <p className="text-xs text-gray-600 mt-1 leading-relaxed">
                 When shows air in India at 8:00 PM, it is only 2:30 PM in London. ChitramTV records every second so you can watch in your evening.
               </p>
             </div>
@@ -142,7 +142,7 @@ export default function ChannelsPage() {
             <Search className="absolute left-3.5 top-3.5 h-4 w-4 text-gray-400 pointer-events-none" />
             <input
               type="text"
-              placeholder="Search Star Plus, Zee, Cricket, PTC, Sun TV..."
+              placeholder="Search Star Plus, Zee, Cricket, Sun TV..."
               value={searchQuery}
               onChange={(e) => setSearchQuery(e.target.value)}
               className="w-full rounded-lg border border-gray-300 bg-white pl-10 pr-10 py-2.5 text-base sm:text-sm text-gray-900 placeholder:text-gray-400 focus:border-[#dd0e1c] focus:outline-none focus:ring-1 focus:ring-[#dd0e1c] min-h-[46px] shadow-sm"
@@ -332,7 +332,7 @@ export default function ChannelsPage() {
             >
               Order via WhatsApp (from £6.43/mo)
             </Button>
-            <Link href="/buy-now">
+            <Link href="/buy-now" className="w-full sm:w-auto">
               <Button
                 variant="outline"
                 size="lg"

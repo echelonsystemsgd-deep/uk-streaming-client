@@ -51,7 +51,7 @@ export default function DownloadPage() {
         </div>
       </div>
 
-      <div className="container mx-auto max-w-5xl px-4 sm:px-6 py-12 space-y-10">
+      <div className="container mx-auto max-w-5xl px-4 sm:px-6 py-7 sm:py-12 space-y-7 sm:space-y-10">
         {/* Page Title */}
         <div className="border-b-2 border-[#dd0e1c] pb-4">
           <span className="text-xs font-bold text-gray-500 uppercase tracking-wider block">
@@ -149,7 +149,7 @@ export default function DownloadPage() {
                 href="https://www.ldplayer.net/"
                 target="_blank"
                 rel="noopener noreferrer"
-                className="w-full bg-emerald-600 hover:bg-emerald-500 text-white py-2.5 px-4 rounded font-bold uppercase text-xs flex items-center justify-center gap-2 transition-colors shadow"
+                className="w-full bg-emerald-600 hover:bg-emerald-500 text-white py-2.5 px-4 rounded font-bold uppercase text-xs flex items-center justify-center gap-2 transition-colors shadow min-h-[44px]"
               >
                 <Download className="w-4 h-4" />
                 <span>Download LD Player</span>
@@ -159,7 +159,7 @@ export default function DownloadPage() {
         </div>
 
         {/* Amazon Firestick 5-Step Instructions (Exact Guide from chitramtv.eu) */}
-        <div className="bg-white rounded-lg p-8 border border-gray-200 shadow-sm space-y-6">
+        <div className="bg-white rounded-lg p-5 sm:p-8 border border-gray-200 shadow-sm space-y-6">
           <div className="flex items-center gap-2 border-b pb-3">
             <Tv className="w-5 h-5 text-[#dd0e1c]" />
             <h2 className="text-xl font-bold text-gray-900">
@@ -243,7 +243,7 @@ export default function DownloadPage() {
               href="https://wa.me/447979637777"
               target="_blank"
               rel="noopener noreferrer"
-              className="bg-emerald-600 hover:bg-emerald-500 text-white px-4 py-2 rounded font-bold uppercase text-xs shrink-0"
+              className="w-full sm:w-auto text-center bg-emerald-600 hover:bg-emerald-500 text-white px-4 py-2.5 rounded font-bold uppercase text-xs shrink-0 min-h-[40px] inline-flex items-center justify-center"
             >
               WhatsApp Support
             </a>

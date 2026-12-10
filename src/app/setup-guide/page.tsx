@@ -87,7 +87,7 @@ export default function SetupGuidePage() {
       </div>
 
       {/* Hero Header */}
-      <section className="relative overflow-hidden pt-8 pb-12 sm:pt-14 sm:pb-16 bg-[#f4f6f8] border-b border-gray-200">
+      <section className="relative overflow-hidden pt-7 pb-6 sm:pt-14 sm:pb-16 bg-[#f4f6f8] sm:border-b sm:border-gray-200">
         <div className="container mx-auto max-w-7xl px-4 sm:px-6 lg:px-8 text-center max-w-3xl">
           <div className="inline-flex items-center gap-2 rounded-full border border-red-200 bg-red-50 px-3.5 py-1 text-xs font-semibold text-[#dd0e1c] mb-4">
             <Download className="h-3.5 w-3.5" />
@@ -103,7 +103,7 @@ export default function SetupGuidePage() {
       </section>
 
       {/* Quick 3-Step Universal Process */}
-      <section className="container mx-auto max-w-7xl px-4 sm:px-6 lg:px-8 -mt-6">
+      <section className="relative z-10 container mx-auto max-w-7xl px-4 sm:px-6 lg:px-8 mt-2 sm:-mt-6">
         <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
           <div className="rounded-xl border border-gray-200 bg-white p-6 relative shadow-sm">
             <span className="text-3xl font-black text-[#dd0e1c]/20 absolute top-4 right-4">01</span>
@@ -144,7 +144,7 @@ export default function SetupGuidePage() {
         </div>
 
         {/* Device Pills Strip */}
-        <div className="flex items-center justify-center gap-2 overflow-x-auto scrollbar-none pb-4 mb-8">
+        <div className="flex items-center justify-start md:justify-center gap-2 overflow-x-auto scrollbar-none pb-4 mb-6 sm:mb-8 -mx-4 px-4 sm:mx-0 sm:px-0">
           {DEVICES.map((d) => {
             const isSelected = activeDevice === d.id;
             const Icon = d.icon;
@@ -373,8 +373,8 @@ export default function SetupGuidePage() {
                 </p>
               </div>
             </div>
-            <span className="text-xs font-semibold text-[#dd0e1c] group-open:hidden">Show Test +</span>
-            <span className="text-xs font-semibold text-gray-500 hidden group-open:inline">Hide Test −</span>
+            <span className="text-xs font-semibold text-[#dd0e1c] group-open:hidden shrink-0 ml-2 whitespace-nowrap">Show Test +</span>
+            <span className="text-xs font-semibold text-gray-500 hidden group-open:inline shrink-0 ml-2 whitespace-nowrap">Hide Test −</span>
           </summary>
           <div className="p-4 sm:p-6 border-t border-gray-100 bg-gray-50/50">
             <SpeedTestWidget />

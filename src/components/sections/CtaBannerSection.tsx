@@ -10,7 +10,7 @@ export function CtaBannerSection({ onSubscribeClick }: CtaBannerSectionProps) {
   return (
     <section className="py-16 sm:py-20 bg-background relative overflow-hidden border-b border-border">
       <div className="container mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
-        <div className="relative rounded-2xl border border-gray-200 bg-white p-8 sm:p-12 lg:p-16 shadow-sm overflow-hidden text-center lg:text-left">
+        <div className="relative rounded-2xl border border-gray-200 bg-white p-5 sm:p-12 lg:p-16 shadow-sm overflow-hidden text-center lg:text-left">
           
           <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 items-center relative z-10">
             <div className="lg:col-span-8 space-y-4">
@@ -50,10 +50,10 @@ export function CtaBannerSection({ onSubscribeClick }: CtaBannerSectionProps) {
                 href="https://wa.me/447979637777"
                 target="_blank"
                 rel="noopener noreferrer"
-                className="inline-flex items-center justify-center gap-2 rounded-md border border-gray-300 bg-gray-50 hover:bg-gray-100 text-gray-800 font-semibold text-xs px-6 py-3 h-12 w-full sm:w-auto transition-colors shadow-sm"
+                className="inline-flex items-center justify-center gap-2 rounded-md border border-gray-300 bg-gray-50 hover:bg-gray-100 text-gray-800 font-semibold text-xs px-4 sm:px-6 py-3 min-h-[48px] w-full sm:w-auto transition-colors shadow-sm text-center"
               >
-                <MessageSquare className="h-4 w-4 text-emerald-600" />
-                <span>WhatsApp Support (+44 7979637777 • 09:00 - 18:00)</span>
+                <MessageSquare className="h-4 w-4 text-emerald-600 shrink-0" />
+                <span>WhatsApp Support (+44 7979637777)</span>
               </a>
             </div>
           </div>

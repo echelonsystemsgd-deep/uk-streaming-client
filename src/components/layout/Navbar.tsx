@@ -167,8 +167,14 @@ export function Navbar({ onSubscribeClick }: NavbarProps) {
 
       {/* Mobile Drawer Navigation */}
       {mobileMenuOpen && (
-        <div className="lg:hidden fixed inset-0 z-50 bg-black/60 backdrop-blur-sm">
-          <div className="fixed inset-y-0 left-0 w-4/5 max-w-sm bg-[#2c3640] text-white flex flex-col shadow-2xl">
+        <div
+          className="lg:hidden fixed inset-0 z-50 bg-black/60 backdrop-blur-sm"
+          onClick={() => setMobileMenuOpen(false)}
+        >
+          <div
+            className="fixed inset-y-0 left-0 w-4/5 max-w-sm bg-[#2c3640] text-white flex flex-col shadow-2xl"
+            onClick={(e) => e.stopPropagation()}
+          >
             <div className="p-4 border-b border-gray-700 flex items-center justify-between">
               <span className="font-bold text-sm tracking-wider uppercase text-gray-200">
                 Menu

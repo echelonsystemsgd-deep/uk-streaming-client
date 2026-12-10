@@ -52,7 +52,7 @@ export default function AboutPage() {
         </div>
       </div>
 
-      <div className="container mx-auto max-w-5xl px-4 sm:px-6 py-12 space-y-10">
+      <div className="container mx-auto max-w-5xl px-4 sm:px-6 py-7 sm:py-12 space-y-7 sm:space-y-10">
         {/* Page Title */}
         <div className="border-b-2 border-[#dd0e1c] pb-4">
           <span className="text-xs font-bold text-gray-500 uppercase tracking-wider block">
@@ -143,10 +143,10 @@ export default function AboutPage() {
               <div className="text-xs text-gray-300">Operated by Shiva Technology Ltd</div>
             </div>
 
-            <div className="flex gap-2">
+            <div className="flex flex-col sm:flex-row w-full sm:w-auto gap-2.5">
               <a
                 href="tel:07979637777"
-                className="bg-[#dd0e1c] hover:bg-[#b00b16] text-white px-5 py-2.5 rounded text-xs font-bold uppercase transition-colors"
+                className="bg-[#dd0e1c] hover:bg-[#b00b16] text-white px-5 py-2.5 rounded text-xs font-bold uppercase transition-colors text-center min-h-[42px] inline-flex items-center justify-center"
               >
                 Call Support
               </a>
@@ -154,7 +154,7 @@ export default function AboutPage() {
                 href="https://wa.me/447979637777"
                 target="_blank"
                 rel="noopener noreferrer"
-                className="bg-emerald-600 hover:bg-emerald-500 text-white px-5 py-2.5 rounded text-xs font-bold uppercase transition-colors"
+                className="bg-emerald-600 hover:bg-emerald-500 text-white px-5 py-2.5 rounded text-xs font-bold uppercase transition-colors text-center min-h-[42px] inline-flex items-center justify-center"
               >
                 WhatsApp (+44 7979637777)
               </a>
@@ -164,7 +164,7 @@ export default function AboutPage() {
           <div className="pt-4 text-center">
             <Link
               href="/buy-now"
-              className="inline-flex items-center gap-2 bg-[#dd0e1c] hover:bg-[#b00b16] text-white px-8 py-3 rounded font-bold uppercase text-xs shadow-md transition-all hover:scale-105"
+              className="w-full sm:w-auto inline-flex items-center justify-center gap-2 bg-[#dd0e1c] hover:bg-[#b00b16] text-white px-8 py-3 rounded font-bold uppercase text-xs shadow-md transition-all hover:scale-105 min-h-[44px]"
             >
               <span>Explore Tariff Plans &amp; Hardware</span>
               <ArrowRight className="w-4 h-4" />

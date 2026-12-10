@@ -120,7 +120,7 @@ export function ChannelShowcaseSection() {
         <div className="mt-8 sm:mt-10 text-center">
           <Link
             href="/channels"
-            className="inline-flex items-center justify-center gap-2 bg-[#dd0e1c] hover:bg-[#b00b16] text-white px-8 py-3.5 rounded-lg font-bold uppercase text-xs sm:text-sm tracking-wider shadow transition-colors min-h-[48px]"
+            className="w-full sm:w-auto inline-flex items-center justify-center gap-2 bg-[#dd0e1c] hover:bg-[#b00b16] text-white px-6 sm:px-8 py-3.5 rounded-lg font-bold uppercase text-xs sm:text-sm tracking-wider shadow transition-colors min-h-[48px]"
           >
             <span>View All 500+ Channels &amp; Full TV Guide</span>
             <ChevronRight className="w-4 h-4" />

@@ -81,16 +81,16 @@ export function ValuePropositionSection() {
           {/* CARD 1: 14-DAY CATCH-UP & 5.5-HOUR TIME-SHIFT */}
           <div className="rounded-2xl border border-gray-200 bg-white p-6 sm:p-8 flex flex-col justify-between shadow-sm">
             <div>
-              <div className="flex items-center justify-between gap-2 mb-4">
-                <div className="flex items-center gap-2.5">
+              <div className="flex flex-wrap items-start sm:items-center justify-between gap-3 mb-4">
+                <div className="flex items-center gap-2.5 min-w-0">
                   <div className="h-10 w-10 rounded-lg bg-red-50 border border-red-200 flex items-center justify-center text-[#dd0e1c] shrink-0">
                     <Clock className="h-5 w-5" />
                   </div>
-                  <div>
+                  <div className="min-w-0">
                     <span className="text-[11px] font-bold text-gray-500 uppercase tracking-wider block">
                       The 5.5-Hour Time Gap Solved
                     </span>
-                    <h3 className="text-xl sm:text-2xl font-black text-[#2c3640] tracking-tight">
+                    <h3 className="text-lg sm:text-2xl font-black text-[#2c3640] tracking-tight">
                       14-Day Automatic Catch-Up
                     </h3>
                   </div>
@@ -99,7 +99,7 @@ export function ValuePropositionSection() {
                 <button
                   onClick={handleRewindSimulation}
                   disabled={isRewinding}
-                  className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg bg-gray-100 hover:bg-gray-200 border border-gray-200 text-xs font-semibold text-gray-700 transition-colors select-none active:scale-95"
+                  className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg bg-gray-100 hover:bg-gray-200 border border-gray-200 text-xs font-semibold text-gray-700 transition-colors select-none active:scale-95 shrink-0 whitespace-nowrap"
                   title="Simulate 1-Click Rewind"
                 >
                   <RotateCcw
@@ -177,22 +177,22 @@ export function ValuePropositionSection() {
           {/* CARD 2: MULTI-ROOM STREAMING */}
           <div className="rounded-2xl border border-gray-200 bg-white p-6 sm:p-8 flex flex-col justify-between shadow-sm">
             <div>
-              <div className="flex items-center justify-between gap-2 mb-4">
-                <div className="flex items-center gap-2.5">
+              <div className="flex flex-wrap items-start sm:items-center justify-between gap-3 mb-4">
+                <div className="flex items-center gap-2.5 min-w-0">
                   <div className="h-10 w-10 rounded-lg bg-red-50 border border-red-200 flex items-center justify-center text-[#dd0e1c] shrink-0">
                     <Smartphone className="h-5 w-5" />
                   </div>
-                  <div>
+                  <div className="min-w-0">
                     <span className="text-[11px] font-bold text-gray-500 uppercase tracking-wider block">
                       Multi-Room Entertainment
                     </span>
-                    <h3 className="text-xl sm:text-2xl font-black text-[#2c3640] tracking-tight">
+                    <h3 className="text-lg sm:text-2xl font-black text-[#2c3640] tracking-tight">
                       Up to 4 Simultaneous Devices
                     </h3>
                   </div>
                 </div>
 
-                <div className="text-right">
+                <div className="text-left sm:text-right shrink-0">
                   <span className="text-xs font-bold text-gray-900 block">
                     {activeDeviceCount} of 4 Active
                   </span>
@@ -331,20 +331,20 @@ export function ValuePropositionSection() {
         </div>
 
         {/* Links to Subpages */}
-        <div className="mt-8 sm:mt-10 flex flex-col sm:flex-row items-center justify-center gap-4 text-center">
+        <div className="mt-8 sm:mt-10 flex flex-col sm:flex-row items-stretch sm:items-center justify-center gap-3 sm:gap-4 text-center">
           <Link
             href="/why-us"
-            className="inline-flex items-center gap-2 text-xs font-semibold text-gray-700 hover:text-gray-900 bg-white border border-gray-300 hover:border-gray-400 px-5 py-3 rounded-lg shadow-sm transition-colors min-h-[44px]"
+            className="w-full sm:w-auto inline-flex items-center justify-center gap-2 text-xs font-semibold text-gray-700 hover:text-gray-900 bg-white border border-gray-300 hover:border-gray-400 px-5 py-3 rounded-lg shadow-sm transition-colors min-h-[44px]"
           >
             <span>Read Our Full UK Diaspora Story</span>
-            <ChevronRight className="h-4 w-4 text-[#dd0e1c]" />
+            <ChevronRight className="h-4 w-4 text-[#dd0e1c] shrink-0" />
           </Link>
           <Link
             href="/buy-now"
-            className="inline-flex items-center gap-2 text-xs font-bold text-white bg-[#dd0e1c] hover:bg-[#b00b16] px-6 py-3 rounded-lg shadow-sm transition-colors min-h-[44px]"
+            className="w-full sm:w-auto inline-flex items-center justify-center gap-2 text-xs font-bold text-white bg-[#dd0e1c] hover:bg-[#b00b16] px-6 py-3 rounded-lg shadow-sm transition-colors min-h-[44px]"
           >
             <span>View Subscription Passes from £6.43/mo</span>
-            <ChevronRight className="h-4 w-4" />
+            <ChevronRight className="h-4 w-4 shrink-0" />
           </Link>
         </div>
       </div>

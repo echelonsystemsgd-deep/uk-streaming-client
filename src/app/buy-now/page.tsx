@@ -57,23 +57,27 @@ export default function BuyNowPage() {
       </div>
 
       {/* Trust & Dispatch Strip */}
-      <div className="bg-white border-b border-gray-200 py-4">
-        <div className="container mx-auto max-w-7xl px-4 sm:px-6 grid grid-cols-2 sm:grid-cols-4 gap-4 text-xs text-gray-700">
+      <div className="bg-white border-b border-gray-200 py-3 sm:py-4">
+        <div className="container mx-auto max-w-7xl px-4 sm:px-6 grid grid-cols-2 sm:grid-cols-4 gap-2.5 sm:gap-4 text-[11px] sm:text-xs text-gray-700">
           <div className="flex items-center gap-2">
             <Clock className="w-4 h-4 text-[#dd0e1c] shrink-0" />
-            <span><strong>Instant Activation</strong> within 2 mins</span>
+            <span><strong>Instant Activation</strong> (2 mins)</span>
           </div>
           <div className="flex items-center gap-2">
             <Truck className="w-4 h-4 text-[#2c3640] shrink-0" />
-            <span><strong>Fast UK Tracked</strong> Courier Delivery</span>
+            <span><strong>UK Tracked</strong> Delivery</span>
           </div>
           <div className="flex items-center gap-2">
             <ShieldCheck className="w-4 h-4 text-[#50ad55] shrink-0" />
-            <span><strong>WhatsApp Support</strong> (+44 7979637777 • 09:00 - 18:00)</span>
+            <span>
+              <strong>WhatsApp Desk</strong>
+              <span className="hidden sm:inline"> (+44 7979637777 • 09:00 - 18:00)</span>
+              <span className="sm:hidden"> 09:00–18:00</span>
+            </span>
           </div>
           <div className="flex items-center gap-2">
             <Phone className="w-4 h-4 text-[#fdc22d] shrink-0" />
-            <span>UK Helpline: <strong>+44 7979637777</strong></span>
+            <span>UK Support: <strong className="tabular-nums">07979637777</strong></span>
           </div>
         </div>
       </div>
@@ -102,7 +106,7 @@ export default function BuyNowPage() {
               const renewalPlan = PRICING_PLANS.find((p) => p.isRenewal) || PRICING_PLANS[3];
               openPlan(renewalPlan);
             }}
-            className="bg-emerald-600 hover:bg-emerald-700 active:scale-[0.98] text-white px-6 py-3 rounded-lg font-bold uppercase text-xs shrink-0 shadow flex items-center gap-2 transition-all cursor-pointer select-none"
+            className="w-full md:w-auto justify-center bg-emerald-600 hover:bg-emerald-700 active:scale-[0.98] text-white px-6 py-3 rounded-lg font-bold uppercase text-xs shrink-0 shadow flex items-center gap-2 transition-all cursor-pointer select-none min-h-[44px]"
           >
             <MessageSquare className="w-4 h-4" />
             <span>Renew on WhatsApp (£89.99)</span>

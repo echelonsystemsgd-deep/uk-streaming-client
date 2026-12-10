@@ -24,10 +24,10 @@ export function PricingSection({ onSelectPlan }: PricingSectionProps) {
   useScrollLock(Boolean(quickviewPlan));
 
   return (
-    <section id="plans" className="py-12 sm:py-16 bg-[#f4f6f8] border-b border-gray-200">
+    <section id="plans" className="py-8 sm:py-16 bg-[#f4f6f8] border-b border-gray-200">
       <div className="container mx-auto max-w-7xl px-4 sm:px-6">
         {/* Title Bar in Journal 3 Style */}
-        <div className="flex flex-col sm:flex-row items-start sm:items-end justify-between border-b-2 border-[#dd0e1c] pb-3 mb-8 gap-2">
+        <div className="flex flex-col sm:flex-row items-start sm:items-end justify-between border-b-2 border-[#dd0e1c] pb-3 mb-6 sm:mb-8 gap-2">
           <div>
             <h2 className="text-2xl sm:text-3xl font-extrabold text-[#2c3640] tracking-tight">
               Official UK Tariff Plans &amp; Hardware
@@ -46,7 +46,7 @@ export function PricingSection({ onSelectPlan }: PricingSectionProps) {
               className="bg-white rounded-xl border border-gray-200 hover:border-gray-300 shadow-sm hover:shadow-md transition-all flex flex-col overflow-hidden group"
             >
               {/* Product Card Top: Badges & Image */}
-              <div className="relative aspect-square w-full bg-gray-50 p-6 flex items-center justify-center border-b border-gray-100">
+              <div className="relative h-52 sm:h-auto sm:aspect-square w-full bg-gray-50 p-4 sm:p-6 flex items-center justify-center border-b border-gray-100">
                 {/* Badge */}
                 {plan.badge && (
                   <div className="absolute top-3 left-3 z-10 bg-[#dd0e1c] text-white text-[10px] font-bold uppercase tracking-wider px-2 py-0.5 rounded shadow-sm">
@@ -59,7 +59,7 @@ export function PricingSection({ onSelectPlan }: PricingSectionProps) {
                   </div>
                 )}
 
-                <div className="relative w-44 h-44 transition-transform duration-300 group-hover:scale-105">
+                <div className="relative w-40 h-40 sm:w-48 sm:h-48 transition-transform duration-300 group-hover:scale-105">
                   <Image
                     src={plan.image}
                     alt={plan.name}
@@ -68,10 +68,10 @@ export function PricingSection({ onSelectPlan }: PricingSectionProps) {
                   />
                 </div>
 
-                {/* Quickview Floating Button */}
+                {/* Quickview Floating Button (always accessible on touch, hover-reveal on desktop) */}
                 <button
                   onClick={() => setQuickviewPlan(plan)}
-                  className="absolute bottom-3 left-1/2 -translate-x-1/2 bg-[#2c3640]/90 hover:bg-[#2c3640] text-white text-xs font-semibold px-4 py-1.5 rounded-full opacity-0 group-hover:opacity-100 transition-opacity shadow flex items-center gap-1.5 backdrop-blur-sm cursor-pointer"
+                  className="absolute bottom-2.5 right-2.5 sm:bottom-3 sm:left-1/2 sm:right-auto sm:-translate-x-1/2 bg-[#2c3640]/90 hover:bg-[#2c3640] text-white text-[11px] sm:text-xs font-semibold px-3 sm:px-4 py-1.5 rounded-full opacity-95 sm:opacity-0 sm:group-hover:opacity-100 transition-opacity shadow flex items-center gap-1.5 backdrop-blur-sm cursor-pointer"
                   title="Preview details"
                 >
                   <Eye className="w-3.5 h-3.5 text-[#fdc22d]" />
@@ -169,11 +169,11 @@ export function PricingSection({ onSelectPlan }: PricingSectionProps) {
           onClick={() => setQuickviewPlan(null)}
         >
           <div
-            className="bg-white rounded-2xl shadow-2xl max-w-2xl w-full overflow-hidden border border-gray-300 animate-in fade-in zoom-in-95 pointer-events-auto overscroll-contain"
+            className="bg-white rounded-2xl shadow-2xl max-w-2xl w-full max-h-[90dvh] flex flex-col overflow-hidden border border-gray-300 animate-in fade-in zoom-in-95 pointer-events-auto overscroll-contain"
             onClick={(e) => e.stopPropagation()}
           >
             {/* Modal Header */}
-            <div className="bg-[#2c3640] text-white p-4 flex items-center justify-between">
+            <div className="bg-[#2c3640] text-white p-4 flex items-center justify-between shrink-0">
               <div className="flex items-center gap-2">
                 <span className="text-xs bg-[#dd0e1c] px-2.5 py-0.5 rounded font-bold uppercase">
                   Product Details
@@ -190,8 +190,8 @@ export function PricingSection({ onSelectPlan }: PricingSectionProps) {
             </div>
 
             {/* Modal Content */}
-            <div className="p-6 grid grid-cols-1 sm:grid-cols-2 gap-6 items-center">
-              <div className="relative aspect-square w-full bg-gray-50 border rounded-xl p-4 flex items-center justify-center">
+            <div className="p-5 sm:p-6 overflow-y-auto grid grid-cols-1 sm:grid-cols-2 gap-5 sm:gap-6 items-center">
+              <div className="relative h-44 sm:h-auto sm:aspect-square w-full bg-gray-50 border rounded-xl p-4 flex items-center justify-center">
                 <Image
                   src={quickviewPlan.image}
                   alt={quickviewPlan.name}

@@ -121,11 +121,11 @@ export function ContactSection() {
           {/* Contact Ticket Form with Direct WhatsApp Dispatch */}
           <div className="lg:col-span-7">
             <Card className="p-5 sm:p-8 bg-white border-gray-200 shadow-sm rounded-xl">
-              <div className="flex items-center justify-between mb-2">
+              <div className="flex flex-wrap items-center justify-between gap-2 mb-2">
                 <CardTitle className="text-xl sm:text-2xl font-bold text-[#2c3640]">
                   Send an Enquiry via WhatsApp
                 </CardTitle>
-                <span className="text-[10px] font-bold text-emerald-700 bg-emerald-50 border border-emerald-200 px-2 py-0.5 rounded">
+                <span className="text-[10px] font-bold text-emerald-700 bg-emerald-50 border border-emerald-200 px-2 py-0.5 rounded whitespace-nowrap shrink-0">
                   Connected to Help Desk
                 </span>
               </div>
