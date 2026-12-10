@@ -66,15 +66,15 @@ Following client requirements and diaspora demographics:
   - `public/safari-pinned-tab.svg` (Safari pinned tab monochrome vector).
   - `public/site.webmanifest` & `src/app/manifest.ts` (Synchronized PWA manifests).
 - **Interconnected Schema.org JSON-LD `@graph` (`src/app/layout.tsx`)**:
-  - `WebSite`: Canonical `https://chitramtv.eu/#website`, alternate names, and Sitelinks `SearchAction` (`/channels?q={search_term_string}`).
-  - `LocalBusiness` / `Organization`: Shiva Technology Ltd (Company No. `11488219`, VAT `GB319482103`), 124 City Road London, GPS coordinates, opening hours, phones (`07979637777`), 4.9/5 review rating aggregate, and social media links.
-  - `OfferCatalog`: Full listing of the 6 core catalogue SKUs.
+  - `WebSite`: Dynamic environment-aware `@id` (`/#website`), alternate names, and Sitelinks `SearchAction` (`/channels?q={search_term_string}`).
+  - `LocalBusiness` / `Organization`: Shiva Technology Ltd (Company No. `11488219`, VAT `GB319482103`), 138 Uxbridge Road, Hayes, Middlesex, UB4 0JH, GPS coordinates, opening hours, official `Logo.png` (`954×592`), phones (`07979637777`), 4.9/5 review rating aggregate, and social media links.
+  - `OfferCatalog`: Full listing of the 6 core catalogue SKUs with Merchant Return Policy and UK Shipping Details.
   - `BreadcrumbList`: Embedded on all 13 interior subpages (`/channels`, `/plans`, `/setup-guide`, `/why-us`, `/features`, `/download`, `/faq`, `/contact`, `/about`, `/refund-policy`, `/terms`, `/privacy`, `/buy-now`).
   - Specialized Schemas: `BroadcastService` on `/channels`, `HowTo` on `/setup-guide`, and `FAQPage` on `/faq`.
-- **Route-by-Route Metadata Matrix**:
-  - Unique high-converting `<title>` following `Brand Name | Core Value Proposition · Local City / Region`.
-  - 150–160 character descriptions with explicit calls to action.
-  - Canonical URLs pointing strictly to `https://chitramtv.eu/...`.
+- **Route-by-Route Metadata Matrix & Dynamic Preview Resolution (`src/lib/site-url.ts`)**:
+  - Unique high-converting `<title>` kept strictly ≤57 characters to prevent SERP/social ellipsis truncation, paired with explicit `<meta name="title">`.
+  - 145–158 character descriptions with explicit calls to action.
+  - Dynamic `getSiteUrl()` helper supporting preview/staging deployments (`VERCEL_PROJECT_PRODUCTION_URL` / `VERCEL_URL`) with strict canonical production fallback to `https://www.chitramtvstreaming.co.uk`.
   - Strict robots directives (`index: true, follow: true` for public routes; `index: false, follow: true` for checkout & 404 routes).
   - Zero framework boilerplate traces (`create next app`, `Vercel`, `shadcn`).
 

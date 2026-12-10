@@ -14,54 +14,56 @@ const rootDir = path.resolve(__dirname, "..");
 
 const EDGE_PATH = "C:\\Program Files (x86)\\Microsoft\\Edge\\Application\\msedge.exe";
 const PORT = 4321;
+const BRAND_BG = "#1c1917";
 
 // Helper to wait for HTTP server
 function waitForServer(url, timeout = 30000) {
   const start = Date.now();
   return new Promise((resolve, reject) => {
     function check() {
-      http.get(url, (res) => {
-        if (res.statusCode === 200) {
-          resolve(true);
-        } else {
-          setTimeout(check, 500);
-        }
-      }).on("error", () => {
-        if (Date.now() - start > timeout) {
-          reject(new Error("Server start timeout"));
-        } else {
-          setTimeout(check, 500);
-        }
-      });
+      http
+        .get(url, (res) => {
+          if (res.statusCode === 200) {
+            resolve(true);
+          } else {
+            setTimeout(check, 500);
+          }
+        })
+        .on("error", () => {
+          if (Date.now() - start > timeout) {
+            reject(new Error("Server start timeout"));
+          } else {
+            setTimeout(check, 500);
+          }
+        });
     }
     check();
   });
 }
 
-// Function to construct a multi-resolution ICO file from PNG buffers
+// Construct a multi-resolution ICO file from PNG buffers
 function createIco(images) {
-  // images: array of { width, height, buffer }
   const count = images.length;
   const headerSize = 6;
   const dirEntrySize = 16;
   let offset = headerSize + count * dirEntrySize;
 
   const header = Buffer.alloc(headerSize);
-  header.writeUInt16LE(0, 0); // Reserved
-  header.writeUInt16LE(1, 2); // 1 = ICO
-  header.writeUInt16LE(count, 4); // Number of images
+  header.writeUInt16LE(0, 0);
+  header.writeUInt16LE(1, 2);
+  header.writeUInt16LE(count, 4);
 
   const dirEntries = [];
   for (const img of images) {
     const entry = Buffer.alloc(dirEntrySize);
     entry.writeUInt8(img.width >= 256 ? 0 : img.width, 0);
     entry.writeUInt8(img.height >= 256 ? 0 : img.height, 1);
-    entry.writeUInt8(0, 2); // Color count
-    entry.writeUInt8(0, 3); // Reserved
-    entry.writeUInt16LE(1, 4); // Color planes
-    entry.writeUInt16LE(32, 6); // Bits per pixel
-    entry.writeUInt32LE(img.buffer.length, 8); // Size of image data
-    entry.writeUInt32LE(offset, 12); // Offset of image data
+    entry.writeUInt8(0, 2);
+    entry.writeUInt8(0, 3);
+    entry.writeUInt16LE(1, 4);
+    entry.writeUInt16LE(32, 6);
+    entry.writeUInt32LE(img.buffer.length, 8);
+    entry.writeUInt32LE(offset, 12);
     dirEntries.push(entry);
     offset += img.buffer.length;
   }
@@ -70,7 +72,14 @@ function createIco(images) {
 }
 
 async function main() {
-  console.log("Starting Next.js production server for layout snapshot...");
+  const logoPath = path.join(rootDir, "public/Logo.png");
+  if (!fs.existsSync(logoPath)) {
+    throw new Error(`Official brand logo not found at ${logoPath}`);
+  }
+  const logoBase64 = fs.readFileSync(logoPath).toString("base64");
+  const logoDataUri = `data:image/png;base64,${logoBase64}`;
+
+  console.log("Starting Next.js production server for live landing page snapshot...");
   const server = spawn("npx.cmd", ["next", "start", "-p", String(PORT)], {
     cwd: rootDir,
     stdio: "inherit",
@@ -88,6 +97,9 @@ async function main() {
       args: ["--no-sandbox", "--disable-setuid-sandbox"],
     });
 
+    // ==========================================
+    // 1. Real Landing Page Hero Fold Snapshot
+    // ==========================================
     const page = await browser.newPage({
       viewport: { width: 1200, height: 630 },
       deviceScaleFactor: 1,
@@ -96,24 +108,19 @@ async function main() {
     console.log("Navigating to home page for hero fold capture...");
     await page.goto(`http://localhost:${PORT}/`, { waitUntil: "networkidle" });
 
-    // Wait for fonts to load
     await page.evaluate(async () => {
       await document.fonts.ready;
-      // Scroll to top
       window.scrollTo(0, 0);
     });
 
-    // Short stabilization pause
-    await new Promise((r) => setTimeout(r, 1000));
+    await new Promise((r) => setTimeout(r, 1200));
 
     console.log("Capturing 1200x630 Hero Fold snapshot...");
-    // 1. Capture PNG snapshot (1200x630)
     const ogPngBuffer = await page.screenshot({
       type: "png",
       clip: { x: 0, y: 0, width: 1200, height: 630 },
     });
 
-    // 2. Capture JPEG snapshot <110 KB
     let quality = 82;
     let ogJpgBuffer = await page.screenshot({
       type: "jpeg",
@@ -121,7 +128,7 @@ async function main() {
       clip: { x: 0, y: 0, width: 1200, height: 630 },
     });
 
-    while (ogJpgBuffer.length > 110 * 1024 && quality > 40) {
+    while (ogJpgBuffer.length > 108 * 1024 && quality > 40) {
       quality -= 5;
       ogJpgBuffer = await page.screenshot({
         type: "jpeg",
@@ -130,120 +137,116 @@ async function main() {
       });
     }
 
-    console.log(`Captured PNG: ${ogPngBuffer.length} bytes, JPEG: ${ogJpgBuffer.length} bytes (quality ${quality})`);
+    console.log(
+      `Captured PNG: ${ogPngBuffer.length} bytes, JPEG: ${ogJpgBuffer.length} bytes (quality ${quality})`
+    );
 
-    // Ensure output directories exist
     fs.mkdirSync(path.join(rootDir, "public"), { recursive: true });
     fs.mkdirSync(path.join(rootDir, "src/app"), { recursive: true });
-    fs.mkdirSync(path.join(rootDir, "app"), { recursive: true });
 
-    // Save OG images to required locations
     fs.writeFileSync(path.join(rootDir, "public/og-image.png"), ogPngBuffer);
     fs.writeFileSync(path.join(rootDir, "public/og-image.jpg"), ogJpgBuffer);
     fs.writeFileSync(path.join(rootDir, "src/app/opengraph-image.png"), ogPngBuffer);
     fs.writeFileSync(path.join(rootDir, "src/app/twitter-image.png"), ogPngBuffer);
-    fs.writeFileSync(path.join(rootDir, "app/opengraph-image.png"), ogPngBuffer);
-    fs.writeFileSync(path.join(rootDir, "app/twitter-image.png"), ogPngBuffer);
+    await page.close();
 
-    console.log("Successfully wrote real layout OG images to public/ and app/!");
+    console.log("Saved real landing page OG snapshots to public/ and src/app/!");
 
     // ==========================================
-    // Requirement 2: App Icon & Favicon Suite
+    // 2. Complete App Icon & Favicon Suite (from public/Logo.png)
     // ==========================================
-    console.log("Generating modern app icon & favicon suite...");
+    console.log("Generating complete icon & favicon suite from official public/Logo.png...");
 
-    // Render Brand Emblem SVG at various sizes
-    // Brand Emblem: Dark square with rounded corners, red container, white play triangle, UK insignia
-    function getSvgMarkup(size, isMaskable = false) {
-      if (isMaskable) {
-        // Maskable icon with 20% safe zone padding
-        // Center content occupies 60% of width/height
-        const pad = size * 0.18;
-        const innerSize = size - pad * 2;
-        const rx = innerSize * 0.22;
-        return `
-          <svg xmlns="http://www.w3.org/2000/svg" width="${size}" height="${size}" viewBox="0 0 ${size} ${size}">
-            <rect width="${size}" height="${size}" fill="#0B101A" />
-            <g transform="translate(${pad}, ${pad})">
-              <rect width="${innerSize}" height="${innerSize}" rx="${rx}" fill="#dd0e1c" />
-              <!-- Play Triangle -->
-              <polygon points="${innerSize * 0.38},${innerSize * 0.30} ${innerSize * 0.72},${innerSize * 0.50} ${innerSize * 0.38},${innerSize * 0.70}" fill="#ffffff" />
-              <!-- UK Union Badge subtle corner accent -->
-              <circle cx="${innerSize * 0.78}" cy="${innerSize * 0.25}" r="${innerSize * 0.12}" fill="#1E3A8A" stroke="#0B101A" stroke-width="${innerSize * 0.02}"/>
-              <path d="M${innerSize * 0.78} ${innerSize * 0.14}V${innerSize * 0.36}M${innerSize * 0.67} ${innerSize * 0.25}H${innerSize * 0.89}" stroke="white" stroke-width="${innerSize * 0.02}"/>
-              <path d="M${innerSize * 0.70} ${innerSize * 0.17}L${innerSize * 0.86} ${innerSize * 0.33}M${innerSize * 0.86} ${innerSize * 0.17}L${innerSize * 0.70} ${innerSize * 0.33}" stroke="#dd0e1c" stroke-width="${innerSize * 0.012}"/>
-            </g>
-          </svg>
-        `;
-      }
+    async function renderLogoIcon(size, options = {}) {
+      const { paddingPct = 0.1, roundedPct = 0.18, isMaskable = false } = options;
+      const effectivePad = isMaskable ? 0.2 : paddingPct;
+      const effectiveRadius = isMaskable ? 0 : Math.round(size * roundedPct);
+      const padPx = Math.round(size * effectivePad);
 
-      // Standard Icon
-      const rx = size * 0.22;
-      return `
-        <svg xmlns="http://www.w3.org/2000/svg" width="${size}" height="${size}" viewBox="0 0 ${size} ${size}">
-          <rect width="${size}" height="${size}" fill="#0B101A" />
-          <rect width="${size * 0.88}" height="${size * 0.88}" x="${size * 0.06}" y="${size * 0.06}" rx="${rx}" fill="#dd0e1c" />
-          <!-- Play Triangle -->
-          <polygon points="${size * 0.39},${size * 0.32} ${size * 0.70},${size * 0.50} ${size * 0.39},${size * 0.68}" fill="#ffffff" />
-          <!-- UK Union Badge subtle corner accent -->
-          <circle cx="${size * 0.76}" cy="${size * 0.26}" r="${size * 0.12}" fill="#1E3A8A" stroke="#0B101A" stroke-width="${size * 0.02}"/>
-          <path d="M${size * 0.76} ${size * 0.15}V${size * 0.37}M${size * 0.65} ${size * 0.26}H${size * 0.87}" stroke="white" stroke-width="${size * 0.02}"/>
-          <path d="M${size * 0.68} ${size * 0.18}L${size * 0.84} ${size * 0.34}M${size * 0.84} ${size * 0.18}L${size * 0.68} ${size * 0.34}" stroke="#dd0e1c" stroke-width="${size * 0.012}"/>
-        </svg>
-      `;
-    }
-
-    async function renderSvgToPng(svgString, width, height) {
       const iconPage = await browser.newPage({
-        viewport: { width, height },
+        viewport: { width: size, height: size },
         deviceScaleFactor: 1,
       });
+
       await iconPage.setContent(`
         <!DOCTYPE html>
         <html>
           <head>
             <style>
               * { margin: 0; padding: 0; box-sizing: border-box; }
-              body { background: transparent; overflow: hidden; }
+              html, body {
+                width: ${size}px;
+                height: ${size}px;
+                background: transparent;
+                overflow: hidden;
+              }
+              .badge {
+                width: ${size}px;
+                height: ${size}px;
+                background: ${BRAND_BG};
+                border-radius: ${effectiveRadius}px;
+                display: flex;
+                align-items: center;
+                justify-content: center;
+                padding: ${padPx}px;
+              }
+              img {
+                max-width: 100%;
+                max-height: 100%;
+                object-fit: contain;
+                display: block;
+              }
             </style>
           </head>
-          <body>${svgString}</body>
+          <body>
+            <div class="badge">
+              <img src="${logoDataUri}" alt="ChitramTV" />
+            </div>
+          </body>
         </html>
       `);
+
+      await iconPage.evaluate(async () => {
+        const img = document.querySelector("img");
+        if (img && !img.complete) {
+          await new Promise((res) => {
+            img.onload = res;
+            img.onerror = res;
+          });
+        }
+      });
+
       const buf = await iconPage.screenshot({
         type: "png",
-        clip: { x: 0, y: 0, width, height },
+        clip: { x: 0, y: 0, width: size, height: size },
         omitBackground: true,
       });
       await iconPage.close();
       return buf;
     }
 
-    // Render individual resolutions
-    console.log("Rendering icon resolutions...");
-    const png16 = await renderSvgToPng(getSvgMarkup(16), 16, 16);
-    const png32 = await renderSvgToPng(getSvgMarkup(32), 32, 32);
-    const png48 = await renderSvgToPng(getSvgMarkup(48), 48, 48);
-    const png150 = await renderSvgToPng(getSvgMarkup(150), 150, 150);
-    const png180 = await renderSvgToPng(getSvgMarkup(180), 180, 180);
-    const png192 = await renderSvgToPng(getSvgMarkup(192), 192, 192);
-    const png512 = await renderSvgToPng(getSvgMarkup(512), 512, 512);
+    // Render all icon sizes
+    const png16 = await renderLogoIcon(16, { paddingPct: 0.06, roundedPct: 0.18 });
+    const png32 = await renderLogoIcon(32, { paddingPct: 0.08, roundedPct: 0.18 });
+    const png48 = await renderLogoIcon(48, { paddingPct: 0.08, roundedPct: 0.18 });
+    const png128 = await renderLogoIcon(128, { paddingPct: 0.1, roundedPct: 0.22 });
+    const png150 = await renderLogoIcon(150, { paddingPct: 0.12, roundedPct: 0 });
+    const png180 = await renderLogoIcon(180, { paddingPct: 0.11, roundedPct: 0 });
+    const png192 = await renderLogoIcon(192, { paddingPct: 0.11, roundedPct: 0.18 });
+    const png512 = await renderLogoIcon(512, { paddingPct: 0.11, roundedPct: 0.18 });
 
-    const maskable192 = await renderSvgToPng(getSvgMarkup(192, true), 192, 192);
-    const maskable512 = await renderSvgToPng(getSvgMarkup(512, true), 512, 512);
+    const maskable192 = await renderLogoIcon(192, { isMaskable: true });
+    const maskable512 = await renderLogoIcon(512, { isMaskable: true });
 
-    // Save PNG icons
+    fs.writeFileSync(path.join(rootDir, "public/favicon-16x16.png"), png16);
+    fs.writeFileSync(path.join(rootDir, "public/favicon-32x32.png"), png32);
+    fs.writeFileSync(path.join(rootDir, "public/mstile-150x150.png"), png150);
     fs.writeFileSync(path.join(rootDir, "public/apple-touch-icon.png"), png180);
     fs.writeFileSync(path.join(rootDir, "public/icon-192.png"), png192);
     fs.writeFileSync(path.join(rootDir, "public/icon-512.png"), png512);
     fs.writeFileSync(path.join(rootDir, "public/icon-maskable-192.png"), maskable192);
     fs.writeFileSync(path.join(rootDir, "public/icon-maskable-512.png"), maskable512);
-    fs.writeFileSync(path.join(rootDir, "public/mstile-150x150.png"), png150);
-    fs.writeFileSync(path.join(rootDir, "public/favicon-16x16.png"), png16);
-    fs.writeFileSync(path.join(rootDir, "public/favicon-32x32.png"), png32);
     fs.writeFileSync(path.join(rootDir, "public/android-chrome-192x192.png"), png192);
-
-    // Also mirror to src/app/
     fs.writeFileSync(path.join(rootDir, "src/app/apple-icon.png"), png180);
 
     // Multi-resolution ICO (16, 32, 48)
@@ -255,34 +258,75 @@ async function main() {
     fs.writeFileSync(path.join(rootDir, "public/favicon.ico"), icoBuffer);
     fs.writeFileSync(path.join(rootDir, "src/app/favicon.ico"), icoBuffer);
 
-    // Vector favicon.svg
-    const vectorSvg = getSvgMarkup(64);
-    fs.writeFileSync(path.join(rootDir, "public/favicon.svg"), vectorSvg.trim());
-    fs.writeFileSync(path.join(rootDir, "src/app/icon.svg"), vectorSvg.trim());
+    // Vector-wrapped favicon.svg using crisp 128x128 emblem
+    const faviconSvg = `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128">
+  <rect width="128" height="128" rx="28" fill="${BRAND_BG}"/>
+  <image href="data:image/png;base64,${png128.toString("base64")}" width="128" height="128"/>
+</svg>`;
+    fs.writeFileSync(path.join(rootDir, "public/favicon.svg"), faviconSvg);
+    fs.writeFileSync(path.join(rootDir, "src/app/icon.svg"), faviconSvg);
 
-    // Safari pinned tab SVG (Monochrome black silhouette on transparent)
-    const safariPinnedSvg = `
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" fill="none">
-  <rect width="512" height="512" rx="112" fill="black" />
-  <polygon points="196,160 368,256 196,352" fill="white" />
-</svg>
-`.trim();
+    // Generate true monochrome vector silhouette for safari-pinned-tab.svg
+    // Traces the alpha mask of public/Logo.png onto a 64x64 grid as compact SVG <path> runs
+    console.log("Tracing monochrome vector silhouette for safari-pinned-tab.svg...");
+    const tracePage = await browser.newPage({ viewport: { width: 128, height: 128 } });
+    const pinnedTabPath = await tracePage.evaluate(async (src) => {
+      const img = new Image();
+      img.src = src;
+      await new Promise((res) => {
+        img.onload = res;
+      });
+      const size = 64;
+      const canvas = document.createElement("canvas");
+      canvas.width = size;
+      canvas.height = size;
+      const ctx = canvas.getContext("2d");
+      const pad = 4;
+      const avail = size - pad * 2;
+      const scale = Math.min(avail / img.width, avail / img.height);
+      const w = img.width * scale;
+      const h = img.height * scale;
+      const x0 = (size - w) / 2;
+      const y0 = (size - h) / 2;
+      ctx.drawImage(img, x0, y0, w, h);
+      const { data } = ctx.getImageData(0, 0, size, size);
+
+      const parts = [];
+      for (let y = 0; y < size; y++) {
+        let runStart = -1;
+        for (let x = 0; x <= size; x++) {
+          const opaque = x < size && data[(y * size + x) * 4 + 3] > 110;
+          if (opaque && runStart === -1) {
+            runStart = x;
+          } else if (!opaque && runStart !== -1) {
+            const len = x - runStart;
+            parts.push(`M${runStart} ${y}h${len}v1h-${len}z`);
+            runStart = -1;
+          }
+        }
+      }
+      return parts.join("");
+    }, logoDataUri);
+    await tracePage.close();
+
+    const safariPinnedSvg = `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <path fill="#000000" d="${pinnedTabPath}"/>
+</svg>`;
     fs.writeFileSync(path.join(rootDir, "public/safari-pinned-tab.svg"), safariPinnedSvg);
 
-    // Windows browserconfig.xml
+    // Windows browserconfig.xml synced with dark charcoal logo tile color
     const browserConfigXml = `<?xml version="1.0" encoding="utf-8"?>
 <browserconfig>
   <msapplication>
     <tile>
       <square150x150logo src="/mstile-150x150.png"/>
-      <TileColor>#dd0e1c</TileColor>
+      <TileColor>${BRAND_BG}</TileColor>
     </tile>
   </msapplication>
-</browserconfig>`.trim();
+</browserconfig>`;
     fs.writeFileSync(path.join(rootDir, "public/browserconfig.xml"), browserConfigXml);
 
-    console.log("All App Icons, Favicons, and Windows configurations generated!");
-
+    console.log("All App Icons, Favicons, Safari Pinned Tab, and Windows configurations generated!");
     await browser.close();
   } finally {
     server.kill();

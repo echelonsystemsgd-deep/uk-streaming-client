@@ -28,20 +28,20 @@ export const metadata: Metadata = {
   ],
   creator: "ChitramTV Streaming UK",
   publisher: "ChitramTV Streaming UK",
-  manifest: "/site.webmanifest",
+  manifest: "/site.webmanifest?v=2",
   icons: {
     icon: [
-      { url: "/favicon.ico", sizes: "16x16 32x32 48x48", type: "image/x-icon" },
-      { url: "/favicon-32x32.png", type: "image/png", sizes: "32x32" },
-      { url: "/favicon-16x16.png", type: "image/png", sizes: "16x16" },
-      { url: "/favicon.svg", type: "image/svg+xml" },
+      { url: "/favicon.ico?v=2", sizes: "16x16 32x32 48x48", type: "image/x-icon" },
+      { url: "/favicon-32x32.png?v=2", type: "image/png", sizes: "32x32" },
+      { url: "/favicon-16x16.png?v=2", type: "image/png", sizes: "16x16" },
+      { url: "/favicon.svg?v=2", type: "image/svg+xml" },
     ],
-    shortcut: "/favicon.ico",
+    shortcut: "/favicon.ico?v=2",
     apple: [
-      { url: "/apple-touch-icon.png", sizes: "180x180", type: "image/png" },
+      { url: "/apple-touch-icon.png?v=2", sizes: "180x180", type: "image/png" },
     ],
     other: [
-      { rel: "mask-icon", url: "/safari-pinned-tab.svg", color: "#dd0e1c" },
+      { rel: "mask-icon", url: "/safari-pinned-tab.svg?v=2", color: "#1c1917" },
     ],
   },
   alternates: {
@@ -129,8 +129,8 @@ const linkedSchemaGraph = {
       "logo": {
         "@type": "ImageObject",
         "url": `${siteUrl}/Logo.png`,
-        "width": 1843,
-        "height": 1209,
+        "width": 954,
+        "height": 592,
       },
       "image": `${siteUrl}/og-image.jpg`,
       "description":
@@ -460,8 +460,8 @@ export default function RootLayout({
   return (
     <html lang="en" className="scroll-smooth">
       <head>
-        <meta name="msapplication-TileColor" content="#dd0e1c" />
-        <meta name="msapplication-config" content="/browserconfig.xml" />
+        <meta name="msapplication-TileColor" content="#1c1917" />
+        <meta name="msapplication-config" content="/browserconfig.xml?v=2" />
         <meta name="title" content={siteTitle} />
         <link rel="preconnect" href="https://fonts.googleapis.com" />
         <link rel="preconnect" href="https://fonts.gstatic.com" crossOrigin="anonymous" />
